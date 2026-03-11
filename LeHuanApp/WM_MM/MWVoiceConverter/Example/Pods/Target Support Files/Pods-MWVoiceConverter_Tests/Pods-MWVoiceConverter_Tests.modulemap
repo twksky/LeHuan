@@ -1,0 +1,6 @@
+framework module Pods_MWVoiceConverter_Tests {
+  umbrella header "Pods-MWVoiceConverter_Tests-umbrella.h"
+
+  export *
+  module * { export * }
+}

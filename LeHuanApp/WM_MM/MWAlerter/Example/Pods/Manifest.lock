@@ -1,0 +1,23 @@
+PODS:
+  - Masonry (1.1.0)
+  - MWAlerter (3.0):
+    - Masonry
+
+DEPENDENCIES:
+  - MWAlerter (from `../`)
+
+SPEC REPOS:
+  https://github.com/CocoaPods/Specs.git:
+    - Masonry
+
+EXTERNAL SOURCES:
+  MWAlerter:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MWAlerter: e590d05fb46ad0561eea5e5428e63fff0eea54ef
+
+PODFILE CHECKSUM: 0840035e15fb99d4fefd528dcfa204dae902984d
+
+COCOAPODS: 1.11.2

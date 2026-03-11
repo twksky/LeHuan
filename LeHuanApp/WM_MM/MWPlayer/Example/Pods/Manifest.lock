@@ -1,0 +1,58 @@
+PODS:
+  - AFModule (1.5.0):
+    - SDWebImage
+  - AFNetworking (4.0.1):
+    - AFNetworking/NSURLSession (= 4.0.1)
+    - AFNetworking/Reachability (= 4.0.1)
+    - AFNetworking/Security (= 4.0.1)
+    - AFNetworking/Serialization (= 4.0.1)
+    - AFNetworking/UIKit (= 4.0.1)
+  - AFNetworking/NSURLSession (4.0.1):
+    - AFNetworking/Reachability
+    - AFNetworking/Security
+    - AFNetworking/Serialization
+  - AFNetworking/Reachability (4.0.1)
+  - AFNetworking/Security (4.0.1)
+  - AFNetworking/Serialization (4.0.1)
+  - AFNetworking/UIKit (4.0.1):
+    - AFNetworking/NSURLSession
+  - MWApi (1.10.4):
+    - AFNetworking
+    - YYModel
+  - MWPlayer (1.3.3):
+    - AFModule
+    - MWApi
+  - SDWebImage (5.12.2):
+    - SDWebImage/Core (= 5.12.2)
+  - SDWebImage/Core (5.12.2)
+  - YYModel (1.0.4)
+
+DEPENDENCIES:
+  - MWApi (from `../../../Module_OC/MWApi`)
+  - MWPlayer (from `../`)
+
+SPEC REPOS:
+  "git@gitee.com:alfie_418983798/podspec.git":
+    - AFModule
+  https://github.com/CocoaPods/Specs.git:
+    - AFNetworking
+    - SDWebImage
+    - YYModel
+
+EXTERNAL SOURCES:
+  MWApi:
+    :path: "../../../Module_OC/MWApi"
+  MWPlayer:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  AFModule: 5d0fd66e7951d8a763111af347b23535d22c0037
+  AFNetworking: 7864c38297c79aaca1500c33288e429c3451fdce
+  MWApi: 0d55fd7c67026e6c6b32de06b60dbf21a2eb3583
+  MWPlayer: 4bb00a10837a64c4d99f64a16f671a05f1012026
+  SDWebImage: 240e5c12b592fb1268c1d03b8c90d90e8c2ffe82
+  YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
+
+PODFILE CHECKSUM: d33a9f2b52079d0182704736a56b37767a8d0abc
+
+COCOAPODS: 1.11.3

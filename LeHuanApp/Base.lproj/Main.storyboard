@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="23504" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="23506"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <scenes>
+        <!--View Controller-->
+        <scene sceneID="tne-QT-ifu">
+            <objects>
+                <viewController id="BYZ-38-t0r" customClass="ViewController" customModule="LeHuanApp" customModuleProvider="target" sceneMemberID="viewController">
+                    <view key="view" contentMode="scaleToFill" id="8bC-Xf-vdC">
+                        <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                        <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+                        <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="launchpage" translatesAutoresizingMaskIntoConstraints="NO" id="wFK-vs-i4S">
+                                <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+                            </imageView>
+                            <button hidden="YES" opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="Ue4-uV-dNx" customClass="LHUniBtn" customModule="LeHuanApp" customModuleProvider="target">
+                                <rect key="frame" x="113.66666666666669" y="519" width="166" height="54"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="54" id="7c7-mC-cVI"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="28"/>
+                                <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                                <state key="normal" title="Enter the APP">
+                                    <color key="titleColor" white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <connections>
+                                    <action selector="lhAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="wqR-UV-xOZ"/>
+                                </connections>
+                            </button>
+                            <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="1000" verticalHuggingPriority="251" text="AA协议&amp;BB协议" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="v47-qn-XV5">
+                                <rect key="frame" x="133" y="758" width="127" height="40"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="40" id="hlg-Jn-gYt"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="17"/>
+                                <color key="textColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                <nil key="highlightedColor"/>
+                            </label>
+                            <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="agree-checkbox-btn">
+                                <rect key="frame" x="89" y="756" width="44" height="44"/>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="agree-cb-h"/>
+                                    <constraint firstAttribute="width" constant="44" id="agree-cb-w"/>
+                                </constraints>
+                                <fontDescription key="fontDescription" type="system" pointSize="24"/>
+                                <state key="normal" title="☐">
+                                    <color key="titleColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                                <state key="selected" title="☑️">
+                                    <color key="titleColor" white="0.66666666666666663" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                                </state>
+                            </button>
+                            <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="D6c-Zw-oRt">
+                                <rect key="frame" x="133" y="756" width="127" height="44"/>
+                                <subviews>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="dOu-YV-vCU">
+                                        <rect key="frame" x="0.0" y="0.0" width="58.666666666666664" height="44"/>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="sBJ-X4-XfL">
+                                        <rect key="frame" x="58.666666666666657" y="0.0" width="10" height="44"/>
+                                        <constraints>
+                                            <constraint firstAttribute="width" constant="10" id="t0X-3C-HoU"/>
+                                        </constraints>
+                                    </view>
+                                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="qzb-yv-7yU">
+                                        <rect key="frame" x="68.666666666666657" y="0.0" width="58.333333333333343" height="44"/>
+                                    </view>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="height" constant="44" id="HtZ-ta-yv3"/>
+                                    <constraint firstItem="dOu-YV-vCU" firstAttribute="width" secondItem="qzb-yv-7yU" secondAttribute="width" id="SUB-t5-4Mw"/>
+                                </constraints>
+                            </stackView>
+                        </subviews>
+                        <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
+                        <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="wFK-vs-i4S" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" id="6WT-xN-FnD"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="bottom" secondItem="v47-qn-XV5" secondAttribute="bottom" constant="20" id="9tp-jL-KbS"/>
+                            <constraint firstItem="Ue4-uV-dNx" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="TzS-MC-iyS"/>
+                            <constraint firstItem="Ue4-uV-dNx" firstAttribute="centerY" secondItem="8bC-Xf-vdC" secondAttribute="centerY" constant="120" id="UT1-MA-F0p"/>
+                            <constraint firstItem="agree-checkbox-btn" firstAttribute="centerY" secondItem="v47-qn-XV5" secondAttribute="centerY" id="cb-label-centerY"/>
+                            <constraint firstItem="v47-qn-XV5" firstAttribute="leading" secondItem="agree-checkbox-btn" secondAttribute="trailing" id="cb-to-label"/>
+                            <constraint firstAttribute="bottom" secondItem="wFK-vs-i4S" secondAttribute="bottom" id="fZM-w7-hTj"/>
+                            <constraint firstItem="v47-qn-XV5" firstAttribute="centerX" secondItem="8bC-Xf-vdC" secondAttribute="centerX" id="label-centerX"/>
+                            <constraint firstItem="wFK-vs-i4S" firstAttribute="leading" secondItem="6Tk-OE-BBY" secondAttribute="leading" id="rWH-Dl-IeZ"/>
+                            <constraint firstItem="6Tk-OE-BBY" firstAttribute="trailing" secondItem="wFK-vs-i4S" secondAttribute="trailing" id="sap-NU-SjL"/>
+                            <constraint firstItem="D6c-Zw-oRt" firstAttribute="centerY" secondItem="v47-qn-XV5" secondAttribute="centerY" id="stack-label-centerY"/>
+                            <constraint firstItem="D6c-Zw-oRt" firstAttribute="leading" secondItem="v47-qn-XV5" secondAttribute="leading" id="stack-label-lead"/>
+                            <constraint firstItem="D6c-Zw-oRt" firstAttribute="trailing" secondItem="v47-qn-XV5" secondAttribute="trailing" id="stack-label-trail"/>
+                        </constraints>
+                    </view>
+                    <connections>
+                        <outlet property="agreeCheckbox" destination="agree-checkbox-btn" id="agree-cb-outlet"/>
+                        <outlet property="lhBtn" destination="Ue4-uV-dNx" id="1Yb-hw-bGU"/>
+                        <outlet property="lhuserLabel" destination="v47-qn-XV5" id="QEK-53-qUd"/>
+                        <outlet property="privateLabel" destination="qzb-yv-7yU" id="48j-bU-85d"/>
+                        <outlet property="user" destination="dOu-YV-vCU" id="gEU-TS-7w5"/>
+                    </connections>
+                </viewController>
+                <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
+            </objects>
+            <point key="canvasLocation" x="-153" y="-28"/>
+        </scene>
+    </scenes>
+    <resources>
+        <image name="launchpage" width="375" height="812"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

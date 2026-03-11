@@ -1,0 +1,15 @@
+#use_frameworks!
+source 'https://github.com/CocoaPods/Specs.git'
+
+platform :ios, '9.0'
+
+target 'AFBrowser_Example' do
+  pod 'AFBrowser', :path => '../'
+  pod 'Masonry'
+#  pod 'MWApi'
+  target 'AFBrowser_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

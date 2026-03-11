@@ -1,0 +1,6 @@
+framework module MWAssets {
+  umbrella header "MWAssets-umbrella.h"
+
+  export *
+  module * { export * }
+}

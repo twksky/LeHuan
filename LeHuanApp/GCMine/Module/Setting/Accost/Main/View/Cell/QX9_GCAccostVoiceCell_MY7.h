@@ -1,0 +1,16 @@
+//
+//  QX9_GCAccostVoiceCell_MY7.h
+//  GCMine
+//
+//  Created by Apple on 2024/2/19.
+//
+
+#import <UIKit/UIKit.h>
+
+NS_ASSUME_NONNULL_BEGIN
+@class GCAccostItemModel;
+@interface QX9_GCAccostVoiceCell_MY7 : UITableViewCell
+- (void)updateCellWithModel:(GCAccostItemModel *)model;
+@end
+
+NS_ASSUME_NONNULL_END

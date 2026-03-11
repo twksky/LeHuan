@@ -1,0 +1,27 @@
+PODS:
+  - MWCache (2.2.2):
+    - YYCache
+    - YYModel
+  - YYCache (1.0.4)
+  - YYModel (1.0.4)
+
+DEPENDENCIES:
+  - MWCache (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - YYCache
+    - YYModel
+
+EXTERNAL SOURCES:
+  MWCache:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MWCache: c8e2b17f84c91f913813fca6bd88999692b93300
+  YYCache: 8105b6638f5e849296c71f331ff83891a4942952
+  YYModel: 2a7fdd96aaa4b86a824e26d0c517de8928c04b30
+
+PODFILE CHECKSUM: c2edd405c71ac9af9efbc6ccce571ccb5bd0b582
+
+COCOAPODS: 1.11.3

@@ -1,0 +1,6 @@
+framework module MWApi {
+  umbrella header "MWApi-umbrella.h"
+
+  export *
+  module * { export * }
+}

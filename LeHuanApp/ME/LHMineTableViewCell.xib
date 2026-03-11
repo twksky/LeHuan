@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="none" indentationWidth="10" reuseIdentifier="LHMineTableViewCell" id="9ng-tx-FRL" customClass="LHMineTableViewCell" customModule="LeHuanApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="320" height="48"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="9ng-tx-FRL" id="Tuw-xn-wik">
+                <rect key="frame" x="0.0" y="0.0" width="320" height="48"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gPG-gK-MTp">
+                        <rect key="frame" x="0.0" y="47" width="320" height="1"/>
+                        <color key="backgroundColor" red="0.96470588239999999" green="0.97254901959999995" blue="0.98431372549999996" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="Aiy-pt-I71"/>
+                        </constraints>
+                    </view>
+                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Setting" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Mw7-4S-fXx">
+                        <rect key="frame" x="12" y="14.333333333333334" width="296" height="19.333333333333329"/>
+                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                        <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                        <nil key="highlightedColor"/>
+                    </label>
+                </subviews>
+                <constraints>
+                    <constraint firstItem="Mw7-4S-fXx" firstAttribute="leading" secondItem="Tuw-xn-wik" secondAttribute="leading" constant="12" id="6XM-kP-xGf"/>
+                    <constraint firstItem="Mw7-4S-fXx" firstAttribute="centerY" secondItem="Tuw-xn-wik" secondAttribute="centerY" id="9OY-pt-Iej"/>
+                    <constraint firstAttribute="trailing" secondItem="gPG-gK-MTp" secondAttribute="trailing" id="9zl-0D-5jR"/>
+                    <constraint firstAttribute="bottom" secondItem="gPG-gK-MTp" secondAttribute="bottom" id="IvB-mP-4QD"/>
+                    <constraint firstItem="gPG-gK-MTp" firstAttribute="leading" secondItem="Tuw-xn-wik" secondAttribute="leading" id="dif-YP-Elh"/>
+                    <constraint firstAttribute="trailing" secondItem="Mw7-4S-fXx" secondAttribute="trailing" constant="12" id="vXx-hH-Im0"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="ROK-XZ-5yi"/>
+            <connections>
+                <outlet property="ftext" destination="Mw7-4S-fXx" id="cef-ll-fe5"/>
+            </connections>
+            <point key="canvasLocation" x="156" y="1"/>
+        </tableViewCell>
+    </objects>
+</document>

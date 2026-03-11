@@ -1,0 +1,16 @@
+//
+//  GCRecommendApplyWaitingViewController.h
+//  Pods
+//
+//  Created by HuanZheng on 2022/7/6.
+//
+// 交友互动-视频推荐申请等待 控制器
+#import "GCBaseViewController.h"
+
+NS_ASSUME_NONNULL_BEGIN
+
+@interface QX9_GCRecommendApplyWaitingViewController_MY7 : GCBaseViewController
+
+@end
+
+NS_ASSUME_NONNULL_END

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view contentMode="scaleToFill" id="WEM-ko-RQg" customClass="LHRomSendBar">
+            <rect key="frame" x="0.0" y="0.0" width="484" height="64"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="D2n-S9-JO9">
+                    <rect key="frame" x="16" y="16" width="380" height="38"/>
+                    <color key="backgroundColor" red="0.93333333330000001" green="0.93333333330000001" blue="0.93333333330000001" alpha="1" colorSpace="calibratedRGB"/>
+                    <color key="textColor" systemColor="labelColor"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="corner">
+                            <real key="value" value="19"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </textView>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="zVR-Bc-BX5" customClass="LHUniBtn" customModule="MI" customModuleProvider="target">
+                    <rect key="frame" x="404" y="19" width="64" height="32"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="64" id="UR3-5r-pxv"/>
+                        <constraint firstAttribute="height" constant="32" id="uUH-FQ-PvX"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" weight="medium" pointSize="15"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="发送"/>
+                </button>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="请输入你要说的话～" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Dle-cI-8V7">
+                    <rect key="frame" x="24" y="24" width="138" height="18"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <color key="textColor" red="0.0" green="0.0" blue="0.0" alpha="0.20000000000000001" colorSpace="custom" customColorSpace="calibratedRGB"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="8fN-Jp-zFt"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="zVR-Bc-BX5" firstAttribute="centerY" secondItem="D2n-S9-JO9" secondAttribute="centerY" id="CfM-fa-yHv"/>
+                <constraint firstItem="D2n-S9-JO9" firstAttribute="leading" secondItem="8fN-Jp-zFt" secondAttribute="leading" constant="16" id="Cg3-SO-LhJ"/>
+                <constraint firstItem="D2n-S9-JO9" firstAttribute="top" secondItem="WEM-ko-RQg" secondAttribute="top" constant="16" id="Hjl-a6-n9C"/>
+                <constraint firstItem="Dle-cI-8V7" firstAttribute="top" secondItem="D2n-S9-JO9" secondAttribute="top" constant="8" id="Qen-Z0-tFS"/>
+                <constraint firstItem="Dle-cI-8V7" firstAttribute="leading" secondItem="D2n-S9-JO9" secondAttribute="leading" constant="8" id="Xct-ip-CcX"/>
+                <constraint firstAttribute="bottom" secondItem="D2n-S9-JO9" secondAttribute="bottom" constant="10" id="pd3-Dz-qaa"/>
+                <constraint firstItem="zVR-Bc-BX5" firstAttribute="leading" secondItem="D2n-S9-JO9" secondAttribute="trailing" constant="8" id="pqa-Qn-gGU"/>
+                <constraint firstItem="8fN-Jp-zFt" firstAttribute="trailing" secondItem="zVR-Bc-BX5" secondAttribute="trailing" constant="16" id="q02-Bq-V6x"/>
+            </constraints>
+            <freeformSimulatedSizeMetrics key="simulatedDestinationMetrics"/>
+            <connections>
+                <outlet property="btn" destination="zVR-Bc-BX5" id="glN-i9-3yn"/>
+                <outlet property="plabel" destination="Dle-cI-8V7" id="71b-nM-dfx"/>
+                <outlet property="tf" destination="D2n-S9-JO9" id="jbh-x2-eMM"/>
+            </connections>
+            <point key="canvasLocation" x="160.30534351145039" y="187.32394366197184"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

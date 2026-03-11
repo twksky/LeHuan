@@ -1,0 +1,29 @@
+PODS:
+  - FBSnapshotTestCase (2.1.4):
+    - FBSnapshotTestCase/SwiftSupport (= 2.1.4)
+  - FBSnapshotTestCase/Core (2.1.4)
+  - FBSnapshotTestCase/SwiftSupport (2.1.4):
+    - FBSnapshotTestCase/Core
+  - MWVoiceConverter (1.0.2):
+    - MWVoiceConverter/LibCover (= 1.0.2)
+  - MWVoiceConverter/LibCover (1.0.2)
+
+DEPENDENCIES:
+  - FBSnapshotTestCase
+  - MWVoiceConverter (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - FBSnapshotTestCase
+
+EXTERNAL SOURCES:
+  MWVoiceConverter:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  FBSnapshotTestCase: 094f9f314decbabe373b87cc339bea235a63e07a
+  MWVoiceConverter: 2e0ebf5ade97961b4eb11733637ad8d9b897c694
+
+PODFILE CHECKSUM: a5546c8244e082b86cd83253ba231288cced06fa
+
+COCOAPODS: 1.10.1

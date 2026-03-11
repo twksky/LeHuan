@@ -1,0 +1,16 @@
+PODS:
+  - MWFURenderKit (0.1.0)
+
+DEPENDENCIES:
+  - MWFURenderKit (from `../`)
+
+EXTERNAL SOURCES:
+  MWFURenderKit:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MWFURenderKit: 84bc1642e15155ce00203d07aa3ae5bbcb98f26a
+
+PODFILE CHECKSUM: 231fdb428bc06449f87d1e621303b0d34751eaf6
+
+COCOAPODS: 1.11.3

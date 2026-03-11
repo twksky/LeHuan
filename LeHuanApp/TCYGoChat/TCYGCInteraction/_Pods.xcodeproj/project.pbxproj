@@ -1,0 +1,776 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0788AA4EA664732E1E53EE50D7DB01D7 /* Pods-GCInteraction_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 2FCE2EF7F215D93E4738105F2E451140 /* Pods-GCInteraction_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0C1B016DBF90ADC902C017B861EE7AD1 /* Pods-GCInteraction_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 754F0A4A6F5F0B3BE537FA8878752951 /* Pods-GCInteraction_Tests-dummy.m */; };
+		20FB787D5DBA4E05C658B9295840F314 /* ReplaceMe.m in Sources */ = {isa = PBXBuildFile; fileRef = 69BEE9B8E87A70711430C4CD0827D559 /* ReplaceMe.m */; };
+		3DD63F2BBBEC5E86AEFEFCC32AAABD1E /* Pods-GCInteraction_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 397E2B7A7F2C1EF5E0BEFD8F187BA5A1 /* Pods-GCInteraction_Example-dummy.m */; };
+		5A29D475B7AF2A082B270CFFCE30B57A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		86AD182B9030A173ACFBAC84294380E4 /* GCInteraction-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8DE4130F032FF1E2266937686247B975 /* GCInteraction-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8CA9D8AD68925E794037DCDF12EC8F8E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		9EF403C20E6BA49738F1682D50607B75 /* GCInteraction-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 5FF48C5A8A9538EA057AB06736EEB575 /* GCInteraction-dummy.m */; };
+		D0CFA13C3EA4F5C6EBFB6133F38B5041 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		EEF2533E8CE3DBEA2ACAB48654B6214E /* Pods-GCInteraction_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 3D7B6B5F167E82A8A1937414F0431818 /* Pods-GCInteraction_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		98A6513E7201E9D5EFBDAF51E564964D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 2238E874A7E7568B5842E92D2D8D7AC9;
+			remoteInfo = GCInteraction;
+		};
+		FAE1151BD2B4AE913638BC05AD63AC7C /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F76CA28FAC50A7AF03577FA59EA386C3;
+			remoteInfo = "Pods-GCInteraction_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00D113865377DDE23DE064951A83AE5E /* GCInteraction.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GCInteraction.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		06252CB44E3047867D0B3CD28E38D7B2 /* Pods-GCInteraction_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCInteraction_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		0CDAD53F2CD778A47F0F7E1082983A1C /* Pods-GCInteraction_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCInteraction_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		103C809665C05135FD16DEC0E524FC31 /* Pods-GCInteraction_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GCInteraction_Example-frameworks.sh"; sourceTree = "<group>"; };
+		19EAA9FBA02B086C5618AD72885F5123 /* Pods-GCInteraction_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCInteraction_Example.modulemap"; sourceTree = "<group>"; };
+		1D931F4E562D9D2613CAF7814D836B49 /* GCInteraction.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GCInteraction.modulemap; sourceTree = "<group>"; };
+		2FCE2EF7F215D93E4738105F2E451140 /* Pods-GCInteraction_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCInteraction_Example-umbrella.h"; sourceTree = "<group>"; };
+		397E2B7A7F2C1EF5E0BEFD8F187BA5A1 /* Pods-GCInteraction_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCInteraction_Example-dummy.m"; sourceTree = "<group>"; };
+		3D7B6B5F167E82A8A1937414F0431818 /* Pods-GCInteraction_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCInteraction_Tests-umbrella.h"; sourceTree = "<group>"; };
+		4570C9437A0B57FEA0A973865629B959 /* GCInteraction-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GCInteraction-prefix.pch"; sourceTree = "<group>"; };
+		531675D39989503AEA016D091A5E0200 /* Pods-GCInteraction_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCInteraction_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		59FBC283788A71A378A0F7E790462F65 /* Pods-GCInteraction_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCInteraction_Example.release.xcconfig"; sourceTree = "<group>"; };
+		5FF48C5A8A9538EA057AB06736EEB575 /* GCInteraction-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GCInteraction-dummy.m"; sourceTree = "<group>"; };
+		64F89B61EF8A0366CB060C521142C40A /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		69BEE9B8E87A70711430C4CD0827D559 /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = GCInteraction/Classes/ReplaceMe.m; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		754F0A4A6F5F0B3BE537FA8878752951 /* Pods-GCInteraction_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCInteraction_Tests-dummy.m"; sourceTree = "<group>"; };
+		8105EA166CFFF2D555BD9D90E4D37A98 /* Pods-GCInteraction_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCInteraction_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		8DE4130F032FF1E2266937686247B975 /* GCInteraction-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GCInteraction-umbrella.h"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9EF82A1DA0247F3CF5EBB838AB02658A /* GCInteraction.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCInteraction.debug.xcconfig; sourceTree = "<group>"; };
+		AB6B947B8118F778D038989FA15C0220 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		AE65D19F4DCE36AD26DFD39055FDBA66 /* GCInteraction */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GCInteraction; path = GCInteraction.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		B50DB6C4909E555A40994FD52A6C50C9 /* GCInteraction-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GCInteraction-Info.plist"; sourceTree = "<group>"; };
+		C7D3570C7F9372785E298BA38C46C4C6 /* Pods-GCInteraction_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCInteraction_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		CB4961E95F163730B2231FC1CE8842A2 /* Pods-GCInteraction_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCInteraction_Tests-Info.plist"; sourceTree = "<group>"; };
+		D2933A849066E60F54D7DAE74B7B3CD5 /* Pods-GCInteraction_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCInteraction_Tests.modulemap"; sourceTree = "<group>"; };
+		D8F773D87D5E0E693B4A895779191C06 /* GCInteraction.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCInteraction.release.xcconfig; sourceTree = "<group>"; };
+		DA2FFD976DCCBF01EC14210109082D63 /* Pods-GCInteraction_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCInteraction_Example-Info.plist"; sourceTree = "<group>"; };
+		E342CABC488133083B12D34B8A16CAF8 /* Pods-GCInteraction_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCInteraction_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		E345AD7FAF4EF5C759E89C8E56B66DDD /* Pods-GCInteraction_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GCInteraction_Tests"; path = Pods_GCInteraction_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		ED0DCB7354568A73ABBB8CED10866B50 /* Pods-GCInteraction_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCInteraction_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		EF8E1318CCF3D16CCEF4D5575111764E /* Pods-GCInteraction_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GCInteraction_Example"; path = Pods_GCInteraction_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		5F17345C2301725AA2C8D6433AA8272E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D0CFA13C3EA4F5C6EBFB6133F38B5041 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		9A6C51D59C203B157C9FFE6974BDF5C7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8CA9D8AD68925E794037DCDF12EC8F8E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D484924F1238F0631EC999B1E4A21E2B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A29D475B7AF2A082B270CFFCE30B57A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0B79D72DEFF5D567BA2A125CFFC8CCEC /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BF4BBB5E76C0EE2CA4AF3A919677589D /* GCInteraction */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		32290016D5F055FE2DF64EAD53FE0D67 /* Pods-GCInteraction_Example */ = {
+			isa = PBXGroup;
+			children = (
+				19EAA9FBA02B086C5618AD72885F5123 /* Pods-GCInteraction_Example.modulemap */,
+				C7D3570C7F9372785E298BA38C46C4C6 /* Pods-GCInteraction_Example-acknowledgements.markdown */,
+				8105EA166CFFF2D555BD9D90E4D37A98 /* Pods-GCInteraction_Example-acknowledgements.plist */,
+				397E2B7A7F2C1EF5E0BEFD8F187BA5A1 /* Pods-GCInteraction_Example-dummy.m */,
+				103C809665C05135FD16DEC0E524FC31 /* Pods-GCInteraction_Example-frameworks.sh */,
+				DA2FFD976DCCBF01EC14210109082D63 /* Pods-GCInteraction_Example-Info.plist */,
+				2FCE2EF7F215D93E4738105F2E451140 /* Pods-GCInteraction_Example-umbrella.h */,
+				531675D39989503AEA016D091A5E0200 /* Pods-GCInteraction_Example.debug.xcconfig */,
+				59FBC283788A71A378A0F7E790462F65 /* Pods-GCInteraction_Example.release.xcconfig */,
+			);
+			name = "Pods-GCInteraction_Example";
+			path = "Target Support Files/Pods-GCInteraction_Example";
+			sourceTree = "<group>";
+		};
+		3F90D20210ADCE8E715B53CD5A5963A2 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				32290016D5F055FE2DF64EAD53FE0D67 /* Pods-GCInteraction_Example */,
+				D98780B8E17F0D2A1DFE5DA619196AAC /* Pods-GCInteraction_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		8ADD106932560CA5CFA33D575BDBD571 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				1D931F4E562D9D2613CAF7814D836B49 /* GCInteraction.modulemap */,
+				5FF48C5A8A9538EA057AB06736EEB575 /* GCInteraction-dummy.m */,
+				B50DB6C4909E555A40994FD52A6C50C9 /* GCInteraction-Info.plist */,
+				4570C9437A0B57FEA0A973865629B959 /* GCInteraction-prefix.pch */,
+				8DE4130F032FF1E2266937686247B975 /* GCInteraction-umbrella.h */,
+				9EF82A1DA0247F3CF5EBB838AB02658A /* GCInteraction.debug.xcconfig */,
+				D8F773D87D5E0E693B4A895779191C06 /* GCInteraction.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GCInteraction";
+			sourceTree = "<group>";
+		};
+		A1257C87345CA8EFBC7F0D174522F951 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				00D113865377DDE23DE064951A83AE5E /* GCInteraction.podspec */,
+				AB6B947B8118F778D038989FA15C0220 /* LICENSE */,
+				64F89B61EF8A0366CB060C521142C40A /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		A3ACCF6E018CE14E9EA2C6FA41E3CD9D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AE65D19F4DCE36AD26DFD39055FDBA66 /* GCInteraction */,
+				EF8E1318CCF3D16CCEF4D5575111764E /* Pods-GCInteraction_Example */,
+				E345AD7FAF4EF5C759E89C8E56B66DDD /* Pods-GCInteraction_Tests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BF4BBB5E76C0EE2CA4AF3A919677589D /* GCInteraction */ = {
+			isa = PBXGroup;
+			children = (
+				69BEE9B8E87A70711430C4CD0827D559 /* ReplaceMe.m */,
+				A1257C87345CA8EFBC7F0D174522F951 /* Pod */,
+				8ADD106932560CA5CFA33D575BDBD571 /* Support Files */,
+			);
+			name = GCInteraction;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				0B79D72DEFF5D567BA2A125CFFC8CCEC /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				A3ACCF6E018CE14E9EA2C6FA41E3CD9D /* Products */,
+				3F90D20210ADCE8E715B53CD5A5963A2 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D98780B8E17F0D2A1DFE5DA619196AAC /* Pods-GCInteraction_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				D2933A849066E60F54D7DAE74B7B3CD5 /* Pods-GCInteraction_Tests.modulemap */,
+				06252CB44E3047867D0B3CD28E38D7B2 /* Pods-GCInteraction_Tests-acknowledgements.markdown */,
+				ED0DCB7354568A73ABBB8CED10866B50 /* Pods-GCInteraction_Tests-acknowledgements.plist */,
+				754F0A4A6F5F0B3BE537FA8878752951 /* Pods-GCInteraction_Tests-dummy.m */,
+				CB4961E95F163730B2231FC1CE8842A2 /* Pods-GCInteraction_Tests-Info.plist */,
+				3D7B6B5F167E82A8A1937414F0431818 /* Pods-GCInteraction_Tests-umbrella.h */,
+				E342CABC488133083B12D34B8A16CAF8 /* Pods-GCInteraction_Tests.debug.xcconfig */,
+				0CDAD53F2CD778A47F0F7E1082983A1C /* Pods-GCInteraction_Tests.release.xcconfig */,
+			);
+			name = "Pods-GCInteraction_Tests";
+			path = "Target Support Files/Pods-GCInteraction_Tests";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		313285E686BC9DA61D4E8CB1AAC6A114 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EEF2533E8CE3DBEA2ACAB48654B6214E /* Pods-GCInteraction_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		59F95C83F7A87B4E1E6E09D9ED33A75A /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0788AA4EA664732E1E53EE50D7DB01D7 /* Pods-GCInteraction_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0AFD16EEE542F0F36A236A54EC1E7D1 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				86AD182B9030A173ACFBAC84294380E4 /* GCInteraction-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		2238E874A7E7568B5842E92D2D8D7AC9 /* GCInteraction */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6CCD453F2FF977DA45D91DE480CC55CE /* Build configuration list for PBXNativeTarget "GCInteraction" */;
+			buildPhases = (
+				F0AFD16EEE542F0F36A236A54EC1E7D1 /* Headers */,
+				F9373835DF67239F25B20B6046ED2DFE /* Sources */,
+				D484924F1238F0631EC999B1E4A21E2B /* Frameworks */,
+				CD7A0E37369A65293679364DC255E51E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GCInteraction;
+			productName = GCInteraction;
+			productReference = AE65D19F4DCE36AD26DFD39055FDBA66 /* GCInteraction */;
+			productType = "com.apple.product-type.framework";
+		};
+		BCC890776E9BCF0610EB0274E903C71B /* Pods-GCInteraction_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6317BF4479F6FF657A803981C666AC35 /* Build configuration list for PBXNativeTarget "Pods-GCInteraction_Tests" */;
+			buildPhases = (
+				313285E686BC9DA61D4E8CB1AAC6A114 /* Headers */,
+				4F3C6FB56E713F4E92DDB3229EDBFC30 /* Sources */,
+				9A6C51D59C203B157C9FFE6974BDF5C7 /* Frameworks */,
+				E1E08D511F3D58AD6747C6B205FDE176 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D8C328D8D2B935FE561AF0F22A20D9F5 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCInteraction_Tests";
+			productName = Pods_GCInteraction_Tests;
+			productReference = E345AD7FAF4EF5C759E89C8E56B66DDD /* Pods-GCInteraction_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		F76CA28FAC50A7AF03577FA59EA386C3 /* Pods-GCInteraction_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 15AB54E646A9CCF7A93B57D5FEBB15AA /* Build configuration list for PBXNativeTarget "Pods-GCInteraction_Example" */;
+			buildPhases = (
+				59F95C83F7A87B4E1E6E09D9ED33A75A /* Headers */,
+				721488B618A315C90BEA05121FAD6CE9 /* Sources */,
+				5F17345C2301725AA2C8D6433AA8272E /* Frameworks */,
+				4C70743C83EDD8B6EC7208C8086756E6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				63428B815BA933276627658039C78DC2 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCInteraction_Example";
+			productName = Pods_GCInteraction_Example;
+			productReference = EF8E1318CCF3D16CCEF4D5575111764E /* Pods-GCInteraction_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = A3ACCF6E018CE14E9EA2C6FA41E3CD9D /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2238E874A7E7568B5842E92D2D8D7AC9 /* GCInteraction */,
+				F76CA28FAC50A7AF03577FA59EA386C3 /* Pods-GCInteraction_Example */,
+				BCC890776E9BCF0610EB0274E903C71B /* Pods-GCInteraction_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		4C70743C83EDD8B6EC7208C8086756E6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CD7A0E37369A65293679364DC255E51E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E1E08D511F3D58AD6747C6B205FDE176 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		4F3C6FB56E713F4E92DDB3229EDBFC30 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C1B016DBF90ADC902C017B861EE7AD1 /* Pods-GCInteraction_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		721488B618A315C90BEA05121FAD6CE9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				3DD63F2BBBEC5E86AEFEFCC32AAABD1E /* Pods-GCInteraction_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F9373835DF67239F25B20B6046ED2DFE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9EF403C20E6BA49738F1682D50607B75 /* GCInteraction-dummy.m in Sources */,
+				20FB787D5DBA4E05C658B9295840F314 /* ReplaceMe.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		63428B815BA933276627658039C78DC2 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GCInteraction;
+			target = 2238E874A7E7568B5842E92D2D8D7AC9 /* GCInteraction */;
+			targetProxy = 98A6513E7201E9D5EFBDAF51E564964D /* PBXContainerItemProxy */;
+		};
+		D8C328D8D2B935FE561AF0F22A20D9F5 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-GCInteraction_Example";
+			target = F76CA28FAC50A7AF03577FA59EA386C3 /* Pods-GCInteraction_Example */;
+			targetProxy = FAE1151BD2B4AE913638BC05AD63AC7C /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0ED4430A57BCDF455EB3766CCA71BA1E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 531675D39989503AEA016D091A5E0200 /* Pods-GCInteraction_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCInteraction_Example/Pods-GCInteraction_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCInteraction_Example/Pods-GCInteraction_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		141188FFFB32646DC6B255494E9BB16F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D8F773D87D5E0E693B4A895779191C06 /* GCInteraction.release.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/GCInteraction/GCInteraction-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/GCInteraction/GCInteraction-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GCInteraction/GCInteraction.modulemap";
+				PRODUCT_MODULE_NAME = GCInteraction;
+				PRODUCT_NAME = GCInteraction;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		2935BEBBC15EFDF37BBD70EB98E62ADE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E342CABC488133083B12D34B8A16CAF8 /* Pods-GCInteraction_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCInteraction_Tests/Pods-GCInteraction_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCInteraction_Tests/Pods-GCInteraction_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		71C346D3AE6A379D9FCC03B284DA01DD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9EF82A1DA0247F3CF5EBB838AB02658A /* GCInteraction.debug.xcconfig */;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/GCInteraction/GCInteraction-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/GCInteraction/GCInteraction-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GCInteraction/GCInteraction.modulemap";
+				PRODUCT_MODULE_NAME = GCInteraction;
+				PRODUCT_NAME = GCInteraction;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7EE7A78859F657F6BEFC651185B43192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		83A55C001DA9BA629136FEEC5AE52B85 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0CDAD53F2CD778A47F0F7E1082983A1C /* Pods-GCInteraction_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCInteraction_Tests/Pods-GCInteraction_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCInteraction_Tests/Pods-GCInteraction_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		D299434AB35E7FD6F7921C8EF24742FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		E056E9932173E90608B715CEE15F039A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 59FBC283788A71A378A0F7E790462F65 /* Pods-GCInteraction_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCInteraction_Example/Pods-GCInteraction_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 10.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCInteraction_Example/Pods-GCInteraction_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		15AB54E646A9CCF7A93B57D5FEBB15AA /* Build configuration list for PBXNativeTarget "Pods-GCInteraction_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0ED4430A57BCDF455EB3766CCA71BA1E /* Debug */,
+				E056E9932173E90608B715CEE15F039A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D299434AB35E7FD6F7921C8EF24742FF /* Debug */,
+				7EE7A78859F657F6BEFC651185B43192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6317BF4479F6FF657A803981C666AC35 /* Build configuration list for PBXNativeTarget "Pods-GCInteraction_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2935BEBBC15EFDF37BBD70EB98E62ADE /* Debug */,
+				83A55C001DA9BA629136FEEC5AE52B85 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6CCD453F2FF977DA45D91DE480CC55CE /* Build configuration list for PBXNativeTarget "GCInteraction" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				71C346D3AE6A379D9FCC03B284DA01DD /* Debug */,
+				141188FFFB32646DC6B255494E9BB16F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

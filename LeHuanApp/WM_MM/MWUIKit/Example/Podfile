@@ -1,0 +1,14 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'MWUIKit_Example' do
+  pod 'MWUIKit', :path => '../'
+  pod 'lottie-ios'
+
+  target 'MWUIKit_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

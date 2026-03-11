@@ -1,0 +1,6 @@
+framework module MWAlerter {
+  umbrella header "MWAlerter.h"
+
+  export *
+  module * { export * }
+}

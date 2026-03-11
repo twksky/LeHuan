@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '9.0'
+
+target 'MWPageState_Example' do
+  pod 'MWPageState', :path => '../'
+
+  target 'MWPageState_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

@@ -1,0 +1,1125 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		00224C929D57F45B70E87359E719948D /* FBSnapshotTestCase.h in Headers */ = {isa = PBXBuildFile; fileRef = FEE661E58CA6655B39AA49AA4C021C33 /* FBSnapshotTestCase.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		01A53B8FDD7AAA6C16F4061153101CA6 /* NarrowBandWavToAmr.h in Headers */ = {isa = PBXBuildFile; fileRef = 5DDA6213A6AEFCDA881C1958253E6B9A /* NarrowBandWavToAmr.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0C4C8DED36D4CFBF7E30C6BD4DCC79FE /* wavwriter.c in Sources */ = {isa = PBXBuildFile; fileRef = EB3B81ADEA560E318903EC8461E9DCA4 /* wavwriter.c */; };
+		11C410135C7E89353B480AC8DE0BFB77 /* UIApplication+StrictKeyWindow.m in Sources */ = {isa = PBXBuildFile; fileRef = 0F538C426803AE34255FC6E35B408CCA /* UIApplication+StrictKeyWindow.m */; };
+		121439AB6B4061E1B6222256817548FA /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = A1ACF53811F3F40789069901F48CA1B6 /* XCTest.framework */; };
+		125A946DD048217DE109A1CA0D579501 /* dec_if.h in Headers */ = {isa = PBXBuildFile; fileRef = 2A82824A24A543460696750B050798F9 /* dec_if.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		14AD81D52FAD9CF2C065C61FB00C3B4F /* UIImage+Diff.m in Sources */ = {isa = PBXBuildFile; fileRef = 4568279DE47DC3AB91598E1317503995 /* UIImage+Diff.m */; };
+		2457795A6948AC8E202F19D70C665D4C /* MWVoiceConverter-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = EBA6AF1C0445EDBBA0BE48FC351DB263 /* MWVoiceConverter-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		251D39697A5D0F90F971933822154005 /* WidthBandWavToAmr.h in Headers */ = {isa = PBXBuildFile; fileRef = B626536CC288BEF3651EA72EE18EC667 /* WidthBandWavToAmr.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2DCFF0CE0BD295F1D46D3247F36B192C /* UIImage+Compare.m in Sources */ = {isa = PBXBuildFile; fileRef = 235A78CFFA6D8B8D86CACD733531CB13 /* UIImage+Compare.m */; };
+		2E4C0BD2363ABABB6470FBA5415985AA /* QuartzCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 413D76B2D3D83A298128F55831EC6B0C /* QuartzCore.framework */; };
+		30E3D706C5A695A321420A74C0C95623 /* enc_if.h in Headers */ = {isa = PBXBuildFile; fileRef = 3798D0957647302FC192143ADD660505 /* enc_if.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3248DF5D7CD66C988D45537906CECD4E /* wavreader.h in Headers */ = {isa = PBXBuildFile; fileRef = 71E1C90FBF416A9705894E77A976EAA2 /* wavreader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3725C776B5AEA8B5477C5FBDB1F70245 /* NarrowBandWavToAmr.mm in Sources */ = {isa = PBXBuildFile; fileRef = E746D0E8845AB5AEBEB7ACF2B55AF156 /* NarrowBandWavToAmr.mm */; };
+		40039E0AF0D764360B1D4FC4F7950D2E /* UIApplication+StrictKeyWindow.h in Headers */ = {isa = PBXBuildFile; fileRef = 99A67367E018411D614EC8536A8A1C5B /* UIApplication+StrictKeyWindow.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5DAFDCBF172DB4C46D4A6CD6050763AD /* MWVoiceConverter.mm in Sources */ = {isa = PBXBuildFile; fileRef = AE8D81125C6406DB5BE964D213647C63 /* MWVoiceConverter.mm */; };
+		5E795D70D766B9CD7E96369EFBC00723 /* Pods-MWVoiceConverter_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = F682140CD8E78052D8FAA6B632FEDE44 /* Pods-MWVoiceConverter_Example-dummy.m */; };
+		64C49E75A9AAB48356BAF7FC2950FB92 /* AudioToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 176CAF7556DD9264CE526BBB2594B87D /* AudioToolbox.framework */; };
+		6DBC8EB7532E931C2FBDA71D1E0B66A4 /* FBSnapshotTestCase-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1ADA6E655DC84D06359BD0ED5E36C783 /* FBSnapshotTestCase-dummy.m */; };
+		70F688EC2577E2CFA0D6DD090BE25BA1 /* interf_dec.h in Headers */ = {isa = PBXBuildFile; fileRef = 106FC99F8E8B2DE697246080A76596B1 /* interf_dec.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7C653F69B75B6153D8262C2540751D7B /* MWVoiceConverter-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = ECDFB4D23BAB373258C850AE4A7C4A85 /* MWVoiceConverter-dummy.m */; };
+		8826D61CACE89272BF283A7FF8A81296 /* if_rom.h in Headers */ = {isa = PBXBuildFile; fileRef = 0237819ECBA30FD40219B1E0BAA9106A /* if_rom.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		88396E68DC05A379282F3B374F75F43C /* FBSnapshotTestController.m in Sources */ = {isa = PBXBuildFile; fileRef = 7E1B7EA746BF6557FD565BAE12AF9198 /* FBSnapshotTestController.m */; };
+		8CE3BF0ACE07EA42DD5DAC871BF4B767 /* FBSnapshotTestCase.m in Sources */ = {isa = PBXBuildFile; fileRef = 277B6BE10C665F515606A22FD60C6DCC /* FBSnapshotTestCase.m */; };
+		8E56B666BE3942A741BDC9677926E076 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C84AEE4D81EF3EE1D7E491C8869B5953 /* Foundation.framework */; };
+		90142C6259374E18E640396A59AD379A /* FBSnapshotTestController.h in Headers */ = {isa = PBXBuildFile; fileRef = AE9FF9459FBCDC4AF88FB6B5A4CC1439 /* FBSnapshotTestController.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		973B15E8828C47A21096DD119314789F /* WidthBandWavToAmr.mm in Sources */ = {isa = PBXBuildFile; fileRef = 7F12068855CA54D759BD7051F4547826 /* WidthBandWavToAmr.mm */; };
+		9D65089019D558E5A9661F2DCAD20313 /* SwiftSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3F0D66CF296ABBC57EC4D0452397E235 /* SwiftSupport.swift */; };
+		9E74B993ADD403D80F04416CE2615469 /* interf_enc.h in Headers */ = {isa = PBXBuildFile; fileRef = 65CA0C61493EFEDA301F68A495CFD56A /* interf_enc.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A1186B8C3DF21FB8FFA350EFE37D77E9 /* Pods-MWVoiceConverter_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = C037E687A78334861FAA14BBEACFDFA7 /* Pods-MWVoiceConverter_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A525E29E0A8079B35B793D8A2B5FBDF2 /* UIImage+Snapshot.m in Sources */ = {isa = PBXBuildFile; fileRef = D872A3EE224412D4057C234FBC629F9C /* UIImage+Snapshot.m */; };
+		AA00EBD91DB8E07882DE3829B97018E0 /* wavwriter.h in Headers */ = {isa = PBXBuildFile; fileRef = DF33341258724B97F0F1E0D6F294307C /* wavwriter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B5C39148622B27C6C3B918095B381BE0 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 8AB35F8169314389C63581496D33E096 /* AVFoundation.framework */; };
+		B74CD6E6EBEA0B642776BCB37850415D /* UIImage+Snapshot.h in Headers */ = {isa = PBXBuildFile; fileRef = 284833D18C244D2B42966B6EE425AA59 /* UIImage+Snapshot.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		B87F4ABAD223FB0613CB01C110B0DEC9 /* Pods-MWVoiceConverter_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 22C3B072ADBD8C5B73C2BF9B903B8795 /* Pods-MWVoiceConverter_Tests-dummy.m */; };
+		B9FB454957A11E695EBFF96886878B30 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C84AEE4D81EF3EE1D7E491C8869B5953 /* Foundation.framework */; };
+		BD4953074A12E769ED4E6C94F5E73694 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C2EC475579FA93A37BD9E97533FAEC6E /* UIKit.framework */; };
+		BF74852A84C621629A79324064664EBB /* MWVoiceConverter.h in Headers */ = {isa = PBXBuildFile; fileRef = 2B458AC9E0B4B8C319B1B434F9D8936F /* MWVoiceConverter.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C49D52712466511E332C952834C81FE1 /* FBSnapshotTestCasePlatform.h in Headers */ = {isa = PBXBuildFile; fileRef = 88B1DEEBF6316A84D7413645212492FF /* FBSnapshotTestCasePlatform.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		CA63ADACAC6C2BF1E30108E6BEF68A09 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C84AEE4D81EF3EE1D7E491C8869B5953 /* Foundation.framework */; };
+		D04AAC8B22E4A4DC4F39891C4E52F251 /* UIImage+Diff.h in Headers */ = {isa = PBXBuildFile; fileRef = 96187BF3038121CC146335E9FF0B0AFF /* UIImage+Diff.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		E2409285B9772F1F5F8161378FB04916 /* Pods-MWVoiceConverter_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8BC77FB80D773696EF722277B8501A9A /* Pods-MWVoiceConverter_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		E8AC509D18EBF21B1FEA909652A01108 /* FBSnapshotTestCasePlatform.m in Sources */ = {isa = PBXBuildFile; fileRef = 6ABB3EB3CCC5BCA82F40FE8DC87BB778 /* FBSnapshotTestCasePlatform.m */; };
+		EB1B4228B742D4B30A7E2D150FDC05EF /* wavreader.c in Sources */ = {isa = PBXBuildFile; fileRef = 6F237FCE10EF8C964FE5FEEBA4BAD61B /* wavreader.c */; };
+		F1AAAE00BB32B733B238E2B4E8424506 /* UIImage+Compare.h in Headers */ = {isa = PBXBuildFile; fileRef = 656116C8FA5458F45D4707110C9530EC /* UIImage+Compare.h */; settings = {ATTRIBUTES = (Private, ); }; };
+		F720FAF13A108CE6901E0A8B0580E1E8 /* FBSnapshotTestCase-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8E5923010B02074CAA9AAF6EA02D66AA /* FBSnapshotTestCase-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		F832BF29B9EFA492058D28DE8A80DF56 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = C84AEE4D81EF3EE1D7E491C8869B5953 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		2D3EA55B5E7772A6799A060D246E9CA1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A74D108AFD7585450FF1CE7F8D260962;
+			remoteInfo = MWVoiceConverter;
+		};
+		9B3B5A59BBEE0F0747C2A7F28B75A8EE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 98A98149697C80CEF8D5772791E92E66;
+			remoteInfo = FBSnapshotTestCase;
+		};
+		D3A40409719CFBCFDF7F91CBD17B25BE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 06EC26E9303C6E2CD9475D0443173BB7;
+			remoteInfo = "Pods-MWVoiceConverter_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		0237819ECBA30FD40219B1E0BAA9106A /* if_rom.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = if_rom.h; path = MWVoiceConverter/LibCover/converter/if_rom.h; sourceTree = "<group>"; };
+		0771455A06803593D9023D76CD952ABB /* Pods-MWVoiceConverter_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWVoiceConverter_Example.release.xcconfig"; sourceTree = "<group>"; };
+		0F538C426803AE34255FC6E35B408CCA /* UIApplication+StrictKeyWindow.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIApplication+StrictKeyWindow.m"; path = "FBSnapshotTestCase/Categories/UIApplication+StrictKeyWindow.m"; sourceTree = "<group>"; };
+		106FC99F8E8B2DE697246080A76596B1 /* interf_dec.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = interf_dec.h; path = MWVoiceConverter/LibCover/converter/interf_dec.h; sourceTree = "<group>"; };
+		176CAF7556DD9264CE526BBB2594B87D /* AudioToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AudioToolbox.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/AudioToolbox.framework; sourceTree = DEVELOPER_DIR; };
+		1A96492AFE8C941CF9DC30B48E7B57B2 /* MWVoiceConverter.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MWVoiceConverter.debug.xcconfig; sourceTree = "<group>"; };
+		1ADA6E655DC84D06359BD0ED5E36C783 /* FBSnapshotTestCase-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "FBSnapshotTestCase-dummy.m"; sourceTree = "<group>"; };
+		1DEE733F5D6FB58E13F59B900CDE8D59 /* Pods-MWVoiceConverter_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWVoiceConverter_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		22C3B072ADBD8C5B73C2BF9B903B8795 /* Pods-MWVoiceConverter_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MWVoiceConverter_Tests-dummy.m"; sourceTree = "<group>"; };
+		235A78CFFA6D8B8D86CACD733531CB13 /* UIImage+Compare.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Compare.m"; path = "FBSnapshotTestCase/Categories/UIImage+Compare.m"; sourceTree = "<group>"; };
+		277B6BE10C665F515606A22FD60C6DCC /* FBSnapshotTestCase.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FBSnapshotTestCase.m; path = FBSnapshotTestCase/FBSnapshotTestCase.m; sourceTree = "<group>"; };
+		284833D18C244D2B42966B6EE425AA59 /* UIImage+Snapshot.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Snapshot.h"; path = "FBSnapshotTestCase/Categories/UIImage+Snapshot.h"; sourceTree = "<group>"; };
+		2A82824A24A543460696750B050798F9 /* dec_if.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = dec_if.h; path = MWVoiceConverter/LibCover/converter/dec_if.h; sourceTree = "<group>"; };
+		2B458AC9E0B4B8C319B1B434F9D8936F /* MWVoiceConverter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MWVoiceConverter.h; path = MWVoiceConverter/LibCover/converter/MWVoiceConverter.h; sourceTree = "<group>"; };
+		2B838D0001EDD8442FA8B7415E872301 /* Pods_MWVoiceConverter_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_MWVoiceConverter_Example.framework; path = "Pods-MWVoiceConverter_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		3798D0957647302FC192143ADD660505 /* enc_if.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = enc_if.h; path = MWVoiceConverter/LibCover/converter/enc_if.h; sourceTree = "<group>"; };
+		3F0D66CF296ABBC57EC4D0452397E235 /* SwiftSupport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SwiftSupport.swift; path = FBSnapshotTestCase/SwiftSupport.swift; sourceTree = "<group>"; };
+		3F3E2C9099F96D4F52BE6BAE77935998 /* Pods-MWVoiceConverter_Tests-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-MWVoiceConverter_Tests-frameworks.sh"; sourceTree = "<group>"; };
+		413D76B2D3D83A298128F55831EC6B0C /* QuartzCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = QuartzCore.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/QuartzCore.framework; sourceTree = DEVELOPER_DIR; };
+		42F52A6138B2EE346FE583A275576FC9 /* Pods-MWVoiceConverter_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWVoiceConverter_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		4314D342E07222A8DB94F28053150BC0 /* MWVoiceConverter.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MWVoiceConverter.modulemap; sourceTree = "<group>"; };
+		43A02A8D452ED7AE6CAFE27628FB36A1 /* libvo-amrwbenc.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = "libvo-amrwbenc.a"; path = "MWVoiceConverter/LibCover/lib/libvo-amrwbenc.a"; sourceTree = "<group>"; };
+		4568279DE47DC3AB91598E1317503995 /* UIImage+Diff.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Diff.m"; path = "FBSnapshotTestCase/Categories/UIImage+Diff.m"; sourceTree = "<group>"; };
+		4C6513B09838318BD763CFD5390D1DE0 /* FBSnapshotTestCase.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSnapshotTestCase.release.xcconfig; sourceTree = "<group>"; };
+		5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = FBSnapshotTestCase.framework; path = FBSnapshotTestCase.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		5DDA6213A6AEFCDA881C1958253E6B9A /* NarrowBandWavToAmr.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = NarrowBandWavToAmr.h; path = MWVoiceConverter/LibCover/converter/NarrowBandWavToAmr.h; sourceTree = "<group>"; };
+		5FCD3D66445E001EF171A500B8CB8EC8 /* MWVoiceConverter-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MWVoiceConverter-prefix.pch"; sourceTree = "<group>"; };
+		656116C8FA5458F45D4707110C9530EC /* UIImage+Compare.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Compare.h"; path = "FBSnapshotTestCase/Categories/UIImage+Compare.h"; sourceTree = "<group>"; };
+		65CA0C61493EFEDA301F68A495CFD56A /* interf_enc.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = interf_enc.h; path = MWVoiceConverter/LibCover/converter/interf_enc.h; sourceTree = "<group>"; };
+		6ABB3EB3CCC5BCA82F40FE8DC87BB778 /* FBSnapshotTestCasePlatform.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FBSnapshotTestCasePlatform.m; path = FBSnapshotTestCase/FBSnapshotTestCasePlatform.m; sourceTree = "<group>"; };
+		6F237FCE10EF8C964FE5FEEBA4BAD61B /* wavreader.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wavreader.c; path = MWVoiceConverter/LibCover/converter/wavreader.c; sourceTree = "<group>"; };
+		6FEE2E1C92B0BD9FD2E21295FEE9C23D /* MWVoiceConverter-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MWVoiceConverter-Info.plist"; sourceTree = "<group>"; };
+		7128ECA07D21DFAB6206B32DE1820283 /* Pods-MWVoiceConverter_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-MWVoiceConverter_Example-frameworks.sh"; sourceTree = "<group>"; };
+		71E1C90FBF416A9705894E77A976EAA2 /* wavreader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = wavreader.h; path = MWVoiceConverter/LibCover/converter/wavreader.h; sourceTree = "<group>"; };
+		76B0ED7377CD931B51F6F466C1651DF2 /* Pods_MWVoiceConverter_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_MWVoiceConverter_Tests.framework; path = "Pods-MWVoiceConverter_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		7A7AC936C96FB28BE3FDF79867F533FA /* libopencore-amrnb.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = "libopencore-amrnb.a"; path = "MWVoiceConverter/LibCover/lib/libopencore-amrnb.a"; sourceTree = "<group>"; };
+		7BE3EAAE8B81D12687675E1ACC084BD9 /* MWVoiceConverter.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = MWVoiceConverter.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		7E1B7EA746BF6557FD565BAE12AF9198 /* FBSnapshotTestController.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = FBSnapshotTestController.m; path = FBSnapshotTestCase/FBSnapshotTestController.m; sourceTree = "<group>"; };
+		7F12068855CA54D759BD7051F4547826 /* WidthBandWavToAmr.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = WidthBandWavToAmr.mm; path = MWVoiceConverter/LibCover/converter/WidthBandWavToAmr.mm; sourceTree = "<group>"; };
+		827753961DA22E16D9EC5F8F311ADDCD /* MWVoiceConverter.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MWVoiceConverter.framework; path = MWVoiceConverter.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		88B1DEEBF6316A84D7413645212492FF /* FBSnapshotTestCasePlatform.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBSnapshotTestCasePlatform.h; path = FBSnapshotTestCase/FBSnapshotTestCasePlatform.h; sourceTree = "<group>"; };
+		8AB35F8169314389C63581496D33E096 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/AVFoundation.framework; sourceTree = DEVELOPER_DIR; };
+		8BC77FB80D773696EF722277B8501A9A /* Pods-MWVoiceConverter_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-MWVoiceConverter_Example-umbrella.h"; sourceTree = "<group>"; };
+		8E5923010B02074CAA9AAF6EA02D66AA /* FBSnapshotTestCase-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FBSnapshotTestCase-umbrella.h"; sourceTree = "<group>"; };
+		9468E867498BBAF36F9AFFE4845F8B09 /* FBSnapshotTestCase.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = FBSnapshotTestCase.debug.xcconfig; sourceTree = "<group>"; };
+		95F1B9B6FF3A215EFB83470351D9B602 /* Pods-MWVoiceConverter_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWVoiceConverter_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		96187BF3038121CC146335E9FF0B0AFF /* UIImage+Diff.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImage+Diff.h"; path = "FBSnapshotTestCase/Categories/UIImage+Diff.h"; sourceTree = "<group>"; };
+		981FAAF4C00544AB909419E46AC6DCAC /* Pods-MWVoiceConverter_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWVoiceConverter_Tests-Info.plist"; sourceTree = "<group>"; };
+		99A67367E018411D614EC8536A8A1C5B /* UIApplication+StrictKeyWindow.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIApplication+StrictKeyWindow.h"; path = "FBSnapshotTestCase/Categories/UIApplication+StrictKeyWindow.h"; sourceTree = "<group>"; };
+		9BBAB7604942706563AD5BB301F99B48 /* Pods-MWVoiceConverter_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MWVoiceConverter_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		9CE538DF16334C0104FBA32231027B1B /* Pods-MWVoiceConverter_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MWVoiceConverter_Tests.modulemap"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A1A26861F73A88E8D2FFCBCE81370655 /* Pods-MWVoiceConverter_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWVoiceConverter_Example-Info.plist"; sourceTree = "<group>"; };
+		A1ACF53811F3F40789069901F48CA1B6 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
+		AE8D81125C6406DB5BE964D213647C63 /* MWVoiceConverter.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = MWVoiceConverter.mm; path = MWVoiceConverter/LibCover/converter/MWVoiceConverter.mm; sourceTree = "<group>"; };
+		AE9FF9459FBCDC4AF88FB6B5A4CC1439 /* FBSnapshotTestController.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBSnapshotTestController.h; path = FBSnapshotTestCase/FBSnapshotTestController.h; sourceTree = "<group>"; };
+		B47E480FB35A00B11DFA263A62DCC48B /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		B626536CC288BEF3651EA72EE18EC667 /* WidthBandWavToAmr.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = WidthBandWavToAmr.h; path = MWVoiceConverter/LibCover/converter/WidthBandWavToAmr.h; sourceTree = "<group>"; };
+		B7103CA00AED20722C5B69CA5B4F6938 /* FBSnapshotTestCase-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "FBSnapshotTestCase-Info.plist"; sourceTree = "<group>"; };
+		C037E687A78334861FAA14BBEACFDFA7 /* Pods-MWVoiceConverter_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-MWVoiceConverter_Tests-umbrella.h"; sourceTree = "<group>"; };
+		C2EC475579FA93A37BD9E97533FAEC6E /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/UIKit.framework; sourceTree = DEVELOPER_DIR; };
+		C84AEE4D81EF3EE1D7E491C8869B5953 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		CBFF6C5FD9C3A84274A9314D3E940B6E /* FBSnapshotTestCase.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = FBSnapshotTestCase.modulemap; sourceTree = "<group>"; };
+		D08CEBB9BDD9EF7A662ECFC0305C169E /* FBSnapshotTestCase-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "FBSnapshotTestCase-prefix.pch"; sourceTree = "<group>"; };
+		D1D3779E8DBF352B4B5F37DEE4D66E1D /* MWVoiceConverter.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MWVoiceConverter.release.xcconfig; sourceTree = "<group>"; };
+		D872A3EE224412D4057C234FBC629F9C /* UIImage+Snapshot.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImage+Snapshot.m"; path = "FBSnapshotTestCase/Categories/UIImage+Snapshot.m"; sourceTree = "<group>"; };
+		D8865BF5738A3264A29ECE250AE44EC4 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		DCC8EE05B249A2F4DBC02504B760FF7E /* Pods-MWVoiceConverter_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MWVoiceConverter_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		DF33341258724B97F0F1E0D6F294307C /* wavwriter.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = wavwriter.h; path = MWVoiceConverter/LibCover/converter/wavwriter.h; sourceTree = "<group>"; };
+		E1E6DE6489772A822FCFD53C02AD9A5F /* Pods-MWVoiceConverter_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWVoiceConverter_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		E746D0E8845AB5AEBEB7ACF2B55AF156 /* NarrowBandWavToAmr.mm */ = {isa = PBXFileReference; includeInIndex = 1; name = NarrowBandWavToAmr.mm; path = MWVoiceConverter/LibCover/converter/NarrowBandWavToAmr.mm; sourceTree = "<group>"; };
+		EB3B81ADEA560E318903EC8461E9DCA4 /* wavwriter.c */ = {isa = PBXFileReference; includeInIndex = 1; name = wavwriter.c; path = MWVoiceConverter/LibCover/converter/wavwriter.c; sourceTree = "<group>"; };
+		EBA6AF1C0445EDBBA0BE48FC351DB263 /* MWVoiceConverter-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MWVoiceConverter-umbrella.h"; sourceTree = "<group>"; };
+		ECDFB4D23BAB373258C850AE4A7C4A85 /* MWVoiceConverter-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MWVoiceConverter-dummy.m"; sourceTree = "<group>"; };
+		F5740246285302B78B2C52331367C694 /* libopencore-amrwb.a */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = archive.ar; name = "libopencore-amrwb.a"; path = "MWVoiceConverter/LibCover/lib/libopencore-amrwb.a"; sourceTree = "<group>"; };
+		F682140CD8E78052D8FAA6B632FEDE44 /* Pods-MWVoiceConverter_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MWVoiceConverter_Example-dummy.m"; sourceTree = "<group>"; };
+		F8B8DF8EC272D8200AC185700B12A7BB /* Pods-MWVoiceConverter_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MWVoiceConverter_Example.modulemap"; sourceTree = "<group>"; };
+		FBF478AF5DAF72D8B356A26306CBB738 /* Pods-MWVoiceConverter_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWVoiceConverter_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		FEE661E58CA6655B39AA49AA4C021C33 /* FBSnapshotTestCase.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = FBSnapshotTestCase.h; path = FBSnapshotTestCase/FBSnapshotTestCase.h; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		285FE12EF8443DCCD7C3EFFBF5B5C3FE /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8E56B666BE3942A741BDC9677926E076 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		449452EFE1F845F83AEEBFDC2C650E23 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				64C49E75A9AAB48356BAF7FC2950FB92 /* AudioToolbox.framework in Frameworks */,
+				B5C39148622B27C6C3B918095B381BE0 /* AVFoundation.framework in Frameworks */,
+				B9FB454957A11E695EBFF96886878B30 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E581515110D66F94F80A6937831489A1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CA63ADACAC6C2BF1E30108E6BEF68A09 /* Foundation.framework in Frameworks */,
+				2E4C0BD2363ABABB6470FBA5415985AA /* QuartzCore.framework in Frameworks */,
+				BD4953074A12E769ED4E6C94F5E73694 /* UIKit.framework in Frameworks */,
+				121439AB6B4061E1B6222256817548FA /* XCTest.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F66CB07CD3710B50E9F5E28992E4E144 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F832BF29B9EFA492058D28DE8A80DF56 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06301D471EEF16EC68661E93402728F6 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				B47E480FB35A00B11DFA263A62DCC48B /* LICENSE */,
+				7BE3EAAE8B81D12687675E1ACC084BD9 /* MWVoiceConverter.podspec */,
+				D8865BF5738A3264A29ECE250AE44EC4 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		112A74E3D3CF11D69D67FDE7A4896F9F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				176CAF7556DD9264CE526BBB2594B87D /* AudioToolbox.framework */,
+				8AB35F8169314389C63581496D33E096 /* AVFoundation.framework */,
+				C84AEE4D81EF3EE1D7E491C8869B5953 /* Foundation.framework */,
+				413D76B2D3D83A298128F55831EC6B0C /* QuartzCore.framework */,
+				C2EC475579FA93A37BD9E97533FAEC6E /* UIKit.framework */,
+				A1ACF53811F3F40789069901F48CA1B6 /* XCTest.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		1441EFA3F56DA6488B14F91059A852FD /* Pods-MWVoiceConverter_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				9CE538DF16334C0104FBA32231027B1B /* Pods-MWVoiceConverter_Tests.modulemap */,
+				DCC8EE05B249A2F4DBC02504B760FF7E /* Pods-MWVoiceConverter_Tests-acknowledgements.markdown */,
+				1DEE733F5D6FB58E13F59B900CDE8D59 /* Pods-MWVoiceConverter_Tests-acknowledgements.plist */,
+				22C3B072ADBD8C5B73C2BF9B903B8795 /* Pods-MWVoiceConverter_Tests-dummy.m */,
+				3F3E2C9099F96D4F52BE6BAE77935998 /* Pods-MWVoiceConverter_Tests-frameworks.sh */,
+				981FAAF4C00544AB909419E46AC6DCAC /* Pods-MWVoiceConverter_Tests-Info.plist */,
+				C037E687A78334861FAA14BBEACFDFA7 /* Pods-MWVoiceConverter_Tests-umbrella.h */,
+				E1E6DE6489772A822FCFD53C02AD9A5F /* Pods-MWVoiceConverter_Tests.debug.xcconfig */,
+				FBF478AF5DAF72D8B356A26306CBB738 /* Pods-MWVoiceConverter_Tests.release.xcconfig */,
+			);
+			name = "Pods-MWVoiceConverter_Tests";
+			path = "Target Support Files/Pods-MWVoiceConverter_Tests";
+			sourceTree = "<group>";
+		};
+		235775460667D05AB3E1247A13D607F4 /* Pods-MWVoiceConverter_Example */ = {
+			isa = PBXGroup;
+			children = (
+				F8B8DF8EC272D8200AC185700B12A7BB /* Pods-MWVoiceConverter_Example.modulemap */,
+				9BBAB7604942706563AD5BB301F99B48 /* Pods-MWVoiceConverter_Example-acknowledgements.markdown */,
+				42F52A6138B2EE346FE583A275576FC9 /* Pods-MWVoiceConverter_Example-acknowledgements.plist */,
+				F682140CD8E78052D8FAA6B632FEDE44 /* Pods-MWVoiceConverter_Example-dummy.m */,
+				7128ECA07D21DFAB6206B32DE1820283 /* Pods-MWVoiceConverter_Example-frameworks.sh */,
+				A1A26861F73A88E8D2FFCBCE81370655 /* Pods-MWVoiceConverter_Example-Info.plist */,
+				8BC77FB80D773696EF722277B8501A9A /* Pods-MWVoiceConverter_Example-umbrella.h */,
+				95F1B9B6FF3A215EFB83470351D9B602 /* Pods-MWVoiceConverter_Example.debug.xcconfig */,
+				0771455A06803593D9023D76CD952ABB /* Pods-MWVoiceConverter_Example.release.xcconfig */,
+			);
+			name = "Pods-MWVoiceConverter_Example";
+			path = "Target Support Files/Pods-MWVoiceConverter_Example";
+			sourceTree = "<group>";
+		};
+		3ED3E7067609610596271AE3AA5B35AD /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BB328AE26D066646CB5699FA310FE901 /* MWVoiceConverter */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		40BB81DC565CAA78CFEE2658779BF78B /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				7A7AC936C96FB28BE3FDF79867F533FA /* libopencore-amrnb.a */,
+				F5740246285302B78B2C52331367C694 /* libopencore-amrwb.a */,
+				43A02A8D452ED7AE6CAFE27628FB36A1 /* libvo-amrwbenc.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4BA2479549DD918290454B1CDCD0B92B /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				FEE661E58CA6655B39AA49AA4C021C33 /* FBSnapshotTestCase.h */,
+				277B6BE10C665F515606A22FD60C6DCC /* FBSnapshotTestCase.m */,
+				88B1DEEBF6316A84D7413645212492FF /* FBSnapshotTestCasePlatform.h */,
+				6ABB3EB3CCC5BCA82F40FE8DC87BB778 /* FBSnapshotTestCasePlatform.m */,
+				AE9FF9459FBCDC4AF88FB6B5A4CC1439 /* FBSnapshotTestController.h */,
+				7E1B7EA746BF6557FD565BAE12AF9198 /* FBSnapshotTestController.m */,
+				99A67367E018411D614EC8536A8A1C5B /* UIApplication+StrictKeyWindow.h */,
+				0F538C426803AE34255FC6E35B408CCA /* UIApplication+StrictKeyWindow.m */,
+				656116C8FA5458F45D4707110C9530EC /* UIImage+Compare.h */,
+				235A78CFFA6D8B8D86CACD733531CB13 /* UIImage+Compare.m */,
+				96187BF3038121CC146335E9FF0B0AFF /* UIImage+Diff.h */,
+				4568279DE47DC3AB91598E1317503995 /* UIImage+Diff.m */,
+				284833D18C244D2B42966B6EE425AA59 /* UIImage+Snapshot.h */,
+				D872A3EE224412D4057C234FBC629F9C /* UIImage+Snapshot.m */,
+			);
+			name = Core;
+			sourceTree = "<group>";
+		};
+		7111688E0207C9CC3963FDA5B1EA59F5 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				4314D342E07222A8DB94F28053150BC0 /* MWVoiceConverter.modulemap */,
+				ECDFB4D23BAB373258C850AE4A7C4A85 /* MWVoiceConverter-dummy.m */,
+				6FEE2E1C92B0BD9FD2E21295FEE9C23D /* MWVoiceConverter-Info.plist */,
+				5FCD3D66445E001EF171A500B8CB8EC8 /* MWVoiceConverter-prefix.pch */,
+				EBA6AF1C0445EDBBA0BE48FC351DB263 /* MWVoiceConverter-umbrella.h */,
+				1A96492AFE8C941CF9DC30B48E7B57B2 /* MWVoiceConverter.debug.xcconfig */,
+				D1D3779E8DBF352B4B5F37DEE4D66E1D /* MWVoiceConverter.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/MWVoiceConverter";
+			sourceTree = "<group>";
+		};
+		906402ECC4C6C5EB58DD365FD2C64E92 /* SwiftSupport */ = {
+			isa = PBXGroup;
+			children = (
+				3F0D66CF296ABBC57EC4D0452397E235 /* SwiftSupport.swift */,
+			);
+			name = SwiftSupport;
+			sourceTree = "<group>";
+		};
+		A727CA5EF6DA0CAC96E8E8E5B9274A4B /* LibCover */ = {
+			isa = PBXGroup;
+			children = (
+				2A82824A24A543460696750B050798F9 /* dec_if.h */,
+				3798D0957647302FC192143ADD660505 /* enc_if.h */,
+				0237819ECBA30FD40219B1E0BAA9106A /* if_rom.h */,
+				106FC99F8E8B2DE697246080A76596B1 /* interf_dec.h */,
+				65CA0C61493EFEDA301F68A495CFD56A /* interf_enc.h */,
+				2B458AC9E0B4B8C319B1B434F9D8936F /* MWVoiceConverter.h */,
+				AE8D81125C6406DB5BE964D213647C63 /* MWVoiceConverter.mm */,
+				5DDA6213A6AEFCDA881C1958253E6B9A /* NarrowBandWavToAmr.h */,
+				E746D0E8845AB5AEBEB7ACF2B55AF156 /* NarrowBandWavToAmr.mm */,
+				6F237FCE10EF8C964FE5FEEBA4BAD61B /* wavreader.c */,
+				71E1C90FBF416A9705894E77A976EAA2 /* wavreader.h */,
+				EB3B81ADEA560E318903EC8461E9DCA4 /* wavwriter.c */,
+				DF33341258724B97F0F1E0D6F294307C /* wavwriter.h */,
+				B626536CC288BEF3651EA72EE18EC667 /* WidthBandWavToAmr.h */,
+				7F12068855CA54D759BD7051F4547826 /* WidthBandWavToAmr.mm */,
+				40BB81DC565CAA78CFEE2658779BF78B /* Frameworks */,
+			);
+			name = LibCover;
+			sourceTree = "<group>";
+		};
+		B69B2ECE2D2C9A3924A9231138CE0BBC /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				CBFF6C5FD9C3A84274A9314D3E940B6E /* FBSnapshotTestCase.modulemap */,
+				1ADA6E655DC84D06359BD0ED5E36C783 /* FBSnapshotTestCase-dummy.m */,
+				B7103CA00AED20722C5B69CA5B4F6938 /* FBSnapshotTestCase-Info.plist */,
+				D08CEBB9BDD9EF7A662ECFC0305C169E /* FBSnapshotTestCase-prefix.pch */,
+				8E5923010B02074CAA9AAF6EA02D66AA /* FBSnapshotTestCase-umbrella.h */,
+				9468E867498BBAF36F9AFFE4845F8B09 /* FBSnapshotTestCase.debug.xcconfig */,
+				4C6513B09838318BD763CFD5390D1DE0 /* FBSnapshotTestCase.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/FBSnapshotTestCase";
+			sourceTree = "<group>";
+		};
+		BB328AE26D066646CB5699FA310FE901 /* MWVoiceConverter */ = {
+			isa = PBXGroup;
+			children = (
+				A727CA5EF6DA0CAC96E8E8E5B9274A4B /* LibCover */,
+				06301D471EEF16EC68661E93402728F6 /* Pod */,
+				7111688E0207C9CC3963FDA5B1EA59F5 /* Support Files */,
+			);
+			name = MWVoiceConverter;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		BD2D60DE56CBB8C87BA07E0C1CCD0592 /* FBSnapshotTestCase */ = {
+			isa = PBXGroup;
+			children = (
+				4BA2479549DD918290454B1CDCD0B92B /* Core */,
+				B69B2ECE2D2C9A3924A9231138CE0BBC /* Support Files */,
+				906402ECC4C6C5EB58DD365FD2C64E92 /* SwiftSupport */,
+			);
+			name = FBSnapshotTestCase;
+			path = FBSnapshotTestCase;
+			sourceTree = "<group>";
+		};
+		C4974BCB008AF13F0F43158C52EDB740 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				235775460667D05AB3E1247A13D607F4 /* Pods-MWVoiceConverter_Example */,
+				1441EFA3F56DA6488B14F91059A852FD /* Pods-MWVoiceConverter_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				3ED3E7067609610596271AE3AA5B35AD /* Development Pods */,
+				D68CA58901FBF589D75F5E40F1EAF5BA /* Frameworks */,
+				E81A37DBDE41E671312C56736544E2FA /* Pods */,
+				F69D7E26B825CBD107CA6AFC85634113 /* Products */,
+				C4974BCB008AF13F0F43158C52EDB740 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D68CA58901FBF589D75F5E40F1EAF5BA /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				112A74E3D3CF11D69D67FDE7A4896F9F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		E81A37DBDE41E671312C56736544E2FA /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				BD2D60DE56CBB8C87BA07E0C1CCD0592 /* FBSnapshotTestCase */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		F69D7E26B825CBD107CA6AFC85634113 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase.framework */,
+				827753961DA22E16D9EC5F8F311ADDCD /* MWVoiceConverter.framework */,
+				2B838D0001EDD8442FA8B7415E872301 /* Pods_MWVoiceConverter_Example.framework */,
+				76B0ED7377CD931B51F6F466C1651DF2 /* Pods_MWVoiceConverter_Tests.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		384DE8A8021C5DA5E256BCFEC3D478A9 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F720FAF13A108CE6901E0A8B0580E1E8 /* FBSnapshotTestCase-umbrella.h in Headers */,
+				00224C929D57F45B70E87359E719948D /* FBSnapshotTestCase.h in Headers */,
+				C49D52712466511E332C952834C81FE1 /* FBSnapshotTestCasePlatform.h in Headers */,
+				90142C6259374E18E640396A59AD379A /* FBSnapshotTestController.h in Headers */,
+				40039E0AF0D764360B1D4FC4F7950D2E /* UIApplication+StrictKeyWindow.h in Headers */,
+				F1AAAE00BB32B733B238E2B4E8424506 /* UIImage+Compare.h in Headers */,
+				D04AAC8B22E4A4DC4F39891C4E52F251 /* UIImage+Diff.h in Headers */,
+				B74CD6E6EBEA0B642776BCB37850415D /* UIImage+Snapshot.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4CA02CAD6CD4245D6EE6C2D647351CF8 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2409285B9772F1F5F8161378FB04916 /* Pods-MWVoiceConverter_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7E17298A000597AF6BB3373A5B39E8AA /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A1186B8C3DF21FB8FFA350EFE37D77E9 /* Pods-MWVoiceConverter_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEE7EC172082827A46E1701F09A8EB65 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				125A946DD048217DE109A1CA0D579501 /* dec_if.h in Headers */,
+				30E3D706C5A695A321420A74C0C95623 /* enc_if.h in Headers */,
+				8826D61CACE89272BF283A7FF8A81296 /* if_rom.h in Headers */,
+				70F688EC2577E2CFA0D6DD090BE25BA1 /* interf_dec.h in Headers */,
+				9E74B993ADD403D80F04416CE2615469 /* interf_enc.h in Headers */,
+				2457795A6948AC8E202F19D70C665D4C /* MWVoiceConverter-umbrella.h in Headers */,
+				BF74852A84C621629A79324064664EBB /* MWVoiceConverter.h in Headers */,
+				01A53B8FDD7AAA6C16F4061153101CA6 /* NarrowBandWavToAmr.h in Headers */,
+				3248DF5D7CD66C988D45537906CECD4E /* wavreader.h in Headers */,
+				AA00EBD91DB8E07882DE3829B97018E0 /* wavwriter.h in Headers */,
+				251D39697A5D0F90F971933822154005 /* WidthBandWavToAmr.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		06EC26E9303C6E2CD9475D0443173BB7 /* Pods-MWVoiceConverter_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 49410065930F1CF6A5C2D23E46C2B3CD /* Build configuration list for PBXNativeTarget "Pods-MWVoiceConverter_Example" */;
+			buildPhases = (
+				4CA02CAD6CD4245D6EE6C2D647351CF8 /* Headers */,
+				DFB132EDBA2028656AAA757A507BD0E8 /* Sources */,
+				285FE12EF8443DCCD7C3EFFBF5B5C3FE /* Frameworks */,
+				0983C50EC5A71D92FEE61B9A27784333 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D7C59425E230B15F2DCB6A3B9A0DCD3C /* PBXTargetDependency */,
+			);
+			name = "Pods-MWVoiceConverter_Example";
+			productName = "Pods-MWVoiceConverter_Example";
+			productReference = 2B838D0001EDD8442FA8B7415E872301 /* Pods_MWVoiceConverter_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		4D91632481E836D4E7B6F986D03F6608 /* Pods-MWVoiceConverter_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8B5754AED380B4808642744124D919BD /* Build configuration list for PBXNativeTarget "Pods-MWVoiceConverter_Tests" */;
+			buildPhases = (
+				7E17298A000597AF6BB3373A5B39E8AA /* Headers */,
+				ED6DA16AF4804CB6831AC93C687B717A /* Sources */,
+				F66CB07CD3710B50E9F5E28992E4E144 /* Frameworks */,
+				C05728771E82C573B5DCEAD43BF08FA5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				ED7AEB5E939155071CC715BF1A5B6029 /* PBXTargetDependency */,
+				B09260EAF9DF48FB05998ED0BF03A1B7 /* PBXTargetDependency */,
+			);
+			name = "Pods-MWVoiceConverter_Tests";
+			productName = "Pods-MWVoiceConverter_Tests";
+			productReference = 76B0ED7377CD931B51F6F466C1651DF2 /* Pods_MWVoiceConverter_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		98A98149697C80CEF8D5772791E92E66 /* FBSnapshotTestCase */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A38070E189561F257BBD5A0A55CACCCF /* Build configuration list for PBXNativeTarget "FBSnapshotTestCase" */;
+			buildPhases = (
+				384DE8A8021C5DA5E256BCFEC3D478A9 /* Headers */,
+				A48201AC594B2E6B09C0EE0396BC1377 /* Sources */,
+				E581515110D66F94F80A6937831489A1 /* Frameworks */,
+				5CC655F1A6C7A45A9693160581076BAE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = FBSnapshotTestCase;
+			productName = FBSnapshotTestCase;
+			productReference = 5C4F31330DFA99D699E4BDC8C3573D73 /* FBSnapshotTestCase.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		A74D108AFD7585450FF1CE7F8D260962 /* MWVoiceConverter */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 11ED0522823242846352DCEA137DAABD /* Build configuration list for PBXNativeTarget "MWVoiceConverter" */;
+			buildPhases = (
+				FEE7EC172082827A46E1701F09A8EB65 /* Headers */,
+				FBFDC50A2DD256F38811F53D433F8D04 /* Sources */,
+				449452EFE1F845F83AEEBFDC2C650E23 /* Frameworks */,
+				D9DC3DA438CD07AF835AC5BE8D3FABB7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MWVoiceConverter;
+			productName = MWVoiceConverter;
+			productReference = 827753961DA22E16D9EC5F8F311ADDCD /* MWVoiceConverter.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = F69D7E26B825CBD107CA6AFC85634113 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				98A98149697C80CEF8D5772791E92E66 /* FBSnapshotTestCase */,
+				A74D108AFD7585450FF1CE7F8D260962 /* MWVoiceConverter */,
+				06EC26E9303C6E2CD9475D0443173BB7 /* Pods-MWVoiceConverter_Example */,
+				4D91632481E836D4E7B6F986D03F6608 /* Pods-MWVoiceConverter_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0983C50EC5A71D92FEE61B9A27784333 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5CC655F1A6C7A45A9693160581076BAE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C05728771E82C573B5DCEAD43BF08FA5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D9DC3DA438CD07AF835AC5BE8D3FABB7 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A48201AC594B2E6B09C0EE0396BC1377 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6DBC8EB7532E931C2FBDA71D1E0B66A4 /* FBSnapshotTestCase-dummy.m in Sources */,
+				8CE3BF0ACE07EA42DD5DAC871BF4B767 /* FBSnapshotTestCase.m in Sources */,
+				E8AC509D18EBF21B1FEA909652A01108 /* FBSnapshotTestCasePlatform.m in Sources */,
+				88396E68DC05A379282F3B374F75F43C /* FBSnapshotTestController.m in Sources */,
+				9D65089019D558E5A9661F2DCAD20313 /* SwiftSupport.swift in Sources */,
+				11C410135C7E89353B480AC8DE0BFB77 /* UIApplication+StrictKeyWindow.m in Sources */,
+				2DCFF0CE0BD295F1D46D3247F36B192C /* UIImage+Compare.m in Sources */,
+				14AD81D52FAD9CF2C065C61FB00C3B4F /* UIImage+Diff.m in Sources */,
+				A525E29E0A8079B35B793D8A2B5FBDF2 /* UIImage+Snapshot.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DFB132EDBA2028656AAA757A507BD0E8 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5E795D70D766B9CD7E96369EFBC00723 /* Pods-MWVoiceConverter_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ED6DA16AF4804CB6831AC93C687B717A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B87F4ABAD223FB0613CB01C110B0DEC9 /* Pods-MWVoiceConverter_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FBFDC50A2DD256F38811F53D433F8D04 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C653F69B75B6153D8262C2540751D7B /* MWVoiceConverter-dummy.m in Sources */,
+				5DAFDCBF172DB4C46D4A6CD6050763AD /* MWVoiceConverter.mm in Sources */,
+				3725C776B5AEA8B5477C5FBDB1F70245 /* NarrowBandWavToAmr.mm in Sources */,
+				EB1B4228B742D4B30A7E2D150FDC05EF /* wavreader.c in Sources */,
+				0C4C8DED36D4CFBF7E30C6BD4DCC79FE /* wavwriter.c in Sources */,
+				973B15E8828C47A21096DD119314789F /* WidthBandWavToAmr.mm in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B09260EAF9DF48FB05998ED0BF03A1B7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-MWVoiceConverter_Example";
+			target = 06EC26E9303C6E2CD9475D0443173BB7 /* Pods-MWVoiceConverter_Example */;
+			targetProxy = D3A40409719CFBCFDF7F91CBD17B25BE /* PBXContainerItemProxy */;
+		};
+		D7C59425E230B15F2DCB6A3B9A0DCD3C /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MWVoiceConverter;
+			target = A74D108AFD7585450FF1CE7F8D260962 /* MWVoiceConverter */;
+			targetProxy = 2D3EA55B5E7772A6799A060D246E9CA1 /* PBXContainerItemProxy */;
+		};
+		ED7AEB5E939155071CC715BF1A5B6029 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = FBSnapshotTestCase;
+			target = 98A98149697C80CEF8D5772791E92E66 /* FBSnapshotTestCase */;
+			targetProxy = 9B3B5A59BBEE0F0747C2A7F28B75A8EE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1768247BA4D30D9D8295425ED3756CEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 95F1B9B6FF3A215EFB83470351D9B602 /* Pods-MWVoiceConverter_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWVoiceConverter_Example/Pods-MWVoiceConverter_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWVoiceConverter_Example/Pods-MWVoiceConverter_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		1BBD124ABAA777EFBAADF1346BF57224 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = D1D3779E8DBF352B4B5F37DEE4D66E1D /* MWVoiceConverter.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MWVoiceConverter/MWVoiceConverter-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MWVoiceConverter/MWVoiceConverter-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/MWVoiceConverter/MWVoiceConverter.modulemap";
+				PRODUCT_MODULE_NAME = MWVoiceConverter;
+				PRODUCT_NAME = MWVoiceConverter;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		3E39A517897BFCDD1DD7268CB1B69BE9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9468E867498BBAF36F9AFFE4845F8B09 /* FBSnapshotTestCase.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/FBSnapshotTestCase/FBSnapshotTestCase-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/FBSnapshotTestCase/FBSnapshotTestCase-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/FBSnapshotTestCase/FBSnapshotTestCase.modulemap";
+				PRODUCT_MODULE_NAME = FBSnapshotTestCase;
+				PRODUCT_NAME = FBSnapshotTestCase;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		5EC32C7D3E2124AE23F28B2012C938A3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1A96492AFE8C941CF9DC30B48E7B57B2 /* MWVoiceConverter.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MWVoiceConverter/MWVoiceConverter-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MWVoiceConverter/MWVoiceConverter-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/MWVoiceConverter/MWVoiceConverter.modulemap";
+				PRODUCT_MODULE_NAME = MWVoiceConverter;
+				PRODUCT_NAME = MWVoiceConverter;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		B99972BE4BFDB9D85C0112DE0D0F9206 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E1E6DE6489772A822FCFD53C02AD9A5F /* Pods-MWVoiceConverter_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWVoiceConverter_Tests/Pods-MWVoiceConverter_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWVoiceConverter_Tests/Pods-MWVoiceConverter_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		BF531801B332EDF71FA8F4F9667B86BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4C6513B09838318BD763CFD5390D1DE0 /* FBSnapshotTestCase.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/FBSnapshotTestCase/FBSnapshotTestCase-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/FBSnapshotTestCase/FBSnapshotTestCase-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/FBSnapshotTestCase/FBSnapshotTestCase.modulemap";
+				PRODUCT_MODULE_NAME = FBSnapshotTestCase;
+				PRODUCT_NAME = FBSnapshotTestCase;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		EB4BB263FCB6704E7D1C8EF9B8CB8948 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FBF478AF5DAF72D8B356A26306CBB738 /* Pods-MWVoiceConverter_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWVoiceConverter_Tests/Pods-MWVoiceConverter_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWVoiceConverter_Tests/Pods-MWVoiceConverter_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		FCFE1A5D0394339FDBCA582E71E18869 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0771455A06803593D9023D76CD952ABB /* Pods-MWVoiceConverter_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWVoiceConverter_Example/Pods-MWVoiceConverter_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWVoiceConverter_Example/Pods-MWVoiceConverter_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		11ED0522823242846352DCEA137DAABD /* Build configuration list for PBXNativeTarget "MWVoiceConverter" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5EC32C7D3E2124AE23F28B2012C938A3 /* Debug */,
+				1BBD124ABAA777EFBAADF1346BF57224 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		49410065930F1CF6A5C2D23E46C2B3CD /* Build configuration list for PBXNativeTarget "Pods-MWVoiceConverter_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1768247BA4D30D9D8295425ED3756CEF /* Debug */,
+				FCFE1A5D0394339FDBCA582E71E18869 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8B5754AED380B4808642744124D919BD /* Build configuration list for PBXNativeTarget "Pods-MWVoiceConverter_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B99972BE4BFDB9D85C0112DE0D0F9206 /* Debug */,
+				EB4BB263FCB6704E7D1C8EF9B8CB8948 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A38070E189561F257BBD5A0A55CACCCF /* Build configuration list for PBXNativeTarget "FBSnapshotTestCase" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3E39A517897BFCDD1DD7268CB1B69BE9 /* Debug */,
+				BF531801B332EDF71FA8F4F9667B86BC /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

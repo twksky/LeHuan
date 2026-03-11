@@ -1,0 +1,16 @@
+PODS:
+  - MWAmrRecord (0.1.0)
+
+DEPENDENCIES:
+  - MWAmrRecord (from `../`)
+
+EXTERNAL SOURCES:
+  MWAmrRecord:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MWAmrRecord: 6c3e96336c83f94dc38d7073d58676aea2be1ddc
+
+PODFILE CHECKSUM: e34cfc23311610a3d5dccf0ab48a00a1943299ba
+
+COCOAPODS: 1.11.3

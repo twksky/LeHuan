@@ -1,0 +1,38 @@
+{
+  "name": "MWApi",
+  "version": "1.10.4",
+  "summary": "默往网络请求框架",
+  "description": "1、修复bug:下载失败的判断加上状态判断",
+  "homepage": "git@192.168.199.108:ios/private_oc/MWApi.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "source": {
+    "git": "http://182.92.161.213/ios/private_oc/MWApi.git",
+    "tag": "1.10.4"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "dependencies": {
+    "YYModel": [
+
+    ],
+    "AFNetworking": [
+
+    ]
+  },
+  "source_files": "MWApi/Classes/**/*",
+  "public_header_files": "MWApi/Classes/{MWApi,MWApiDelegate,MWApiGroup,MWRequestModel,MWResponseModel,MWApiEnum,MWDownloadGroup,MWDownloadTask}.h",
+  "pod_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "user_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "static_framework": true
+}

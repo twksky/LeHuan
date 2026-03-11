@@ -1,0 +1,774 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		088C0CFEB561EE8CF14FB8EB7236C334 /* MWDataSync.h in Headers */ = {isa = PBXBuildFile; fileRef = DE6D7F45262273A8EDC3C9C09FE2E532 /* MWDataSync.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		08D3A1040A554F087CA81F48956A6A8E /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		371E493101D23EE3040103F512D80EBB /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		47ED1CF29919F25D3B04DA669CAE2546 /* MWDataSync.m in Sources */ = {isa = PBXBuildFile; fileRef = 514147BFB81CC4DBADB3777FF03C8225 /* MWDataSync.m */; };
+		6E6E12D7D73F15078622DD38DBDBDE1F /* Pods-MWDataSync_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F14F86DBCEDE3FE9402EB0BA79FC8ABC /* Pods-MWDataSync_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7A8C92DEE234B59983EEFF07A7D45D71 /* MWDataSync-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 82A3758265FA9685F91BF53A19BB3EA8 /* MWDataSync-dummy.m */; };
+		88FB667FEE4FCA51A83E770D8D22DC71 /* Pods-MWDataSync_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 14FB7EEC5631F95E6B4A7461D3655DFE /* Pods-MWDataSync_Tests-dummy.m */; };
+		B3A279AAF3896C0BD7CEE6A72ECA7193 /* Pods-MWDataSync_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D22D37041A00F9D83A4022ECC6D8BB6E /* Pods-MWDataSync_Example-dummy.m */; };
+		B84DD0A52048B9AB330372C771B00761 /* Pods-MWDataSync_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = A576268F5F628B8B954524F5932FA8E4 /* Pods-MWDataSync_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C416AABF05954B06FF93DF523E233AD3 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		EAA29A3F3D2E3003C963116DC04462B5 /* MWDataSync-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 0D971F36EBA714E523CC35B07A21F7CB /* MWDataSync-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		875363CF0DB78385A2DF349A2882EE63 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 4B37A53AE9F4F7BD00590436F7158984;
+			remoteInfo = "Pods-MWDataSync_Example";
+		};
+		C10AF0B3E410B7CB7515BD1347F91AEA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AD1CD988D2B506591B568C994CF5BACD;
+			remoteInfo = MWDataSync;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		034641874C4E3BAA5620CA5BB51D7BA8 /* Pods-MWDataSync_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MWDataSync_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		0359A5A4048FF41C5E458249D64AC03B /* MWDataSync-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MWDataSync-prefix.pch"; sourceTree = "<group>"; };
+		0D971F36EBA714E523CC35B07A21F7CB /* MWDataSync-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "MWDataSync-umbrella.h"; sourceTree = "<group>"; };
+		14185A006E44C55AACBFBD96F2BB06A8 /* Pods-MWDataSync_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWDataSync_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		14FB7EEC5631F95E6B4A7461D3655DFE /* Pods-MWDataSync_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MWDataSync_Tests-dummy.m"; sourceTree = "<group>"; };
+		166004505D6C720BB474C492611110C0 /* MWDataSync.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MWDataSync.debug.xcconfig; sourceTree = "<group>"; };
+		24D2939B40AC01606FBA5A856115D6C3 /* Pods-MWDataSync_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWDataSync_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		2B814F53A1BEA3C73008EBC5034F9FD5 /* Pods-MWDataSync_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-MWDataSync_Tests"; path = Pods_MWDataSync_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3C3B7EEECF526D2D3A80AB79E269C225 /* MWDataSync.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = MWDataSync.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		3F46033F427F5656F285095369CE4305 /* Pods-MWDataSync_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWDataSync_Tests-Info.plist"; sourceTree = "<group>"; };
+		4477B59DDF541886C3CA705C87198869 /* Pods-MWDataSync_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-MWDataSync_Example"; path = Pods_MWDataSync_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		514147BFB81CC4DBADB3777FF03C8225 /* MWDataSync.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = MWDataSync.m; path = MWDataSync/Classes/MWDataSync.m; sourceTree = "<group>"; };
+		5B68275043932245804110E7D913953C /* Pods-MWDataSync_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MWDataSync_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		6D997A96EEF67BA1AE9D35B4FC7DFAD1 /* Pods-MWDataSync_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MWDataSync_Tests.modulemap"; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		738A1368CD174230788CF2B3500A942C /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		82A3758265FA9685F91BF53A19BB3EA8 /* MWDataSync-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "MWDataSync-dummy.m"; sourceTree = "<group>"; };
+		840B4A501617AB453E84BA0B7D6953AF /* Pods-MWDataSync_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWDataSync_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		9A1C7786BF30A38CF4CD98D02FAC670E /* Pods-MWDataSync_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWDataSync_Example.release.xcconfig"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A16CA614B369F6F11E89B27F10954EE2 /* MWDataSync.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = MWDataSync.modulemap; sourceTree = "<group>"; };
+		A576268F5F628B8B954524F5932FA8E4 /* Pods-MWDataSync_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-MWDataSync_Tests-umbrella.h"; sourceTree = "<group>"; };
+		B49896894022C077746014ADD9BE7EF7 /* Pods-MWDataSync_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWDataSync_Example-Info.plist"; sourceTree = "<group>"; };
+		B79DAF1A8CDC5BC450064E92EF5AB2D4 /* MWDataSync */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = MWDataSync; path = MWDataSync.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		BAF9A2520982ACDC87E863458D1FAF97 /* Pods-MWDataSync_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWDataSync_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		CC8AAE38DC84F821445C6E9B04BBD147 /* Pods-MWDataSync_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWDataSync_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		D22D37041A00F9D83A4022ECC6D8BB6E /* Pods-MWDataSync_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MWDataSync_Example-dummy.m"; sourceTree = "<group>"; };
+		D73041127E4F3AAF6239B05465BCE5DE /* MWDataSync-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "MWDataSync-Info.plist"; sourceTree = "<group>"; };
+		DE6D7F45262273A8EDC3C9C09FE2E532 /* MWDataSync.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = MWDataSync.h; path = MWDataSync/Classes/MWDataSync.h; sourceTree = "<group>"; };
+		EDA97218DD8E3FEF4E26EACB7A6CAD30 /* MWDataSync.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MWDataSync.release.xcconfig; sourceTree = "<group>"; };
+		F14F86DBCEDE3FE9402EB0BA79FC8ABC /* Pods-MWDataSync_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-MWDataSync_Example-umbrella.h"; sourceTree = "<group>"; };
+		F88BAB093E33BABEEF0E9CE30C3F685D /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		FF951AD1A9D3C06DC3885EFE2310B941 /* Pods-MWDataSync_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-MWDataSync_Example.modulemap"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		41CDAAC919086DE09B8DAF89F2413018 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				371E493101D23EE3040103F512D80EBB /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		49BC24A54FEBE345A2BA6F396258CCB7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				08D3A1040A554F087CA81F48956A6A8E /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		890AB171AB24D25A584241478EA49F92 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C416AABF05954B06FF93DF523E233AD3 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		02E537388A855D8C2BFFDBACA0F0E41B /* MWDataSync */ = {
+			isa = PBXGroup;
+			children = (
+				DE6D7F45262273A8EDC3C9C09FE2E532 /* MWDataSync.h */,
+				514147BFB81CC4DBADB3777FF03C8225 /* MWDataSync.m */,
+				A6C79A1321DF43E72C99AE892E9691E5 /* Pod */,
+				293F3C5AAD493B98D5A759E81ACBCBA0 /* Support Files */,
+			);
+			name = MWDataSync;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		293F3C5AAD493B98D5A759E81ACBCBA0 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A16CA614B369F6F11E89B27F10954EE2 /* MWDataSync.modulemap */,
+				82A3758265FA9685F91BF53A19BB3EA8 /* MWDataSync-dummy.m */,
+				D73041127E4F3AAF6239B05465BCE5DE /* MWDataSync-Info.plist */,
+				0359A5A4048FF41C5E458249D64AC03B /* MWDataSync-prefix.pch */,
+				0D971F36EBA714E523CC35B07A21F7CB /* MWDataSync-umbrella.h */,
+				166004505D6C720BB474C492611110C0 /* MWDataSync.debug.xcconfig */,
+				EDA97218DD8E3FEF4E26EACB7A6CAD30 /* MWDataSync.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/MWDataSync";
+			sourceTree = "<group>";
+		};
+		44BF19F7AEF5848E4060EF5B296712ED /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				658BE822E8167982C4A1068411349F2C /* Pods-MWDataSync_Example */,
+				87394D49F7D412A6CE3631DD2DF025F5 /* Pods-MWDataSync_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5DDB7B067CBF1AF32C9982F07FF6FFC5 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B79DAF1A8CDC5BC450064E92EF5AB2D4 /* MWDataSync */,
+				4477B59DDF541886C3CA705C87198869 /* Pods-MWDataSync_Example */,
+				2B814F53A1BEA3C73008EBC5034F9FD5 /* Pods-MWDataSync_Tests */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		658BE822E8167982C4A1068411349F2C /* Pods-MWDataSync_Example */ = {
+			isa = PBXGroup;
+			children = (
+				FF951AD1A9D3C06DC3885EFE2310B941 /* Pods-MWDataSync_Example.modulemap */,
+				034641874C4E3BAA5620CA5BB51D7BA8 /* Pods-MWDataSync_Example-acknowledgements.markdown */,
+				840B4A501617AB453E84BA0B7D6953AF /* Pods-MWDataSync_Example-acknowledgements.plist */,
+				D22D37041A00F9D83A4022ECC6D8BB6E /* Pods-MWDataSync_Example-dummy.m */,
+				B49896894022C077746014ADD9BE7EF7 /* Pods-MWDataSync_Example-Info.plist */,
+				F14F86DBCEDE3FE9402EB0BA79FC8ABC /* Pods-MWDataSync_Example-umbrella.h */,
+				CC8AAE38DC84F821445C6E9B04BBD147 /* Pods-MWDataSync_Example.debug.xcconfig */,
+				9A1C7786BF30A38CF4CD98D02FAC670E /* Pods-MWDataSync_Example.release.xcconfig */,
+			);
+			name = "Pods-MWDataSync_Example";
+			path = "Target Support Files/Pods-MWDataSync_Example";
+			sourceTree = "<group>";
+		};
+		87394D49F7D412A6CE3631DD2DF025F5 /* Pods-MWDataSync_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				6D997A96EEF67BA1AE9D35B4FC7DFAD1 /* Pods-MWDataSync_Tests.modulemap */,
+				5B68275043932245804110E7D913953C /* Pods-MWDataSync_Tests-acknowledgements.markdown */,
+				24D2939B40AC01606FBA5A856115D6C3 /* Pods-MWDataSync_Tests-acknowledgements.plist */,
+				14FB7EEC5631F95E6B4A7461D3655DFE /* Pods-MWDataSync_Tests-dummy.m */,
+				3F46033F427F5656F285095369CE4305 /* Pods-MWDataSync_Tests-Info.plist */,
+				A576268F5F628B8B954524F5932FA8E4 /* Pods-MWDataSync_Tests-umbrella.h */,
+				BAF9A2520982ACDC87E863458D1FAF97 /* Pods-MWDataSync_Tests.debug.xcconfig */,
+				14185A006E44C55AACBFBD96F2BB06A8 /* Pods-MWDataSync_Tests.release.xcconfig */,
+			);
+			name = "Pods-MWDataSync_Tests";
+			path = "Target Support Files/Pods-MWDataSync_Tests";
+			sourceTree = "<group>";
+		};
+		A6C79A1321DF43E72C99AE892E9691E5 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				F88BAB093E33BABEEF0E9CE30C3F685D /* LICENSE */,
+				3C3B7EEECF526D2D3A80AB79E269C225 /* MWDataSync.podspec */,
+				738A1368CD174230788CF2B3500A942C /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				EFDBCE470F2E36484E067ED8D17147EA /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				5DDB7B067CBF1AF32C9982F07FF6FFC5 /* Products */,
+				44BF19F7AEF5848E4060EF5B296712ED /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EFDBCE470F2E36484E067ED8D17147EA /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				02E537388A855D8C2BFFDBACA0F0E41B /* MWDataSync */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		12CAC146F4764DA80A844EF798C4DBBA /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B84DD0A52048B9AB330372C771B00761 /* Pods-MWDataSync_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3301CFA0CFADFE686B3443DB90AB1F47 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E6E12D7D73F15078622DD38DBDBDE1F /* Pods-MWDataSync_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		88B03189410CEADA28D5CE0EF008A9F7 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				088C0CFEB561EE8CF14FB8EB7236C334 /* MWDataSync.h in Headers */,
+				EAA29A3F3D2E3003C963116DC04462B5 /* MWDataSync-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		01CD131C0B3D3CD0222914608E35D1D9 /* Pods-MWDataSync_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2C637F7A410304E9A163D793D06FB9DC /* Build configuration list for PBXNativeTarget "Pods-MWDataSync_Tests" */;
+			buildPhases = (
+				12CAC146F4764DA80A844EF798C4DBBA /* Headers */,
+				398B9F9FEA5A38CE1D3FC45BFD87BDC1 /* Sources */,
+				890AB171AB24D25A584241478EA49F92 /* Frameworks */,
+				B2BD57AB86AE2B932C9702347AFCD93D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				820EC82C0C5565E928447617B0653954 /* PBXTargetDependency */,
+			);
+			name = "Pods-MWDataSync_Tests";
+			productName = Pods_MWDataSync_Tests;
+			productReference = 2B814F53A1BEA3C73008EBC5034F9FD5 /* Pods-MWDataSync_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		4B37A53AE9F4F7BD00590436F7158984 /* Pods-MWDataSync_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 31E68DA62F7C83F16F5691630B06D2B5 /* Build configuration list for PBXNativeTarget "Pods-MWDataSync_Example" */;
+			buildPhases = (
+				3301CFA0CFADFE686B3443DB90AB1F47 /* Headers */,
+				BADC434EEDA0957E33B03DD8C2A7E315 /* Sources */,
+				49BC24A54FEBE345A2BA6F396258CCB7 /* Frameworks */,
+				8FDBBF7D1A9E7C73E186836B94422EBB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				032BD9F4EFEF482F620673B36671335B /* PBXTargetDependency */,
+			);
+			name = "Pods-MWDataSync_Example";
+			productName = Pods_MWDataSync_Example;
+			productReference = 4477B59DDF541886C3CA705C87198869 /* Pods-MWDataSync_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+		AD1CD988D2B506591B568C994CF5BACD /* MWDataSync */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1DD4B647A3B081C9924A315A69223F2D /* Build configuration list for PBXNativeTarget "MWDataSync" */;
+			buildPhases = (
+				88B03189410CEADA28D5CE0EF008A9F7 /* Headers */,
+				B84F23A95C4501331EFB2E2C1075D412 /* Sources */,
+				41CDAAC919086DE09B8DAF89F2413018 /* Frameworks */,
+				2B1EA67CBDAE97038125DE76C87E65C2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MWDataSync;
+			productName = MWDataSync;
+			productReference = B79DAF1A8CDC5BC450064E92EF5AB2D4 /* MWDataSync */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 5DDB7B067CBF1AF32C9982F07FF6FFC5 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AD1CD988D2B506591B568C994CF5BACD /* MWDataSync */,
+				4B37A53AE9F4F7BD00590436F7158984 /* Pods-MWDataSync_Example */,
+				01CD131C0B3D3CD0222914608E35D1D9 /* Pods-MWDataSync_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		2B1EA67CBDAE97038125DE76C87E65C2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8FDBBF7D1A9E7C73E186836B94422EBB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2BD57AB86AE2B932C9702347AFCD93D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		398B9F9FEA5A38CE1D3FC45BFD87BDC1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				88FB667FEE4FCA51A83E770D8D22DC71 /* Pods-MWDataSync_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B84F23A95C4501331EFB2E2C1075D412 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				47ED1CF29919F25D3B04DA669CAE2546 /* MWDataSync.m in Sources */,
+				7A8C92DEE234B59983EEFF07A7D45D71 /* MWDataSync-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BADC434EEDA0957E33B03DD8C2A7E315 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B3A279AAF3896C0BD7CEE6A72ECA7193 /* Pods-MWDataSync_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		032BD9F4EFEF482F620673B36671335B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MWDataSync;
+			target = AD1CD988D2B506591B568C994CF5BACD /* MWDataSync */;
+			targetProxy = C10AF0B3E410B7CB7515BD1347F91AEA /* PBXContainerItemProxy */;
+		};
+		820EC82C0C5565E928447617B0653954 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-MWDataSync_Example";
+			target = 4B37A53AE9F4F7BD00590436F7158984 /* Pods-MWDataSync_Example */;
+			targetProxy = 875363CF0DB78385A2DF349A2882EE63 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		442605AA5AEBFBBB796ABF580EA36DF2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9A1C7786BF30A38CF4CD98D02FAC670E /* Pods-MWDataSync_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWDataSync_Example/Pods-MWDataSync_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWDataSync_Example/Pods-MWDataSync_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		4F23D1E05034B98AA2F84FED52011E16 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = CC8AAE38DC84F821445C6E9B04BBD147 /* Pods-MWDataSync_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWDataSync_Example/Pods-MWDataSync_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWDataSync_Example/Pods-MWDataSync_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7CF7713FC73115D903DEB81F39C8EBEF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BAF9A2520982ACDC87E863458D1FAF97 /* Pods-MWDataSync_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWDataSync_Tests/Pods-MWDataSync_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWDataSync_Tests/Pods-MWDataSync_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		8187795C8534CF299717DC0921B57E13 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EDA97218DD8E3FEF4E26EACB7A6CAD30 /* MWDataSync.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MWDataSync/MWDataSync-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MWDataSync/MWDataSync-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/MWDataSync/MWDataSync.modulemap";
+				PRODUCT_MODULE_NAME = MWDataSync;
+				PRODUCT_NAME = MWDataSync;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		A7CB482263C53B25E439773BE4FE9787 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 166004505D6C720BB474C492611110C0 /* MWDataSync.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/MWDataSync/MWDataSync-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/MWDataSync/MWDataSync-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/MWDataSync/MWDataSync.modulemap";
+				PRODUCT_MODULE_NAME = MWDataSync;
+				PRODUCT_NAME = MWDataSync;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		EC64D3BCC3741EED6D7610D95D2EA75F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 14185A006E44C55AACBFBD96F2BB06A8 /* Pods-MWDataSync_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-MWDataSync_Tests/Pods-MWDataSync_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-MWDataSync_Tests/Pods-MWDataSync_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1DD4B647A3B081C9924A315A69223F2D /* Build configuration list for PBXNativeTarget "MWDataSync" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A7CB482263C53B25E439773BE4FE9787 /* Debug */,
+				8187795C8534CF299717DC0921B57E13 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		2C637F7A410304E9A163D793D06FB9DC /* Build configuration list for PBXNativeTarget "Pods-MWDataSync_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7CF7713FC73115D903DEB81F39C8EBEF /* Debug */,
+				EC64D3BCC3741EED6D7610D95D2EA75F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		31E68DA62F7C83F16F5691630B06D2B5 /* Build configuration list for PBXNativeTarget "Pods-MWDataSync_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4F23D1E05034B98AA2F84FED52011E16 /* Debug */,
+				442605AA5AEBFBBB796ABF580EA36DF2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

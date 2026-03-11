@@ -1,0 +1,6 @@
+framework module Pods_MWLottie_Example {
+  umbrella header "Pods-MWLottie_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

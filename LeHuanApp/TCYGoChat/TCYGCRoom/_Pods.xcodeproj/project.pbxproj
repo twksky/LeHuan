@@ -1,0 +1,770 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C35A4DA4AF7010CEC0C9BC4476A6E1E /* GCRoom-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 01A1F22D55F9E858FD5D0032589615C0 /* GCRoom-dummy.m */; };
+		18442BFA6108CEEDA1230AFCC2D7EAAF /* Pods-GCRoom_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B2F19C5FFC0276094C24E602011511DE /* Pods-GCRoom_Example-dummy.m */; };
+		376CF7274B9DA82924E14EB142993360 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		510780C1630E0C045E2DBFAAFD3A7F0E /* Pods-GCRoom_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B87187F92E113AEF5D96A0217E6B8F65 /* Pods-GCRoom_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5BC4FCC4A543D6223387ED21A7571881 /* Pods-GCRoom_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 8C24169E623184F39675BDFE5BAD7F5F /* Pods-GCRoom_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6612AD9582AB111E06334C3227E6A806 /* ReplaceMe.m in Sources */ = {isa = PBXBuildFile; fileRef = 83BA5896070FBB9D0243A8468F39B1D9 /* ReplaceMe.m */; };
+		6E1D0F9BB5E6178189081AF4975D33AD /* Pods-GCRoom_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1018383294E433AC6D1E7EE39711B68E /* Pods-GCRoom_Tests-dummy.m */; };
+		89B0DAEA80F8378B62A9720947B1421A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		A3A8057D63DDC3CE534CA04C6998A331 /* GCRoom-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 46107296BF7450F599C893729E523A16 /* GCRoom-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		C2383524110764867ECAB8349B21A639 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		7072223AA841E63F6AE2639CC4D1CA0A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D9E2234CCC8DFD9FA8A9C3D69FE3DDE8;
+			remoteInfo = GCRoom;
+		};
+		B2AC3BBF4AC2B39FC1923876EA7E09A9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 552FF525381B1EB88EF25A4E741B1779;
+			remoteInfo = "Pods-GCRoom_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		01A1F22D55F9E858FD5D0032589615C0 /* GCRoom-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GCRoom-dummy.m"; sourceTree = "<group>"; };
+		0C21129395BF573B9021102BC81F874A /* Pods-GCRoom_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCRoom_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		1018383294E433AC6D1E7EE39711B68E /* Pods-GCRoom_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCRoom_Tests-dummy.m"; sourceTree = "<group>"; };
+		1943AE42DACB1A7D9DF10698DDE680B3 /* Pods-GCRoom_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCRoom_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		23DC69A000F3A8486A96E8482468DEDA /* Pods-GCRoom_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCRoom_Example-Info.plist"; sourceTree = "<group>"; };
+		2A326B5CCA7C761A82D26499FB95AC30 /* Pods-GCRoom_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCRoom_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		3A269B0604075B929C5895D5E62C2B84 /* Pods-GCRoom_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCRoom_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		453BA0FC46A3D4E5F6007601A192C1CD /* Pods_GCRoom_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_GCRoom_Tests.framework; path = "Pods-GCRoom_Tests.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+		46107296BF7450F599C893729E523A16 /* GCRoom-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GCRoom-umbrella.h"; sourceTree = "<group>"; };
+		61F4CC272364EF4AC2B62704A421C07B /* Pods-GCRoom_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCRoom_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		66B1720A20796E5F39EF332EF840AB98 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		6CFCFE0EC9A83C0E9C6D77DDB9596D72 /* Pods-GCRoom_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCRoom_Example.release.xcconfig"; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		82367AA0B2953551EA1AF021E7B4B57E /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		83BA5896070FBB9D0243A8468F39B1D9 /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = GCRoom/Classes/ReplaceMe.m; sourceTree = "<group>"; };
+		8B4E1A39AE34D1AAB40F17E8A7F63F17 /* Pods-GCRoom_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCRoom_Example.modulemap"; sourceTree = "<group>"; };
+		8C24169E623184F39675BDFE5BAD7F5F /* Pods-GCRoom_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCRoom_Example-umbrella.h"; sourceTree = "<group>"; };
+		8CF635BD1F9F83A9D21AD4A2C89F8C8A /* Pods-GCRoom_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GCRoom_Example-frameworks.sh"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A42CB2712379B91FEF605555540CC0AF /* GCRoom.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GCRoom.modulemap; sourceTree = "<group>"; };
+		AE7A0BBB09B2DDB647050DD631DD80A1 /* GCRoom.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCRoom.debug.xcconfig; sourceTree = "<group>"; };
+		B0A23119BDC9A9DC992DDA96ACCA2F5C /* GCRoom.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GCRoom.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		B2F19C5FFC0276094C24E602011511DE /* Pods-GCRoom_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCRoom_Example-dummy.m"; sourceTree = "<group>"; };
+		B87187F92E113AEF5D96A0217E6B8F65 /* Pods-GCRoom_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCRoom_Tests-umbrella.h"; sourceTree = "<group>"; };
+		BF45F68D5AA8198B1200F5E9FA7B58E6 /* Pods-GCRoom_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCRoom_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		C90C42D7CEE4C455F8D183A14EEA651E /* Pods-GCRoom_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCRoom_Tests.modulemap"; sourceTree = "<group>"; };
+		D111360FF285C4BFA1D2B5B86C6CADFD /* GCRoom.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = GCRoom.framework; path = GCRoom.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		DB31AC5A2975CCF0471B17B3DB2C75DA /* GCRoom-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GCRoom-Info.plist"; sourceTree = "<group>"; };
+		E2393B9A251216892BAF70F9BEF745A6 /* Pods-GCRoom_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCRoom_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		E3155491ED624FE5FDA025933692759C /* Pods-GCRoom_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCRoom_Tests-Info.plist"; sourceTree = "<group>"; };
+		E480D240E4B22DB8F737704DA1485A77 /* GCRoom.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCRoom.release.xcconfig; sourceTree = "<group>"; };
+		FA139E82662197D69C631BA06E492BC0 /* GCRoom-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GCRoom-prefix.pch"; sourceTree = "<group>"; };
+		FFE80A0B5968B066753140DCA30CEB0D /* Pods_GCRoom_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = Pods_GCRoom_Example.framework; path = "Pods-GCRoom_Example.framework"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1A68D30AFC030BD694501DE162D65B39 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89B0DAEA80F8378B62A9720947B1421A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5E349397D0DECEA0F6CACE5F89C9B14E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				376CF7274B9DA82924E14EB142993360 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FAB031765727BECFDB107C9F45BB023A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2383524110764867ECAB8349B21A639 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		06EE492A3902243FA4B327F2DCCFB5A5 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				9FFD36CD0B119511BE15026C1944E8C4 /* Pods-GCRoom_Example */,
+				B49F35BE8C6D6056301B16DC8AF9A4C8 /* Pods-GCRoom_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		457C63B3C194515E235ED0ED2E8F1BE5 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				CD5A831630D25CBCAB739DFBD2E5F87E /* GCRoom */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		58E764657802DE1A70106676CD015ED7 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D111360FF285C4BFA1D2B5B86C6CADFD /* GCRoom.framework */,
+				FFE80A0B5968B066753140DCA30CEB0D /* Pods_GCRoom_Example.framework */,
+				453BA0FC46A3D4E5F6007601A192C1CD /* Pods_GCRoom_Tests.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9FFD36CD0B119511BE15026C1944E8C4 /* Pods-GCRoom_Example */ = {
+			isa = PBXGroup;
+			children = (
+				8B4E1A39AE34D1AAB40F17E8A7F63F17 /* Pods-GCRoom_Example.modulemap */,
+				BF45F68D5AA8198B1200F5E9FA7B58E6 /* Pods-GCRoom_Example-acknowledgements.markdown */,
+				E2393B9A251216892BAF70F9BEF745A6 /* Pods-GCRoom_Example-acknowledgements.plist */,
+				B2F19C5FFC0276094C24E602011511DE /* Pods-GCRoom_Example-dummy.m */,
+				8CF635BD1F9F83A9D21AD4A2C89F8C8A /* Pods-GCRoom_Example-frameworks.sh */,
+				23DC69A000F3A8486A96E8482468DEDA /* Pods-GCRoom_Example-Info.plist */,
+				8C24169E623184F39675BDFE5BAD7F5F /* Pods-GCRoom_Example-umbrella.h */,
+				1943AE42DACB1A7D9DF10698DDE680B3 /* Pods-GCRoom_Example.debug.xcconfig */,
+				6CFCFE0EC9A83C0E9C6D77DDB9596D72 /* Pods-GCRoom_Example.release.xcconfig */,
+			);
+			name = "Pods-GCRoom_Example";
+			path = "Target Support Files/Pods-GCRoom_Example";
+			sourceTree = "<group>";
+		};
+		B2758F17C2CCDD4375136AAAC2D5F848 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A42CB2712379B91FEF605555540CC0AF /* GCRoom.modulemap */,
+				01A1F22D55F9E858FD5D0032589615C0 /* GCRoom-dummy.m */,
+				DB31AC5A2975CCF0471B17B3DB2C75DA /* GCRoom-Info.plist */,
+				FA139E82662197D69C631BA06E492BC0 /* GCRoom-prefix.pch */,
+				46107296BF7450F599C893729E523A16 /* GCRoom-umbrella.h */,
+				AE7A0BBB09B2DDB647050DD631DD80A1 /* GCRoom.debug.xcconfig */,
+				E480D240E4B22DB8F737704DA1485A77 /* GCRoom.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GCRoom";
+			sourceTree = "<group>";
+		};
+		B49F35BE8C6D6056301B16DC8AF9A4C8 /* Pods-GCRoom_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				C90C42D7CEE4C455F8D183A14EEA651E /* Pods-GCRoom_Tests.modulemap */,
+				3A269B0604075B929C5895D5E62C2B84 /* Pods-GCRoom_Tests-acknowledgements.markdown */,
+				2A326B5CCA7C761A82D26499FB95AC30 /* Pods-GCRoom_Tests-acknowledgements.plist */,
+				1018383294E433AC6D1E7EE39711B68E /* Pods-GCRoom_Tests-dummy.m */,
+				E3155491ED624FE5FDA025933692759C /* Pods-GCRoom_Tests-Info.plist */,
+				B87187F92E113AEF5D96A0217E6B8F65 /* Pods-GCRoom_Tests-umbrella.h */,
+				0C21129395BF573B9021102BC81F874A /* Pods-GCRoom_Tests.debug.xcconfig */,
+				61F4CC272364EF4AC2B62704A421C07B /* Pods-GCRoom_Tests.release.xcconfig */,
+			);
+			name = "Pods-GCRoom_Tests";
+			path = "Target Support Files/Pods-GCRoom_Tests";
+			sourceTree = "<group>";
+		};
+		BC28047292B86236AEB7B7A2AF2DB6D4 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				B0A23119BDC9A9DC992DDA96ACCA2F5C /* GCRoom.podspec */,
+				66B1720A20796E5F39EF332EF840AB98 /* LICENSE */,
+				82367AA0B2953551EA1AF021E7B4B57E /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		CD5A831630D25CBCAB739DFBD2E5F87E /* GCRoom */ = {
+			isa = PBXGroup;
+			children = (
+				83BA5896070FBB9D0243A8468F39B1D9 /* ReplaceMe.m */,
+				BC28047292B86236AEB7B7A2AF2DB6D4 /* Pod */,
+				B2758F17C2CCDD4375136AAAC2D5F848 /* Support Files */,
+			);
+			name = GCRoom;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				457C63B3C194515E235ED0ED2E8F1BE5 /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				58E764657802DE1A70106676CD015ED7 /* Products */,
+				06EE492A3902243FA4B327F2DCCFB5A5 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		183BC0783E796436DF234E77E10A42CB /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BC4FCC4A543D6223387ED21A7571881 /* Pods-GCRoom_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ECBEE19C432DA0556FFA9D21EC81E4A8 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3A8057D63DDC3CE534CA04C6998A331 /* GCRoom-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F0CFE9A1B2471003314034058F0F1E6E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				510780C1630E0C045E2DBFAAFD3A7F0E /* Pods-GCRoom_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		1781B270E5792EB7D0DF8BE46B66E2B1 /* Pods-GCRoom_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 051EC21C1689BC483A34349A848BE217 /* Build configuration list for PBXNativeTarget "Pods-GCRoom_Tests" */;
+			buildPhases = (
+				F0CFE9A1B2471003314034058F0F1E6E /* Headers */,
+				3B2FF3E0DB4E75E544577C7B9A674627 /* Sources */,
+				1A68D30AFC030BD694501DE162D65B39 /* Frameworks */,
+				F99552A1B80726B132E8096D7B8793D9 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				7F5B62C8AF0A77F8AF753FD4FBAE1656 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCRoom_Tests";
+			productName = "Pods-GCRoom_Tests";
+			productReference = 453BA0FC46A3D4E5F6007601A192C1CD /* Pods_GCRoom_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		552FF525381B1EB88EF25A4E741B1779 /* Pods-GCRoom_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 579EBC536D9DE48379B4889825B77BE1 /* Build configuration list for PBXNativeTarget "Pods-GCRoom_Example" */;
+			buildPhases = (
+				183BC0783E796436DF234E77E10A42CB /* Headers */,
+				B37044A4D3A29CF5C97C0660EC5B6319 /* Sources */,
+				5E349397D0DECEA0F6CACE5F89C9B14E /* Frameworks */,
+				C3FF148E3A5B0E21842EA75674508B87 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D810436B62EE533C5B1539902B659A50 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCRoom_Example";
+			productName = "Pods-GCRoom_Example";
+			productReference = FFE80A0B5968B066753140DCA30CEB0D /* Pods_GCRoom_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		D9E2234CCC8DFD9FA8A9C3D69FE3DDE8 /* GCRoom */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4602147782E5EA913D4EBC88140E68C /* Build configuration list for PBXNativeTarget "GCRoom" */;
+			buildPhases = (
+				ECBEE19C432DA0556FFA9D21EC81E4A8 /* Headers */,
+				7CC29AA4583F6FB44B11C3BF91831668 /* Sources */,
+				FAB031765727BECFDB107C9F45BB023A /* Frameworks */,
+				5DEAF06A7C67654A2943AE0220893B9E /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GCRoom;
+			productName = GCRoom;
+			productReference = D111360FF285C4BFA1D2B5B86C6CADFD /* GCRoom.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 58E764657802DE1A70106676CD015ED7 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D9E2234CCC8DFD9FA8A9C3D69FE3DDE8 /* GCRoom */,
+				552FF525381B1EB88EF25A4E741B1779 /* Pods-GCRoom_Example */,
+				1781B270E5792EB7D0DF8BE46B66E2B1 /* Pods-GCRoom_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5DEAF06A7C67654A2943AE0220893B9E /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C3FF148E3A5B0E21842EA75674508B87 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F99552A1B80726B132E8096D7B8793D9 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		3B2FF3E0DB4E75E544577C7B9A674627 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E1D0F9BB5E6178189081AF4975D33AD /* Pods-GCRoom_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CC29AA4583F6FB44B11C3BF91831668 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C35A4DA4AF7010CEC0C9BC4476A6E1E /* GCRoom-dummy.m in Sources */,
+				6612AD9582AB111E06334C3227E6A806 /* ReplaceMe.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B37044A4D3A29CF5C97C0660EC5B6319 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				18442BFA6108CEEDA1230AFCC2D7EAAF /* Pods-GCRoom_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		7F5B62C8AF0A77F8AF753FD4FBAE1656 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-GCRoom_Example";
+			target = 552FF525381B1EB88EF25A4E741B1779 /* Pods-GCRoom_Example */;
+			targetProxy = B2AC3BBF4AC2B39FC1923876EA7E09A9 /* PBXContainerItemProxy */;
+		};
+		D810436B62EE533C5B1539902B659A50 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GCRoom;
+			target = D9E2234CCC8DFD9FA8A9C3D69FE3DDE8 /* GCRoom */;
+			targetProxy = 7072223AA841E63F6AE2639CC4D1CA0A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		25C35DE0584642E881375CC567060412 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6CFCFE0EC9A83C0E9C6D77DDB9596D72 /* Pods-GCRoom_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCRoom_Example/Pods-GCRoom_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCRoom_Example/Pods-GCRoom_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		75976E386F23AD8D0AA9BA877A471037 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AE7A0BBB09B2DDB647050DD631DD80A1 /* GCRoom.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/GCRoom/GCRoom-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/GCRoom/GCRoom-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GCRoom/GCRoom.modulemap";
+				PRODUCT_MODULE_NAME = GCRoom;
+				PRODUCT_NAME = GCRoom;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		831ADBE535535B58EA64E5494A4BE0F9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 1943AE42DACB1A7D9DF10698DDE680B3 /* Pods-GCRoom_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCRoom_Example/Pods-GCRoom_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCRoom_Example/Pods-GCRoom_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9983987D261D2E36F842EA0A10B24CD6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 0C21129395BF573B9021102BC81F874A /* Pods-GCRoom_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCRoom_Tests/Pods-GCRoom_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCRoom_Tests/Pods-GCRoom_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		BE4533D3FA3CCA2028847E9121BCA166 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = E480D240E4B22DB8F737704DA1485A77 /* GCRoom.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/GCRoom/GCRoom-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/GCRoom/GCRoom-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GCRoom/GCRoom.modulemap";
+				PRODUCT_MODULE_NAME = GCRoom;
+				PRODUCT_NAME = GCRoom;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		D9BD9845D76EF5C7B8CDA9599D761957 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 61F4CC272364EF4AC2B62704A421C07B /* Pods-GCRoom_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCRoom_Tests/Pods-GCRoom_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCRoom_Tests/Pods-GCRoom_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		051EC21C1689BC483A34349A848BE217 /* Build configuration list for PBXNativeTarget "Pods-GCRoom_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9983987D261D2E36F842EA0A10B24CD6 /* Debug */,
+				D9BD9845D76EF5C7B8CDA9599D761957 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		579EBC536D9DE48379B4889825B77BE1 /* Build configuration list for PBXNativeTarget "Pods-GCRoom_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				831ADBE535535B58EA64E5494A4BE0F9 /* Debug */,
+				25C35DE0584642E881375CC567060412 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F4602147782E5EA913D4EBC88140E68C /* Build configuration list for PBXNativeTarget "GCRoom" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				75976E386F23AD8D0AA9BA877A471037 /* Debug */,
+				BE4533D3FA3CCA2028847E9121BCA166 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

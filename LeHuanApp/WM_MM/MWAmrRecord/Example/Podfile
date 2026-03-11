@@ -1,0 +1,13 @@
+use_frameworks!
+
+platform :ios, '10.0'
+
+target 'MWAmrRecord_Example' do
+  pod 'MWAmrRecord', :path => '../'
+
+  target 'MWAmrRecord_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

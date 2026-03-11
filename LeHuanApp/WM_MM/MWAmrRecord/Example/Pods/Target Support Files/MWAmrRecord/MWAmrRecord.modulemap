@@ -1,0 +1,6 @@
+framework module MWAmrRecord {
+  umbrella header "MWAmrRecord-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,18 @@
+//
+//  GCLoginModuleService.m
+//  AFBrowser
+//
+//  Created by alfie on 2022/1/6.
+//
+
+#import "GCLoginModuleService.h"
+
+@implementation GCLoginModuleService
+
+
+/// 返回组件的BundleName
++ (NSString *)registerBundleNameForAssets {
+    return @"GCLogin";
+}
+
+@end

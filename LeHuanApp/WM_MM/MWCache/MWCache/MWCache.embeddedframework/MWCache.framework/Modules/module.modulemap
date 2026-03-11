@@ -1,0 +1,6 @@
+framework module MWCache {
+  umbrella header "MWCache.h"
+
+  export *
+  module * { export * }
+}

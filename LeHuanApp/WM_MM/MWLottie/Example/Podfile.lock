@@ -1,0 +1,23 @@
+PODS:
+  - Masonry (1.1.0)
+  - MWLottie (1.0.1)
+
+DEPENDENCIES:
+  - Masonry
+  - MWLottie (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - Masonry
+
+EXTERNAL SOURCES:
+  MWLottie:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MWLottie: f33f447599c8a291abd43f9d203162eb1483b5cb
+
+PODFILE CHECKSUM: 2a3dd550ab1b71251ec477ad824f9a962986e516
+
+COCOAPODS: 1.11.2

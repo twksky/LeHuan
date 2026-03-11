@@ -1,0 +1,6 @@
+framework module MWDataSync {
+  umbrella header "MWDataSync-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,16 @@
+use_frameworks!
+source 'git@gitee.com:alfie_418983798/podspec.git'
+source 'https://github.com/CocoaPods/Specs.git'
+
+platform :ios, '9.0'
+
+target 'MWPlayer_Example' do
+  pod 'MWPlayer', :path => '../'
+
+  pod 'MWApi', :path => '../../../Module_OC/MWApi'
+  target 'MWPlayer_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

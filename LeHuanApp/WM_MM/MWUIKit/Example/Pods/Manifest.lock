@@ -1,0 +1,27 @@
+PODS:
+  - lottie-ios (3.2.3)
+  - Masonry (1.1.0)
+  - MWUIKit (0.1.0):
+    - Masonry
+
+DEPENDENCIES:
+  - lottie-ios
+  - MWUIKit (from `../`)
+
+SPEC REPOS:
+  trunk:
+    - lottie-ios
+    - Masonry
+
+EXTERNAL SOURCES:
+  MWUIKit:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  lottie-ios: c058aeafa76daa4cf64d773554bccc8385d0150e
+  Masonry: 678fab65091a9290e40e2832a55e7ab731aad201
+  MWUIKit: 44015f49df68d2f5ec47ec61d6fc11986d666c4a
+
+PODFILE CHECKSUM: 76612c5cc4db13b571f9da9fad59968f50a34719
+
+COCOAPODS: 1.11.2

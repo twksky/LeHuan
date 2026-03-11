@@ -1,0 +1,16 @@
+PODS:
+  - MWAssets (1.3.6)
+
+DEPENDENCIES:
+  - MWAssets (from `../`)
+
+EXTERNAL SOURCES:
+  MWAssets:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MWAssets: e00b66ef85ea303be732f3d291e34a3d20fb102d
+
+PODFILE CHECKSUM: 09f8250d7b351b8574023e36ccfd3c23e36233ee
+
+COCOAPODS: 1.11.2

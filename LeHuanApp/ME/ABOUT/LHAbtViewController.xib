@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LHAbtViewController" customModule="LeHuanApp" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="i5M-Pr-FkT" id="sfx-zR-JGt"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="i5M-Pr-FkT">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="lh_logo_sys" translatesAutoresizingMaskIntoConstraints="NO" id="tO2-Ys-uQ0">
+                    <rect key="frame" x="136.66666666666666" y="127" width="119.99999999999997" height="120"/>
+                    <constraints>
+                        <constraint firstAttribute="width" constant="120" id="pd4-No-EEh"/>
+                        <constraint firstAttribute="width" secondItem="tO2-Ys-uQ0" secondAttribute="height" multiplier="1:1" id="v0x-rD-y7d"/>
+                    </constraints>
+                    <userDefinedRuntimeAttributes>
+                        <userDefinedRuntimeAttribute type="number" keyPath="corner">
+                            <real key="value" value="16"/>
+                        </userDefinedRuntimeAttribute>
+                    </userDefinedRuntimeAttributes>
+                </imageView>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" verticalCompressionResistancePriority="749" textAlignment="natural" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="Tdc-1q-Ts6">
+                    <rect key="frame" x="20" y="279" width="353" height="415.33333333333326"/>
+                    <mutableString key="text">Lehuan - thumb piano love music APP
+
+Welcome to Lehuan, a music APP designed for thumb piano lovers! Whether you are a beginner or an experienced enthusiast, this is the ideal platform for you to share and learn.
+
+In listening to light music, exchange their learning experience and creative inspiration with users. Interact with like-minded friends through "like" collection, and build profound musical friendships!
+
+Do you have a question you would like to ask, or would you like to discuss the technique and music of the thumb piano with someone else? In the exchange center, you are always welcome to express your opinions, have in-depth exchanges with other music fans, learn from each other and make progress together.
+
+Lehuan provides a platform for users to share knowledge. Here, you can browse all kinds of articles related to the thumb piano, learn playing skills, instrument maintenance, music sharing and music theory, and you are also welcome to contribute your own creation and enrich the community knowledge base with everyone.
+
+Let's play happy melody together!
+Join Joy and explore the possibilities of thumb piano. Let's make music more fun!</mutableString>
+                    <fontDescription key="fontDescription" type="system" weight="medium" pointSize="12"/>
+                    <color key="textColor" white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+                    <nil key="highlightedColor"/>
+                </label>
+                <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="version 1.0.0 (build 1)" textAlignment="center" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="jML-Ew-icw">
+                    <rect key="frame" x="0.0" y="762" width="393" height="20"/>
+                    <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                    <nil key="textColor"/>
+                    <nil key="highlightedColor"/>
+                </label>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="fnl-2z-Ty3"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="jML-Ew-icw" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" id="6ez-hd-QW4"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="jML-Ew-icw" secondAttribute="trailing" id="B3O-WY-j8C"/>
+                <constraint firstItem="Tdc-1q-Ts6" firstAttribute="top" secondItem="tO2-Ys-uQ0" secondAttribute="bottom" constant="32" id="Bap-bO-7n3"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="trailing" secondItem="Tdc-1q-Ts6" secondAttribute="trailing" constant="20" id="Djd-fR-r54"/>
+                <constraint firstItem="jML-Ew-icw" firstAttribute="top" relation="greaterThanOrEqual" secondItem="Tdc-1q-Ts6" secondAttribute="bottom" constant="20" id="POp-md-BK1"/>
+                <constraint firstItem="Tdc-1q-Ts6" firstAttribute="leading" secondItem="fnl-2z-Ty3" secondAttribute="leading" constant="20" id="Tmz-Uv-FAx"/>
+                <constraint firstItem="tO2-Ys-uQ0" firstAttribute="centerX" secondItem="fnl-2z-Ty3" secondAttribute="centerX" id="d0v-Ve-Nf9"/>
+                <constraint firstItem="tO2-Ys-uQ0" firstAttribute="top" secondItem="fnl-2z-Ty3" secondAttribute="top" constant="68" id="eS2-i4-KsJ"/>
+                <constraint firstItem="fnl-2z-Ty3" firstAttribute="bottom" secondItem="jML-Ew-icw" secondAttribute="bottom" constant="36" id="oBe-rL-CIp"/>
+            </constraints>
+            <point key="canvasLocation" x="95" y="20"/>
+        </view>
+    </objects>
+    <resources>
+        <image name="lh_logo_sys" width="512" height="512"/>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

@@ -1,0 +1,6 @@
+framework module MWFURenderKit {
+  umbrella header "MWFURenderKit-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,120 @@
+{
+  "menu": [
+      
+     {
+          "name": "原图",
+          "menuTag": 0,
+          "select": false,
+          "imageName":"rock_yuantu_icon.png",
+     },
+     {
+         "name": "炫彩抖动",
+         "menuTag": 1,
+         "select": false,
+         "imageName":"rock_xcdd_icon.png",
+     },
+     {
+         "name": "轻彩抖动",
+         "menuTag": 2,
+         "select": false,
+         "imageName":"rock_qcdd_icon.png",
+     },
+     {
+         "name": "幻觉残影",
+         "menuTag": 3,
+         "select": false,
+         "imageName":"rock_hjcy_icon.png",
+     },
+     {
+         "name": "霓虹灯",
+         "menuTag": 4,
+         "select": false,
+         "imageName":"rock_nhd_icon.png",
+     },
+     {
+         "name": "反光镜",
+         "menuTag": 5,
+         "select": false,
+         "imageName":"rock_fgj_icon.png",
+     },
+     {
+         "name": "虚拟镜像",
+         "menuTag": 6,
+         "select": false,
+         "imageName":"rock_xnjx_icon.png",
+     },
+     {
+         "name": "四屏镜像",
+         "menuTag": 7,
+         "select": false,
+         "imageName":"rock_spjx_icon.png",
+     },
+     {
+         "name": "边框模糊",
+         "menuTag": 8,
+         "select": false,
+         "imageName":"rock_bkmh_icon.png",
+     },
+     {
+         "name": "模糊分屏",
+         "menuTag": 9,
+         "select": false,
+         "imageName":"rock_mhfp_icon.png",
+     },
+     {
+         "name": "四分屏",
+         "menuTag": 10,
+         "select": false,
+         "imageName":"rock_sfp_icon.png",
+     },
+     {
+         "name": "九宫格",
+         "menuTag": 11,
+         "select": false,
+         "imageName":"rock_jgg_icon.png",
+     },
+     {
+         "name": "灵魂出窍",
+         "menuTag": 12,
+         "select": false,
+         "imageName":"rock_lhcq_icon.png",
+     },
+     {
+         "name": "头晕目眩",
+         "menuTag": 13,
+         "select": false,
+         "imageName":"rock_tymx_icon.png",
+     },
+     {
+         "name": "动感分屏",
+         "menuTag": 14,
+         "select": false,
+         "imageName":"rock_dgfp_icon.png",
+     },
+     {
+         "name": "黑白电影",
+         "menuTag": 15,
+         "select": false,
+         "imageName":"rock_hbdy_icon.png",
+     },
+     {
+         "name": "魔法镜面",
+         "menuTag": 16,
+         "select": false,
+         "imageName":"rock_mfjm_icon.png",
+     },
+     {
+         "name": "瞬间石化",
+         "menuTag": 17,
+         "select": false,
+         "imageName":"rock_sjsh_icon.png",
+     },
+     {
+         "name": "毛玻璃",
+         "menuTag": 18,
+         "select": false,
+         "imageName":"rock_maoboli_icon.png",
+     },
+     
+  ]
+}

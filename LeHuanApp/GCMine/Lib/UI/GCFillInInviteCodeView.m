@@ -1,0 +1,129 @@
+//
+//  GCFillInInviteCodeView.m
+//  GCMine
+//
+//  Created by HuanZheng on 2022/6/9.
+//
+
+#import "GCFillInInviteCodeView.h"
+#import "GCPublic.h"
+#import "UITextField+AFModule.h"
+#import "AFTextModule.h"
+
+@interface GCFillInInviteCodeView ()
+@property (nonatomic, strong) UIButton *okBtn;
+@property (nonatomic, strong) UITextField *textfield;
+@end
+
+@implementation GCFillInInviteCodeView
+
+- (instancetype)initWithFrame:(CGRect)frame {
+    self = [super initWithFrame:frame];
+    if (self) {
+        self.backgroundColor = UIColor.whiteColor;
+        
+        UILabel *titleLabel = [[UILabel alloc] init];
+        titleLabel.font = Fnt(22);
+        titleLabel.textColor = GCColor_Text1;
+        titleLabel.textAlignment = NSTextAlignmentCenter;
+        titleLabel.text = @"补填邀请码";
+        [self addSubview:titleLabel];
+        [titleLabel mas_makeConstraints:^(MASConstraintMaker *make) {
+            make.top.mas_equalTo(30);
+            make.left.mas_equalTo(26);
+            make.right.mas_equalTo(-26);
+        }];
+        
+        UILabel *descLabel = [[UILabel alloc] init];
+        descLabel.font = Fnt(12);
+        descLabel.textColor = GCColor_Text4;
+        descLabel.textAlignment = NSTextAlignmentCenter;
+        descLabel.text = @"请在下方输入你要补填的邀请码，只有在注册前三天可以填写";
+        descLabel.numberOfLines = 0;
+        [self addSubview:descLabel];
+        [descLabel mas_makeConstraints:^(MASConstraintMaker *make) {
+            make.top.mas_equalTo(64);
+            make.left.mas_equalTo(26);
+            make.right.mas_equalTo(-26);
+        }];
+        
+        UITextField *field = [[UITextField alloc] init];
+        field.backgroundColor = Color(@"#F7F7F8");
+        field.layer.masksToBounds = YES;
+        field.layer.cornerRadius = 10;
+        field.placeholder = @"填写邀请码";
+        field.leftView = [[UIView alloc] initWithFrame:CGRectMake(0, 0, 12, 46)];
+        field.leftViewMode = UITextFieldViewModeAlways;
+        field.font = Fnt(14);
+        field.textColor = GCColor_Text1;
+        field.keyboardType = UIKeyboardTypeASCIICapable;
+        field.module.maxLenght = 8;
+        [field addTarget:self action:@selector(textFieldDidChange:) forControlEvents:UIControlEventEditingChanged];
+        field.module.restrictOption = AFInputRestrictionOptionNotSpecialChar | AFInputRestrictionOptionNotChinese;
+        [self addSubview:field];
+        [field mas_makeConstraints:^(MASConstraintMaker *make) {
+            make.top.mas_equalTo(122);
+            make.left.mas_equalTo(26);
+            make.right.mas_equalTo(-26);
+            make.height.mas_equalTo(46);
+        }];
+        self.textfield = field;
+        
+        UIButton *cancelBtn = [UIButton buttonWithType:UIButtonTypeCustom];
+        [cancelBtn setTitle:@"取消" forState:UIControlStateNormal];
+        cancelBtn.layer.masksToBounds = YES;
+        cancelBtn.layer.cornerRadius = 10.f;
+        cancelBtn.backgroundColor = Color(@"#F7F7F8");
+        [cancelBtn setTitleColor:GCColor_Text1 forState:UIControlStateNormal];
+        cancelBtn.titleLabel.font = Fnt(16);
+        [cancelBtn addTarget:self action:@selector(cancelAction) forControlEvents:UIControlEventTouchUpInside];
+        [self addSubview:cancelBtn];
+        [cancelBtn mas_makeConstraints:^(MASConstraintMaker *make) {
+            make.bottom.mas_equalTo(-26);
+            make.left.mas_equalTo(26);
+            make.size.mas_equalTo(CGSizeMake(89, 44));
+        }];
+        
+        UIButton *okBtn = [UIButton buttonWithType:UIButtonTypeCustom];
+        [okBtn setTitle:@"确定" forState:UIControlStateNormal];
+        okBtn.layer.masksToBounds = YES;
+        okBtn.layer.cornerRadius = 10.f;
+        okBtn.backgroundColor = Color(@"#F53A67");
+        [okBtn setTitleColor:UIColor.whiteColor forState:UIControlStateNormal];
+        okBtn.titleLabel.font = Fnt(16);
+        okBtn.alpha = 0.3;
+        okBtn.enabled = NO;
+        [okBtn addTarget:self action:@selector(doneAction) forControlEvents:UIControlEventTouchUpInside];
+        [self addSubview:okBtn];
+        [okBtn mas_makeConstraints:^(MASConstraintMaker *make) {
+            make.bottom.mas_equalTo(-26);
+            make.right.mas_equalTo(-26);
+            make.size.mas_equalTo(CGSizeMake(89, 44));
+        }];
+        self.okBtn = okBtn;
+    }
+    return self;
+}
+
+#pragma mark - Action
+
+- (void)cancelAction {
+    !self.cancelHandler ?: self.cancelHandler();
+}
+
+- (void)doneAction {
+    !self.doneHandler ?: self.doneHandler(self.textfield.text);
+}
+
+- (void)textFieldDidChange:(UITextField *)textField {
+    UITextRange *selectedRange = textField.markedTextRange;
+    UITextPosition *position = [textField positionFromPosition:selectedRange.start offset:0];
+    if (selectedRange && position) {
+        return;
+    }
+    NSString *text = textField.text;
+    self.okBtn.enabled = text.length > 0;
+    self.okBtn.alpha = text.length > 0 ? 1 : 0.3;
+}
+
+@end

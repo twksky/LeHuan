@@ -1,0 +1,6 @@
+framework module GCSocket {
+  umbrella header "GCSocket-umbrella.h"
+
+  export *
+  module * { export * }
+}

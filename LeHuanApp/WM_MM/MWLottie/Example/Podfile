@@ -1,0 +1,15 @@
+use_frameworks!
+source 'http://182.92.161.213/ios/cocoapods/Specs.git'
+
+platform :ios, '9.0'
+
+target 'MWLottie_Example' do
+  pod 'MWLottie', :path => '../'
+  pod 'Masonry'
+
+  target 'MWLottie_Tests' do
+    inherit! :search_paths
+
+    
+  end
+end

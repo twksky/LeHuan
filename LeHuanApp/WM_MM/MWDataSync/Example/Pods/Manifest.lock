@@ -1,0 +1,16 @@
+PODS:
+  - MWDataSync (1.0.0)
+
+DEPENDENCIES:
+  - MWDataSync (from `../`)
+
+EXTERNAL SOURCES:
+  MWDataSync:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MWDataSync: 90f63e84705965fb11abbdddb418ee6af36423af
+
+PODFILE CHECKSUM: 8280b78dae71642ea04c25575398eb0c942eb465
+
+COCOAPODS: 1.11.2

@@ -1,0 +1,25 @@
+{
+  "name": "MWUIKit",
+  "version": "0.1.0",
+  "summary": "A short description of MWUIKit.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/Alfie/MWUIKit",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "source": {
+    "git": "https://github.com/Alfie/MWUIKit.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "MWUIKit/Classes/**/*",
+  "dependencies": {
+    "Masonry": []
+  }
+}

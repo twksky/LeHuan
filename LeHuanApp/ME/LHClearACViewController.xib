@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="System colors in document resources" minToolsVersion="11.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner" customClass="LHClearACViewController" customModule="LeHuanApp" customModuleProvider="target">
+            <connections>
+                <outlet property="view" destination="rf4-ur-jnJ" id="QL0-cY-Hgp"/>
+            </connections>
+        </placeholder>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <view clearsContextBeforeDrawing="NO" contentMode="scaleToFill" id="rf4-ur-jnJ">
+            <rect key="frame" x="0.0" y="0.0" width="393" height="852"/>
+            <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
+            <subviews>
+                <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="oQE-vJ-rHe">
+                    <rect key="frame" x="0.0" y="123" width="393" height="587"/>
+                    <subviews>
+                        <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Please read the following carefully before applying to clear the logout  :" lineBreakMode="tailTruncation" numberOfLines="0" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="cWV-gS-LcA">
+                            <rect key="frame" x="15" y="10" width="358" height="60"/>
+                            <constraints>
+                                <constraint firstAttribute="height" constant="60" id="Ssb-Rs-TLl"/>
+                            </constraints>
+                            <fontDescription key="fontDescription" type="system" weight="medium" pointSize="16"/>
+                            <nil key="textColor"/>
+                            <nil key="highlightedColor"/>
+                        </label>
+                        <textView clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="scaleToFill" editable="NO" translatesAutoresizingMaskIntoConstraints="NO" id="hK5-Fc-JeN">
+                            <rect key="frame" x="16" y="70" width="361" height="517"/>
+                            <mutableString key="text">Before you submit, please confirm the following information
+1. You can only log out to clear the current device information
+2. The current device is in the secure state: The current device account is in normal use, and there is no risk of theft
+3. The current device account does not have any disputes, including complaints, reports or being reported  4. There are no unfinished or disputed services under the current device account
+Deregistering the current device account has the following impacts on you  1. After the deregistration is successful, all previous historical records will be lost when you re-enter the device account.  2. All information will be permanently deleted and cannot be recovered  3. After the account is cancelled, the relevant user agreement and other obligatory rights documents that you have signed with us will be terminated (except those that have been agreed between us and you to continue to take effect or otherwise stipulated by laws and regulations).   Please note:  1. If your account is complained by others, investigated by state authorities, or is in the process of litigation or arbitration, the Platform has the right to terminate the cancellation of your account on its own without obtaining your consent.  2. Cancellation Clearing your device account does not mean that all account actions and related responsibilities prior to the cancellation of the device account will be exempted or reduced.</mutableString>
+                            <color key="textColor" systemColor="labelColor"/>
+                            <fontDescription key="fontDescription" type="system" pointSize="12"/>
+                            <textInputTraits key="textInputTraits" autocapitalizationType="sentences"/>
+                        </textView>
+                    </subviews>
+                    <constraints>
+                        <constraint firstItem="cWV-gS-LcA" firstAttribute="top" secondItem="oQE-vJ-rHe" secondAttribute="top" constant="10" id="8gd-tX-Ix6"/>
+                        <constraint firstAttribute="trailing" secondItem="hK5-Fc-JeN" secondAttribute="trailing" constant="16" id="BAn-NS-sU4"/>
+                        <constraint firstAttribute="trailing" secondItem="cWV-gS-LcA" secondAttribute="trailing" constant="20" id="Lh1-Ho-AU0"/>
+                        <constraint firstItem="hK5-Fc-JeN" firstAttribute="top" secondItem="cWV-gS-LcA" secondAttribute="bottom" id="NKq-zo-79w"/>
+                        <constraint firstItem="hK5-Fc-JeN" firstAttribute="leading" secondItem="oQE-vJ-rHe" secondAttribute="leading" constant="16" id="XHw-Y8-JoH"/>
+                        <constraint firstAttribute="bottom" secondItem="hK5-Fc-JeN" secondAttribute="bottom" id="stw-dM-00H"/>
+                        <constraint firstItem="cWV-gS-LcA" firstAttribute="leading" secondItem="oQE-vJ-rHe" secondAttribute="leading" constant="15" id="ygl-Ls-6vC"/>
+                    </constraints>
+                </view>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="h2j-Gz-r4t" customClass="LHUniBtn" customModule="LeHuanApp" customModuleProvider="target">
+                    <rect key="frame" x="25" y="748" width="159" height="50"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="50q-XS-KHa"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="cancel &amp; back"/>
+                    <connections>
+                        <action selector="lhBackAct:" destination="-1" eventType="touchUpInside" id="8k2-qW-2cy"/>
+                    </connections>
+                </button>
+                <button opaque="NO" contentMode="scaleToFill" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="kcp-5W-OUS" customClass="LHUniBtn" customModule="LeHuanApp" customModuleProvider="target">
+                    <rect key="frame" x="209" y="748" width="159" height="50"/>
+                    <constraints>
+                        <constraint firstAttribute="height" constant="50" id="FR5-OM-eyb"/>
+                    </constraints>
+                    <fontDescription key="fontDescription" type="system" pointSize="15"/>
+                    <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
+                    <state key="normal" title="Clear &amp; exit"/>
+                    <connections>
+                        <action selector="lhClearAct:" destination="-1" eventType="touchUpInside" id="Q3P-kE-VRy"/>
+                    </connections>
+                </button>
+            </subviews>
+            <viewLayoutGuide key="safeArea" id="CCD-Df-nVj"/>
+            <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+            <constraints>
+                <constraint firstItem="CCD-Df-nVj" firstAttribute="trailing" secondItem="kcp-5W-OUS" secondAttribute="trailing" constant="25" id="Ahc-vI-dFQ"/>
+                <constraint firstItem="h2j-Gz-r4t" firstAttribute="bottom" secondItem="CCD-Df-nVj" secondAttribute="bottom" constant="-20" id="MhN-GH-M2X"/>
+                <constraint firstItem="CCD-Df-nVj" firstAttribute="bottom" secondItem="oQE-vJ-rHe" secondAttribute="bottom" constant="108" id="P9V-YQ-r99"/>
+                <constraint firstItem="h2j-Gz-r4t" firstAttribute="width" secondItem="kcp-5W-OUS" secondAttribute="width" id="RrT-Q2-j5x"/>
+                <constraint firstItem="oQE-vJ-rHe" firstAttribute="leading" secondItem="rf4-ur-jnJ" secondAttribute="leading" id="TVP-Pb-iSi"/>
+                <constraint firstItem="kcp-5W-OUS" firstAttribute="leading" secondItem="h2j-Gz-r4t" secondAttribute="trailing" constant="25" id="U51-s4-IKm"/>
+                <constraint firstItem="kcp-5W-OUS" firstAttribute="centerY" secondItem="h2j-Gz-r4t" secondAttribute="centerY" id="WJN-if-vWz"/>
+                <constraint firstItem="CCD-Df-nVj" firstAttribute="trailing" secondItem="oQE-vJ-rHe" secondAttribute="trailing" id="ocS-JF-6VS"/>
+                <constraint firstItem="h2j-Gz-r4t" firstAttribute="leading" secondItem="CCD-Df-nVj" secondAttribute="leading" constant="25" id="qBz-gW-3xq"/>
+                <constraint firstItem="oQE-vJ-rHe" firstAttribute="top" secondItem="CCD-Df-nVj" secondAttribute="top" constant="64" id="qt1-Dh-qzW"/>
+            </constraints>
+            <point key="canvasLocation" x="6.8702290076335872" y="19.718309859154932"/>
+        </view>
+    </objects>
+    <resources>
+        <systemColor name="labelColor">
+            <color white="0.0" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+        <systemColor name="systemBackgroundColor">
+            <color white="1" alpha="1" colorSpace="custom" customColorSpace="genericGamma22GrayColorSpace"/>
+        </systemColor>
+    </resources>
+</document>

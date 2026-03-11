@@ -1,0 +1,13 @@
+//
+//  MWViewController.h
+//  MWPlayer
+//
+//  Created by Alfie on 01/24/2022.
+//  Copyright (c) 2022 Alfie. All rights reserved.
+//
+
+@import UIKit;
+
+@interface MWViewController : UIViewController
+
+@end

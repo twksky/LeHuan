@@ -1,0 +1,6 @@
+framework module MWPageState {
+  umbrella header "MWPageState.h"
+
+  export *
+  module * { export * }
+}

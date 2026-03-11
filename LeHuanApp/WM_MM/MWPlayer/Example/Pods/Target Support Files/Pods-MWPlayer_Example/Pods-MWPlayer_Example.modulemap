@@ -1,0 +1,6 @@
+framework module Pods_MWPlayer_Example {
+  umbrella header "Pods-MWPlayer_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

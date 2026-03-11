@@ -1,0 +1,1097 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		1FDD00D7ED5B38540C55A5230D1D22B3 /* MWApi */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = 5F5D344956872C632EAD16C2D7B69DA4 /* Build configuration list for PBXAggregateTarget "MWApi" */;
+			buildPhases = (
+			);
+			dependencies = (
+				58087103415CBB25AF66848F26CAA17E /* PBXTargetDependency */,
+				4B12839753CED40719A9B45F4459F808 /* PBXTargetDependency */,
+			);
+			name = MWApi;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		004C62223C45721F14EE69D71195083B /* AFNetworkReachabilityManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 54D767774B4C375D15F00A824899129E /* AFNetworkReachabilityManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		01366408FE4EC271F7AC9139033DB475 /* AFURLSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 5F3B10D0D869E941B03FA068B65208A0 /* AFURLSessionManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		07541C15D4128018270711E8CE92CA90 /* AFNetworkActivityIndicatorManager.h in Headers */ = {isa = PBXBuildFile; fileRef = F3DE4F8E2E61ABB5A1E1B990375BD41B /* AFNetworkActivityIndicatorManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		13692AB1E7D44DC56182CC975A8748A9 /* YYClassInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = E0B1DC2004213ECCD7301870535B00A5 /* YYClassInfo.m */; };
+		1832ACACF2EF6B12FBFAD3C0C5599001 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 02AD04CA1B401AD1B2758F63A13AB704 /* AFURLSessionManager.m */; };
+		230B2F4C4E82727984756D5BBBF2AFE0 /* AFURLResponseSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 9B8AF2FF016D81C2D821F4B6746AC22F /* AFURLResponseSerialization.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		24FDBA768E6CB5CCA32B730922E9DD55 /* UIProgressView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 1DD67F10ED3F018DFD1FB68F8972BCBB /* UIProgressView+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2764D9F92D0E9088988B68FCC95CA4E9 /* WKWebView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 65B86673483EA256F5C31E6B9806BF1E /* WKWebView+AFNetworking.m */; };
+		2A68A9AAA8542BEC0D127F181C740647 /* AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 0D8145572F85D94EC974617AE04D994E /* AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		2CE027294668B4C9C78E265D745E3474 /* UIKit+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 7F32B5663AD5409AE452E21E23297320 /* UIKit+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		3372BC3C0A92AB48CC496F5B148A5C2D /* AFImageDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = 9218D4C5C2E17CF25129FFE87AD9393E /* AFImageDownloader.m */; };
+		4563374304C6A77B6333EA9C74802F23 /* AFURLRequestSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 2DB3450CBCE205EE172D10D4C2765471 /* AFURLRequestSerialization.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		4A9A2A206D43EF2ABA87D2FE02A1CC60 /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 491E411985061018CF291521E3118397 /* AFHTTPSessionManager.m */; };
+		4BB2F998149A4575929D3BE15322FEB7 /* AFAutoPurgingImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 16B6DC7D06D0D2CEA4BAE84D50F39DF4 /* AFAutoPurgingImageCache.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5478E1576B0C29AE613BA5B653D8D129 /* WKWebView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = BFD14FE5A89E711D617529FEB180B9C6 /* WKWebView+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		5F32AAC445579D22F2814F64021255EE /* UIImageView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 32A39078C0C1A1E367E1B07F7DBD98C5 /* UIImageView+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		61A7D87BBED2E25A2C2654383830288A /* UIButton+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = D3E4FA906C532B379C1B29E72D5B7F3F /* UIButton+AFNetworking.m */; };
+		669ED65374FA6566D6678CA514B85ABE /* AFCompatibilityMacros.h in Headers */ = {isa = PBXBuildFile; fileRef = C647F6E81A4B239C1A6319924C296A49 /* AFCompatibilityMacros.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		69F117D8EEA40361E2EED6CF7626E9D5 /* AFAutoPurgingImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = E41579335148DF8737A79226EB5CB3AC /* AFAutoPurgingImageCache.m */; };
+		743C79425F8BC9AF5CD616590D186F54 /* UIRefreshControl+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = D0F702D4855DC239BE182F8B12A8A902 /* UIRefreshControl+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		787040B46DF2731DAA74E9FD820806E3 /* NSObject+YYModel.m in Sources */ = {isa = PBXBuildFile; fileRef = CBEF6B62EA8099D5613DE81CA0C0A3FD /* NSObject+YYModel.m */; };
+		8316261F281E81D58DAA651EC62180A7 /* NSObject+YYModel.h in Headers */ = {isa = PBXBuildFile; fileRef = EB0E7B2274BD80F7954417908761A721 /* NSObject+YYModel.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8969E11AE8DBFA5FCD748224BD92388D /* AFNetworking-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 520A846AB85810586B24F54AA1BC2EBC /* AFNetworking-dummy.m */; };
+		8D7DE53F26C0F9A37C12F87F1EF50ABB /* AFHTTPSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 417F850AB8E97A6C6173274EE768756A /* AFHTTPSessionManager.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		8DB0BD6DBDA2521D03E3FB329014C495 /* YYModel-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 404A0FF2E7CCBF6E7733C16F50FBBCFB /* YYModel-dummy.m */; };
+		92484D5C63FD959360B2BFE6EF3B32AD /* Pods-MWApi_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 218EE9CBA7CAB0B648277B60AA7045A2 /* Pods-MWApi_Example-dummy.m */; };
+		925629B21DEC27D4199449EA0FB092E1 /* Pods-MWApi_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = D494C3A85BF8B30F3A13D3A9335C5538 /* Pods-MWApi_Tests-dummy.m */; };
+		945721779ECE2979643A98B1E245BDA1 /* YYModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 472FFFBE4B660ACD5B722F0476F8D633 /* YYModel.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		993CEE15AED3BD8D08DA2BCD78218EB0 /* UIButton+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = C980F6E037E1E90899D41E404E8C9C38 /* UIButton+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		A2FC39AC108767F51D41C869577A11CC /* AFNetworkActivityIndicatorManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 491EA32E43AA9B6CB343E3801551ACEF /* AFNetworkActivityIndicatorManager.m */; };
+		A523D140C418A1E3C65471385B9D13B4 /* UIProgressView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = A54A6D053BE6A044FB86CDB99623DF9A /* UIProgressView+AFNetworking.m */; };
+		C3BCFCC0A79A4CBCF4BC5642BC2332AC /* AFImageDownloader.h in Headers */ = {isa = PBXBuildFile; fileRef = 77B2BB37AA75B177005199222D61CD63 /* AFImageDownloader.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C7B7F2C180369B02E6099E0D5EA902FA /* AFSecurityPolicy.h in Headers */ = {isa = PBXBuildFile; fileRef = 66BA7234F05C0708736BCE9E289D4235 /* AFSecurityPolicy.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		C8C03CBEE75CB7F863827F25BF32DA8B /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 903A1F98227E5403D42E188A8D9C9A6E /* AFNetworkReachabilityManager.m */; };
+		D1B4C2F4993DC0235E9D941D14477F48 /* YYClassInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = 85843E41C16242D0B842C2A4CFE41C9B /* YYClassInfo.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		D4E3B700E370497FD0709F2FAD02B7B5 /* UIImageView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 608BDDF2E6276D38DD3DF4AE5FB7BADB /* UIImageView+AFNetworking.m */; };
+		D4F20FBCD717BC410970D70353BFB3C9 /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = 8EF357A21BDBBCBF343E8A144DDEA3E0 /* AFURLResponseSerialization.m */; };
+		DE6276C17D6A122245F9D476BBBD101A /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3A592096304BE06ECD567E86D26D850C /* AFSecurityPolicy.m */; };
+		E1B7A75C7DC9C301B7E1D4DCBEA59F43 /* UIRefreshControl+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = DC470C362EC62608AA20660651C57366 /* UIRefreshControl+AFNetworking.m */; };
+		E9671718C1F77C0447604AD997421145 /* UIActivityIndicatorView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 282064F6A5671EAF066AB3EA056E13F8 /* UIActivityIndicatorView+AFNetworking.h */; settings = {ATTRIBUTES = (Project, ); }; };
+		EBDDB160E30EF95017310F71D5C4847F /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = 55DA11B1145A6709D557CB345EBC46A8 /* AFURLRequestSerialization.m */; };
+		F5B8C82F303FAEAC8AA9A70EB5074BD7 /* UIActivityIndicatorView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 757C0FFAC47AA979FF294E41CA1B3A66 /* UIActivityIndicatorView+AFNetworking.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		4F83A0DFA2042DD3DC5906BA74904308 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84B44807A12996D487A4A591A481D6A0;
+			remoteInfo = YYModel;
+		};
+		50EBB8C109759E2B004D666FD112CD80 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1FDD00D7ED5B38540C55A5230D1D22B3;
+			remoteInfo = MWApi;
+		};
+		5E1B68CD7905AC349EE793D563A48110 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = EFD1C891D4BA74A8A342DA9620ABF4F3;
+			remoteInfo = "Pods-MWApi_Example";
+		};
+		677440B9950C9A8A5248070FFBCDBCC3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0130B3724283586C0E9D2A112D4F2AA1;
+			remoteInfo = AFNetworking;
+		};
+		832FA01B62B1B00B82689236147E2F42 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0130B3724283586C0E9D2A112D4F2AA1;
+			remoteInfo = AFNetworking;
+		};
+		971285FED398790D1902043DA3D42366 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84B44807A12996D487A4A591A481D6A0;
+			remoteInfo = YYModel;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		02AD04CA1B401AD1B2758F63A13AB704 /* AFURLSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLSessionManager.m; path = AFNetworking/AFURLSessionManager.m; sourceTree = "<group>"; };
+		0D8145572F85D94EC974617AE04D994E /* AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworking.h; path = AFNetworking/AFNetworking.h; sourceTree = "<group>"; };
+		16B6DC7D06D0D2CEA4BAE84D50F39DF4 /* AFAutoPurgingImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFAutoPurgingImageCache.h; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.h"; sourceTree = "<group>"; };
+		180CF241DE725A7862B33A676E944760 /* MWApi.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MWApi.release.xcconfig; sourceTree = "<group>"; };
+		1B5C078043692E31FA7127D21781B6E4 /* YYModel-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYModel-prefix.pch"; sourceTree = "<group>"; };
+		1DD67F10ED3F018DFD1FB68F8972BCBB /* UIProgressView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIProgressView+AFNetworking.h"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.h"; sourceTree = "<group>"; };
+		218EE9CBA7CAB0B648277B60AA7045A2 /* Pods-MWApi_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MWApi_Example-dummy.m"; sourceTree = "<group>"; };
+		282064F6A5671EAF066AB3EA056E13F8 /* UIActivityIndicatorView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIActivityIndicatorView+AFNetworking.h"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.h"; sourceTree = "<group>"; };
+		2DB3450CBCE205EE172D10D4C2765471 /* AFURLRequestSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLRequestSerialization.h; path = AFNetworking/AFURLRequestSerialization.h; sourceTree = "<group>"; };
+		324B5CC38D19C863F009CA32F0D3F8CB /* AFNetworking-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworking-prefix.pch"; sourceTree = "<group>"; };
+		32A39078C0C1A1E367E1B07F7DBD98C5 /* UIImageView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+AFNetworking.h"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.h"; sourceTree = "<group>"; };
+		3A592096304BE06ECD567E86D26D850C /* AFSecurityPolicy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFSecurityPolicy.m; path = AFNetworking/AFSecurityPolicy.m; sourceTree = "<group>"; };
+		404A0FF2E7CCBF6E7733C16F50FBBCFB /* YYModel-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "YYModel-dummy.m"; sourceTree = "<group>"; };
+		417F850AB8E97A6C6173274EE768756A /* AFHTTPSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFHTTPSessionManager.h; path = AFNetworking/AFHTTPSessionManager.h; sourceTree = "<group>"; };
+		428B91FC6CC587E414878E346712F75B /* Pods-MWApi_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWApi_Example.release.xcconfig"; sourceTree = "<group>"; };
+		472FFFBE4B660ACD5B722F0476F8D633 /* YYModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYModel.h; path = YYModel/YYModel.h; sourceTree = "<group>"; };
+		491E411985061018CF291521E3118397 /* AFHTTPSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFHTTPSessionManager.m; path = AFNetworking/AFHTTPSessionManager.m; sourceTree = "<group>"; };
+		491EA32E43AA9B6CB343E3801551ACEF /* AFNetworkActivityIndicatorManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityIndicatorManager.m; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.m"; sourceTree = "<group>"; };
+		520A846AB85810586B24F54AA1BC2EBC /* AFNetworking-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AFNetworking-dummy.m"; sourceTree = "<group>"; };
+		54D767774B4C375D15F00A824899129E /* AFNetworkReachabilityManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkReachabilityManager.h; path = AFNetworking/AFNetworkReachabilityManager.h; sourceTree = "<group>"; };
+		55DA11B1145A6709D557CB345EBC46A8 /* AFURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLRequestSerialization.m; path = AFNetworking/AFURLRequestSerialization.m; sourceTree = "<group>"; };
+		5A780DCBF68C6CA7B31D8E0983F163C6 /* AFNetworking.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworking.release.xcconfig; sourceTree = "<group>"; };
+		5D6D69A1FE8E4B3F356CE167FF989C24 /* Pods-MWApi_Example */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-MWApi_Example"; path = "libPods-MWApi_Example.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		5F3B10D0D869E941B03FA068B65208A0 /* AFURLSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLSessionManager.h; path = AFNetworking/AFURLSessionManager.h; sourceTree = "<group>"; };
+		608BDDF2E6276D38DD3DF4AE5FB7BADB /* UIImageView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+AFNetworking.m"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.m"; sourceTree = "<group>"; };
+		65B86673483EA256F5C31E6B9806BF1E /* WKWebView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "WKWebView+AFNetworking.m"; path = "UIKit+AFNetworking/WKWebView+AFNetworking.m"; sourceTree = "<group>"; };
+		66BA7234F05C0708736BCE9E289D4235 /* AFSecurityPolicy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFSecurityPolicy.h; path = AFNetworking/AFSecurityPolicy.h; sourceTree = "<group>"; };
+		757C0FFAC47AA979FF294E41CA1B3A66 /* UIActivityIndicatorView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIActivityIndicatorView+AFNetworking.m"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.m"; sourceTree = "<group>"; };
+		77B2BB37AA75B177005199222D61CD63 /* AFImageDownloader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFImageDownloader.h; path = "UIKit+AFNetworking/AFImageDownloader.h"; sourceTree = "<group>"; };
+		7F32B5663AD5409AE452E21E23297320 /* UIKit+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIKit+AFNetworking.h"; path = "UIKit+AFNetworking/UIKit+AFNetworking.h"; sourceTree = "<group>"; };
+		806269AC583A55ECAF98E13712B991AD /* Pods-MWApi_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWApi_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		85843E41C16242D0B842C2A4CFE41C9B /* YYClassInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYClassInfo.h; path = YYModel/YYClassInfo.h; sourceTree = "<group>"; };
+		8EF357A21BDBBCBF343E8A144DDEA3E0 /* AFURLResponseSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLResponseSerialization.m; path = AFNetworking/AFURLResponseSerialization.m; sourceTree = "<group>"; };
+		903A1F98227E5403D42E188A8D9C9A6E /* AFNetworkReachabilityManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkReachabilityManager.m; path = AFNetworking/AFNetworkReachabilityManager.m; sourceTree = "<group>"; };
+		9218D4C5C2E17CF25129FFE87AD9393E /* AFImageDownloader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFImageDownloader.m; path = "UIKit+AFNetworking/AFImageDownloader.m"; sourceTree = "<group>"; };
+		93D3B6D99EDFC8AF9730691BD91E0AB0 /* AFNetworking.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworking.debug.xcconfig; sourceTree = "<group>"; };
+		9561D218E65377AC848B885EF0DCCD7C /* Pods-MWApi_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MWApi_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		9B8AF2FF016D81C2D821F4B6746AC22F /* AFURLResponseSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLResponseSerialization.h; path = AFNetworking/AFURLResponseSerialization.h; sourceTree = "<group>"; };
+		9D69831509C51F991C9815ED8806158E /* Pods-MWApi_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWApi_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A3F433A69A087C867BA33757CB25AC29 /* MWApi.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = MWApi.debug.xcconfig; sourceTree = "<group>"; };
+		A4FA15D44DF6BAC7550EDEED10862AA3 /* AFNetworking */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = AFNetworking; path = libAFNetworking.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		A54A6D053BE6A044FB86CDB99623DF9A /* UIProgressView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIProgressView+AFNetworking.m"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.m"; sourceTree = "<group>"; };
+		BAE8222199F8736E027731D0ABD45C38 /* Pods-MWApi_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWApi_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		BFD14FE5A89E711D617529FEB180B9C6 /* WKWebView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "WKWebView+AFNetworking.h"; path = "UIKit+AFNetworking/WKWebView+AFNetworking.h"; sourceTree = "<group>"; };
+		C647F6E81A4B239C1A6319924C296A49 /* AFCompatibilityMacros.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFCompatibilityMacros.h; path = AFNetworking/AFCompatibilityMacros.h; sourceTree = "<group>"; };
+		C70EAA8482B71A8AF8E2DDC9D3C703B4 /* YYModel.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYModel.release.xcconfig; sourceTree = "<group>"; };
+		C980F6E037E1E90899D41E404E8C9C38 /* UIButton+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+AFNetworking.h"; path = "UIKit+AFNetworking/UIButton+AFNetworking.h"; sourceTree = "<group>"; };
+		CA23B316959A4FD19EA0F1F269BC83B6 /* Pods-MWApi_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-MWApi_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		CBEF6B62EA8099D5613DE81CA0C0A3FD /* NSObject+YYModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+YYModel.m"; path = "YYModel/NSObject+YYModel.m"; sourceTree = "<group>"; };
+		CCA362E6C6FE56EAEDEFFEEA50C841DF /* Pods-MWApi_Tests */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = "Pods-MWApi_Tests"; path = "libPods-MWApi_Tests.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		D0F702D4855DC239BE182F8B12A8A902 /* UIRefreshControl+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIRefreshControl+AFNetworking.h"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.h"; sourceTree = "<group>"; };
+		D3E4FA906C532B379C1B29E72D5B7F3F /* UIButton+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+AFNetworking.m"; path = "UIKit+AFNetworking/UIButton+AFNetworking.m"; sourceTree = "<group>"; };
+		D494C3A85BF8B30F3A13D3A9335C5538 /* Pods-MWApi_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-MWApi_Tests-dummy.m"; sourceTree = "<group>"; };
+		D594956DAC69F9E7E747BB93FE5D9995 /* Pods-MWApi_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-MWApi_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		D665BF7FF3579936C05429D22C5DBF6E /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		DC470C362EC62608AA20660651C57366 /* UIRefreshControl+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIRefreshControl+AFNetworking.m"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.m"; sourceTree = "<group>"; };
+		DF734A8E2388DFAB1B0B9E78A3FED4C7 /* YYModel.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYModel.debug.xcconfig; sourceTree = "<group>"; };
+		E0B1DC2004213ECCD7301870535B00A5 /* YYClassInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYClassInfo.m; path = YYModel/YYClassInfo.m; sourceTree = "<group>"; };
+		E41579335148DF8737A79226EB5CB3AC /* AFAutoPurgingImageCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFAutoPurgingImageCache.m; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.m"; sourceTree = "<group>"; };
+		E460D5B0416D36F66EE8EC89E5D2FA0A /* YYModel */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; name = YYModel; path = libYYModel.a; sourceTree = BUILT_PRODUCTS_DIR; };
+		E5A421FCCC9F9DE00307CA808F44F322 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		EB0E7B2274BD80F7954417908761A721 /* NSObject+YYModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+YYModel.h"; path = "YYModel/NSObject+YYModel.h"; sourceTree = "<group>"; };
+		F3DE4F8E2E61ABB5A1E1B990375BD41B /* AFNetworkActivityIndicatorManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityIndicatorManager.h; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.h"; sourceTree = "<group>"; };
+		F8C662609D3F11A7AC7843D1BD7FC762 /* Pods-MWApi_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-MWApi_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		FAB1F3C1AC6599120ADAF3DF88746B3E /* MWApi.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = MWApi.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		FCA9A9CBCF254C08F6F01DFF413162F2 /* MWApi.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MWApi.framework; path = MWApi/MWApi.framework; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		1B1AF68DE1B18673793DB1A456A7A781 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CD19FB870D07BAEDCBD89ECEDF73B7A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		927ECFE0FEC17BCDE6DF68E5E4A2A001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EDCD53F68081088804AE2CF2CAA2DE0D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1690BD0BA02CA274580AC612D4F7E537 /* Pods-MWApi_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				D594956DAC69F9E7E747BB93FE5D9995 /* Pods-MWApi_Tests-acknowledgements.markdown */,
+				CA23B316959A4FD19EA0F1F269BC83B6 /* Pods-MWApi_Tests-acknowledgements.plist */,
+				D494C3A85BF8B30F3A13D3A9335C5538 /* Pods-MWApi_Tests-dummy.m */,
+				F8C662609D3F11A7AC7843D1BD7FC762 /* Pods-MWApi_Tests.debug.xcconfig */,
+				9D69831509C51F991C9815ED8806158E /* Pods-MWApi_Tests.release.xcconfig */,
+			);
+			name = "Pods-MWApi_Tests";
+			path = "Target Support Files/Pods-MWApi_Tests";
+			sourceTree = "<group>";
+		};
+		19F47BA8D19BCB025B1E743AA89A6093 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B2372401A6AA955CB4A8987A3E19E4C6 /* Pods-MWApi_Example */,
+				1690BD0BA02CA274580AC612D4F7E537 /* Pods-MWApi_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		1CD3E0F10ED520FF1AF3A6048E1DF3AA /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				404A0FF2E7CCBF6E7733C16F50FBBCFB /* YYModel-dummy.m */,
+				1B5C078043692E31FA7127D21781B6E4 /* YYModel-prefix.pch */,
+				DF734A8E2388DFAB1B0B9E78A3FED4C7 /* YYModel.debug.xcconfig */,
+				C70EAA8482B71A8AF8E2DDC9D3C703B4 /* YYModel.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/YYModel";
+			sourceTree = "<group>";
+		};
+		312D1C8CF575302D9AC2FBD3AA259961 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				D665BF7FF3579936C05429D22C5DBF6E /* LICENSE */,
+				FAB1F3C1AC6599120ADAF3DF88746B3E /* MWApi.podspec */,
+				E5A421FCCC9F9DE00307CA808F44F322 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		43B3D1696B2CDD346E8E3FAFF5B3DECC /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				A3F433A69A087C867BA33757CB25AC29 /* MWApi.debug.xcconfig */,
+				180CF241DE725A7862B33A676E944760 /* MWApi.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/MWApi";
+			sourceTree = "<group>";
+		};
+		4AFF6E2F3B5C6887D4BF6F6E1B9874A3 /* MWApi */ = {
+			isa = PBXGroup;
+			children = (
+				CF2E026B3479D11532BB5D6205EA0A06 /* Frameworks */,
+				312D1C8CF575302D9AC2FBD3AA259961 /* Pod */,
+				43B3D1696B2CDD346E8E3FAFF5B3DECC /* Support Files */,
+			);
+			name = MWApi;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		4C0E6894721731994A1EC947FFB9B9D3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A76E137512FD6AF1E3E11D3027BE0989 /* AFNetworking */,
+				9E6314CDAAE1D4FD0B3F02FF6856314E /* YYModel */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		80AD02368A97C1EB54A5CA045451A803 /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				4AFF6E2F3B5C6887D4BF6F6E1B9874A3 /* MWApi */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		930B44AA1710895FFE647C7E5C4E8A9D /* Serialization */ = {
+			isa = PBXGroup;
+			children = (
+				2DB3450CBCE205EE172D10D4C2765471 /* AFURLRequestSerialization.h */,
+				55DA11B1145A6709D557CB345EBC46A8 /* AFURLRequestSerialization.m */,
+				9B8AF2FF016D81C2D821F4B6746AC22F /* AFURLResponseSerialization.h */,
+				8EF357A21BDBBCBF343E8A144DDEA3E0 /* AFURLResponseSerialization.m */,
+			);
+			name = Serialization;
+			sourceTree = "<group>";
+		};
+		9E6314CDAAE1D4FD0B3F02FF6856314E /* YYModel */ = {
+			isa = PBXGroup;
+			children = (
+				EB0E7B2274BD80F7954417908761A721 /* NSObject+YYModel.h */,
+				CBEF6B62EA8099D5613DE81CA0C0A3FD /* NSObject+YYModel.m */,
+				85843E41C16242D0B842C2A4CFE41C9B /* YYClassInfo.h */,
+				E0B1DC2004213ECCD7301870535B00A5 /* YYClassInfo.m */,
+				472FFFBE4B660ACD5B722F0476F8D633 /* YYModel.h */,
+				1CD3E0F10ED520FF1AF3A6048E1DF3AA /* Support Files */,
+			);
+			name = YYModel;
+			path = YYModel;
+			sourceTree = "<group>";
+		};
+		A76E137512FD6AF1E3E11D3027BE0989 /* AFNetworking */ = {
+			isa = PBXGroup;
+			children = (
+				0D8145572F85D94EC974617AE04D994E /* AFNetworking.h */,
+				C6A26DB0A75047F5684024E274689692 /* NSURLSession */,
+				EE6D0A90B4CE535C1A07A027D49A9DC9 /* Reachability */,
+				C2D400A3701841F4A83A64B02A844AF9 /* Security */,
+				930B44AA1710895FFE647C7E5C4E8A9D /* Serialization */,
+				BEB22D9846239B8BF32670C0F902B405 /* Support Files */,
+				AD66C0E2DF561FECC8D7A4CC3C519E18 /* UIKit */,
+			);
+			name = AFNetworking;
+			path = AFNetworking;
+			sourceTree = "<group>";
+		};
+		A847ED3370B084487477D3C7398FAE5E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A4FA15D44DF6BAC7550EDEED10862AA3 /* AFNetworking */,
+				5D6D69A1FE8E4B3F356CE167FF989C24 /* Pods-MWApi_Example */,
+				CCA362E6C6FE56EAEDEFFEEA50C841DF /* Pods-MWApi_Tests */,
+				E460D5B0416D36F66EE8EC89E5D2FA0A /* YYModel */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AD66C0E2DF561FECC8D7A4CC3C519E18 /* UIKit */ = {
+			isa = PBXGroup;
+			children = (
+				16B6DC7D06D0D2CEA4BAE84D50F39DF4 /* AFAutoPurgingImageCache.h */,
+				E41579335148DF8737A79226EB5CB3AC /* AFAutoPurgingImageCache.m */,
+				77B2BB37AA75B177005199222D61CD63 /* AFImageDownloader.h */,
+				9218D4C5C2E17CF25129FFE87AD9393E /* AFImageDownloader.m */,
+				F3DE4F8E2E61ABB5A1E1B990375BD41B /* AFNetworkActivityIndicatorManager.h */,
+				491EA32E43AA9B6CB343E3801551ACEF /* AFNetworkActivityIndicatorManager.m */,
+				282064F6A5671EAF066AB3EA056E13F8 /* UIActivityIndicatorView+AFNetworking.h */,
+				757C0FFAC47AA979FF294E41CA1B3A66 /* UIActivityIndicatorView+AFNetworking.m */,
+				C980F6E037E1E90899D41E404E8C9C38 /* UIButton+AFNetworking.h */,
+				D3E4FA906C532B379C1B29E72D5B7F3F /* UIButton+AFNetworking.m */,
+				32A39078C0C1A1E367E1B07F7DBD98C5 /* UIImageView+AFNetworking.h */,
+				608BDDF2E6276D38DD3DF4AE5FB7BADB /* UIImageView+AFNetworking.m */,
+				7F32B5663AD5409AE452E21E23297320 /* UIKit+AFNetworking.h */,
+				1DD67F10ED3F018DFD1FB68F8972BCBB /* UIProgressView+AFNetworking.h */,
+				A54A6D053BE6A044FB86CDB99623DF9A /* UIProgressView+AFNetworking.m */,
+				D0F702D4855DC239BE182F8B12A8A902 /* UIRefreshControl+AFNetworking.h */,
+				DC470C362EC62608AA20660651C57366 /* UIRefreshControl+AFNetworking.m */,
+				BFD14FE5A89E711D617529FEB180B9C6 /* WKWebView+AFNetworking.h */,
+				65B86673483EA256F5C31E6B9806BF1E /* WKWebView+AFNetworking.m */,
+			);
+			name = UIKit;
+			sourceTree = "<group>";
+		};
+		B2372401A6AA955CB4A8987A3E19E4C6 /* Pods-MWApi_Example */ = {
+			isa = PBXGroup;
+			children = (
+				9561D218E65377AC848B885EF0DCCD7C /* Pods-MWApi_Example-acknowledgements.markdown */,
+				BAE8222199F8736E027731D0ABD45C38 /* Pods-MWApi_Example-acknowledgements.plist */,
+				218EE9CBA7CAB0B648277B60AA7045A2 /* Pods-MWApi_Example-dummy.m */,
+				806269AC583A55ECAF98E13712B991AD /* Pods-MWApi_Example.debug.xcconfig */,
+				428B91FC6CC587E414878E346712F75B /* Pods-MWApi_Example.release.xcconfig */,
+			);
+			name = "Pods-MWApi_Example";
+			path = "Target Support Files/Pods-MWApi_Example";
+			sourceTree = "<group>";
+		};
+		BEB22D9846239B8BF32670C0F902B405 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				520A846AB85810586B24F54AA1BC2EBC /* AFNetworking-dummy.m */,
+				324B5CC38D19C863F009CA32F0D3F8CB /* AFNetworking-prefix.pch */,
+				93D3B6D99EDFC8AF9730691BD91E0AB0 /* AFNetworking.debug.xcconfig */,
+				5A780DCBF68C6CA7B31D8E0983F163C6 /* AFNetworking.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AFNetworking";
+			sourceTree = "<group>";
+		};
+		C2D400A3701841F4A83A64B02A844AF9 /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				66BA7234F05C0708736BCE9E289D4235 /* AFSecurityPolicy.h */,
+				3A592096304BE06ECD567E86D26D850C /* AFSecurityPolicy.m */,
+			);
+			name = Security;
+			sourceTree = "<group>";
+		};
+		C6A26DB0A75047F5684024E274689692 /* NSURLSession */ = {
+			isa = PBXGroup;
+			children = (
+				C647F6E81A4B239C1A6319924C296A49 /* AFCompatibilityMacros.h */,
+				417F850AB8E97A6C6173274EE768756A /* AFHTTPSessionManager.h */,
+				491E411985061018CF291521E3118397 /* AFHTTPSessionManager.m */,
+				5F3B10D0D869E941B03FA068B65208A0 /* AFURLSessionManager.h */,
+				02AD04CA1B401AD1B2758F63A13AB704 /* AFURLSessionManager.m */,
+			);
+			name = NSURLSession;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				80AD02368A97C1EB54A5CA045451A803 /* Development Pods */,
+				D89477F20FB1DE18A04690586D7808C4 /* Frameworks */,
+				4C0E6894721731994A1EC947FFB9B9D3 /* Pods */,
+				A847ED3370B084487477D3C7398FAE5E /* Products */,
+				19F47BA8D19BCB025B1E743AA89A6093 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		CF2E026B3479D11532BB5D6205EA0A06 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				FCA9A9CBCF254C08F6F01DFF413162F2 /* MWApi.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		D89477F20FB1DE18A04690586D7808C4 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		EE6D0A90B4CE535C1A07A027D49A9DC9 /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				54D767774B4C375D15F00A824899129E /* AFNetworkReachabilityManager.h */,
+				903A1F98227E5403D42E188A8D9C9A6E /* AFNetworkReachabilityManager.m */,
+			);
+			name = Reachability;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		5513E710911893473FA65BAE24D8DB12 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		72F48F4280618B4F6914999B9D1C5B06 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		948D70DEE026B2EF19B951D3D30BBB02 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4BB2F998149A4575929D3BE15322FEB7 /* AFAutoPurgingImageCache.h in Headers */,
+				669ED65374FA6566D6678CA514B85ABE /* AFCompatibilityMacros.h in Headers */,
+				8D7DE53F26C0F9A37C12F87F1EF50ABB /* AFHTTPSessionManager.h in Headers */,
+				C3BCFCC0A79A4CBCF4BC5642BC2332AC /* AFImageDownloader.h in Headers */,
+				07541C15D4128018270711E8CE92CA90 /* AFNetworkActivityIndicatorManager.h in Headers */,
+				2A68A9AAA8542BEC0D127F181C740647 /* AFNetworking.h in Headers */,
+				004C62223C45721F14EE69D71195083B /* AFNetworkReachabilityManager.h in Headers */,
+				C7B7F2C180369B02E6099E0D5EA902FA /* AFSecurityPolicy.h in Headers */,
+				4563374304C6A77B6333EA9C74802F23 /* AFURLRequestSerialization.h in Headers */,
+				230B2F4C4E82727984756D5BBBF2AFE0 /* AFURLResponseSerialization.h in Headers */,
+				01366408FE4EC271F7AC9139033DB475 /* AFURLSessionManager.h in Headers */,
+				E9671718C1F77C0447604AD997421145 /* UIActivityIndicatorView+AFNetworking.h in Headers */,
+				993CEE15AED3BD8D08DA2BCD78218EB0 /* UIButton+AFNetworking.h in Headers */,
+				5F32AAC445579D22F2814F64021255EE /* UIImageView+AFNetworking.h in Headers */,
+				2CE027294668B4C9C78E265D745E3474 /* UIKit+AFNetworking.h in Headers */,
+				24FDBA768E6CB5CCA32B730922E9DD55 /* UIProgressView+AFNetworking.h in Headers */,
+				743C79425F8BC9AF5CD616590D186F54 /* UIRefreshControl+AFNetworking.h in Headers */,
+				5478E1576B0C29AE613BA5B653D8D129 /* WKWebView+AFNetworking.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D1A39C565F45DCFE837526093B53E109 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8316261F281E81D58DAA651EC62180A7 /* NSObject+YYModel.h in Headers */,
+				D1B4C2F4993DC0235E9D941D14477F48 /* YYClassInfo.h in Headers */,
+				945721779ECE2979643A98B1E245BDA1 /* YYModel.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98AFBC3677D64CA2BCFE4DEB982DA093 /* Build configuration list for PBXNativeTarget "AFNetworking" */;
+			buildPhases = (
+				948D70DEE026B2EF19B951D3D30BBB02 /* Headers */,
+				47008DAA8E09590A1B8A83A1E4935975 /* Sources */,
+				6CD19FB870D07BAEDCBD89ECEDF73B7A /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AFNetworking;
+			productName = AFNetworking;
+			productReference = A4FA15D44DF6BAC7550EDEED10862AA3 /* AFNetworking */;
+			productType = "com.apple.product-type.library.static";
+		};
+		3274A5B77B5D2FF92A038120F5BC627F /* Pods-MWApi_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F2EECF264C211AABE2353FD697C7427D /* Build configuration list for PBXNativeTarget "Pods-MWApi_Tests" */;
+			buildPhases = (
+				72F48F4280618B4F6914999B9D1C5B06 /* Headers */,
+				575FA092D8AFB426922601B93D568F11 /* Sources */,
+				1B1AF68DE1B18673793DB1A456A7A781 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5B64E98146849CDC783776BD339FB52D /* PBXTargetDependency */,
+			);
+			name = "Pods-MWApi_Tests";
+			productName = "Pods-MWApi_Tests";
+			productReference = CCA362E6C6FE56EAEDEFFEEA50C841DF /* Pods-MWApi_Tests */;
+			productType = "com.apple.product-type.library.static";
+		};
+		84B44807A12996D487A4A591A481D6A0 /* YYModel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D57B4678AD5362363B0D16B98B943CDF /* Build configuration list for PBXNativeTarget "YYModel" */;
+			buildPhases = (
+				D1A39C565F45DCFE837526093B53E109 /* Headers */,
+				693146B31D70D4155768728390649077 /* Sources */,
+				927ECFE0FEC17BCDE6DF68E5E4A2A001 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YYModel;
+			productName = YYModel;
+			productReference = E460D5B0416D36F66EE8EC89E5D2FA0A /* YYModel */;
+			productType = "com.apple.product-type.library.static";
+		};
+		EFD1C891D4BA74A8A342DA9620ABF4F3 /* Pods-MWApi_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1C43C403863F77305EEAAC7138A88458 /* Build configuration list for PBXNativeTarget "Pods-MWApi_Example" */;
+			buildPhases = (
+				5513E710911893473FA65BAE24D8DB12 /* Headers */,
+				975AE8966F11EF87CD90F88614FBE90F /* Sources */,
+				EDCD53F68081088804AE2CF2CAA2DE0D /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6BF592CF4F89B8757E0E4203C7E4720A /* PBXTargetDependency */,
+				63BE71400C38E2988563783B2F849FD1 /* PBXTargetDependency */,
+				F7C6B79F84F222F86D76B953316FB62A /* PBXTargetDependency */,
+			);
+			name = "Pods-MWApi_Example";
+			productName = "Pods-MWApi_Example";
+			productReference = 5D6D69A1FE8E4B3F356CE167FF989C24 /* Pods-MWApi_Example */;
+			productType = "com.apple.product-type.library.static";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = A847ED3370B084487477D3C7398FAE5E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */,
+				1FDD00D7ED5B38540C55A5230D1D22B3 /* MWApi */,
+				EFD1C891D4BA74A8A342DA9620ABF4F3 /* Pods-MWApi_Example */,
+				3274A5B77B5D2FF92A038120F5BC627F /* Pods-MWApi_Tests */,
+				84B44807A12996D487A4A591A481D6A0 /* YYModel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		47008DAA8E09590A1B8A83A1E4935975 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				69F117D8EEA40361E2EED6CF7626E9D5 /* AFAutoPurgingImageCache.m in Sources */,
+				4A9A2A206D43EF2ABA87D2FE02A1CC60 /* AFHTTPSessionManager.m in Sources */,
+				3372BC3C0A92AB48CC496F5B148A5C2D /* AFImageDownloader.m in Sources */,
+				A2FC39AC108767F51D41C869577A11CC /* AFNetworkActivityIndicatorManager.m in Sources */,
+				8969E11AE8DBFA5FCD748224BD92388D /* AFNetworking-dummy.m in Sources */,
+				C8C03CBEE75CB7F863827F25BF32DA8B /* AFNetworkReachabilityManager.m in Sources */,
+				DE6276C17D6A122245F9D476BBBD101A /* AFSecurityPolicy.m in Sources */,
+				EBDDB160E30EF95017310F71D5C4847F /* AFURLRequestSerialization.m in Sources */,
+				D4F20FBCD717BC410970D70353BFB3C9 /* AFURLResponseSerialization.m in Sources */,
+				1832ACACF2EF6B12FBFAD3C0C5599001 /* AFURLSessionManager.m in Sources */,
+				F5B8C82F303FAEAC8AA9A70EB5074BD7 /* UIActivityIndicatorView+AFNetworking.m in Sources */,
+				61A7D87BBED2E25A2C2654383830288A /* UIButton+AFNetworking.m in Sources */,
+				D4E3B700E370497FD0709F2FAD02B7B5 /* UIImageView+AFNetworking.m in Sources */,
+				A523D140C418A1E3C65471385B9D13B4 /* UIProgressView+AFNetworking.m in Sources */,
+				E1B7A75C7DC9C301B7E1D4DCBEA59F43 /* UIRefreshControl+AFNetworking.m in Sources */,
+				2764D9F92D0E9088988B68FCC95CA4E9 /* WKWebView+AFNetworking.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		575FA092D8AFB426922601B93D568F11 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				925629B21DEC27D4199449EA0FB092E1 /* Pods-MWApi_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		693146B31D70D4155768728390649077 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				787040B46DF2731DAA74E9FD820806E3 /* NSObject+YYModel.m in Sources */,
+				13692AB1E7D44DC56182CC975A8748A9 /* YYClassInfo.m in Sources */,
+				8DB0BD6DBDA2521D03E3FB329014C495 /* YYModel-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		975AE8966F11EF87CD90F88614FBE90F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				92484D5C63FD959360B2BFE6EF3B32AD /* Pods-MWApi_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		4B12839753CED40719A9B45F4459F808 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YYModel;
+			target = 84B44807A12996D487A4A591A481D6A0 /* YYModel */;
+			targetProxy = 4F83A0DFA2042DD3DC5906BA74904308 /* PBXContainerItemProxy */;
+		};
+		58087103415CBB25AF66848F26CAA17E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */;
+			targetProxy = 677440B9950C9A8A5248070FFBCDBCC3 /* PBXContainerItemProxy */;
+		};
+		5B64E98146849CDC783776BD339FB52D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-MWApi_Example";
+			target = EFD1C891D4BA74A8A342DA9620ABF4F3 /* Pods-MWApi_Example */;
+			targetProxy = 5E1B68CD7905AC349EE793D563A48110 /* PBXContainerItemProxy */;
+		};
+		63BE71400C38E2988563783B2F849FD1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MWApi;
+			target = 1FDD00D7ED5B38540C55A5230D1D22B3 /* MWApi */;
+			targetProxy = 50EBB8C109759E2B004D666FD112CD80 /* PBXContainerItemProxy */;
+		};
+		6BF592CF4F89B8757E0E4203C7E4720A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */;
+			targetProxy = 832FA01B62B1B00B82689236147E2F42 /* PBXContainerItemProxy */;
+		};
+		F7C6B79F84F222F86D76B953316FB62A /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YYModel;
+			target = 84B44807A12996D487A4A591A481D6A0 /* YYModel */;
+			targetProxy = 971285FED398790D1902043DA3D42366 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0010242105556DBC26AEE3758BC7423F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 93D3B6D99EDFC8AF9730691BD91E0AB0 /* AFNetworking.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = AFNetworking;
+				PRODUCT_NAME = AFNetworking;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		0151B82C3A87A0B2A522B4706D37E93E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A3F433A69A087C867BA33757CB25AC29 /* MWApi.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		01D91B0A72B0BAB533AE34780740E54E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 428B91FC6CC587E414878E346712F75B /* Pods-MWApi_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		46CCF22B3BEB1479B17E28F1C673EA6D /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9D69831509C51F991C9815ED8806158E /* Pods-MWApi_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		69A8F81829A3BB149C5758C616E38879 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C70EAA8482B71A8AF8E2DDC9D3C703B4 /* YYModel.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				GCC_PREFIX_HEADER = "Target Support Files/YYModel/YYModel-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = YYModel;
+				PRODUCT_NAME = YYModel;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		9AEECFF66C7CCF5AA7E62D9AAD47AF8F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = F8C662609D3F11A7AC7843D1BD7FC762 /* Pods-MWApi_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA064C14540A40B177DA51AC75E42971 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 806269AC583A55ECAF98E13712B991AD /* Pods-MWApi_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MACH_O_TYPE = staticlib;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		D6F675254696BE916733FFF53EEFBE21 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 180CF241DE725A7862B33A676E944760 /* MWApi.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DC9CE77E872D267AE7C3984591CD03B9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DF734A8E2388DFAB1B0B9E78A3FED4C7 /* YYModel.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				GCC_PREFIX_HEADER = "Target Support Files/YYModel/YYModel-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 6.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = YYModel;
+				PRODUCT_NAME = YYModel;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		EBE99FC6DF748A9B5624AA755EA265B2 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5A780DCBF68C6CA7B31D8E0983F163C6 /* AFNetworking.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PRIVATE_HEADERS_FOLDER_PATH = "";
+				PRODUCT_MODULE_NAME = AFNetworking;
+				PRODUCT_NAME = AFNetworking;
+				PUBLIC_HEADERS_FOLDER_PATH = "";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1C43C403863F77305EEAAC7138A88458 /* Build configuration list for PBXNativeTarget "Pods-MWApi_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA064C14540A40B177DA51AC75E42971 /* Debug */,
+				01D91B0A72B0BAB533AE34780740E54E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		5F5D344956872C632EAD16C2D7B69DA4 /* Build configuration list for PBXAggregateTarget "MWApi" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0151B82C3A87A0B2A522B4706D37E93E /* Debug */,
+				D6F675254696BE916733FFF53EEFBE21 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98AFBC3677D64CA2BCFE4DEB982DA093 /* Build configuration list for PBXNativeTarget "AFNetworking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0010242105556DBC26AEE3758BC7423F /* Debug */,
+				EBE99FC6DF748A9B5624AA755EA265B2 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D57B4678AD5362363B0D16B98B943CDF /* Build configuration list for PBXNativeTarget "YYModel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DC9CE77E872D267AE7C3984591CD03B9 /* Debug */,
+				69A8F81829A3BB149C5758C616E38879 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F2EECF264C211AABE2353FD697C7427D /* Build configuration list for PBXNativeTarget "Pods-MWApi_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				9AEECFF66C7CCF5AA7E62D9AAD47AF8F /* Debug */,
+				46CCF22B3BEB1479B17E28F1C673EA6D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

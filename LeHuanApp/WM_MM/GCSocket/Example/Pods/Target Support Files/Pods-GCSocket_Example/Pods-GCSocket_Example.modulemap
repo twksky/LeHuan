@@ -1,0 +1,6 @@
+framework module Pods_GCSocket_Example {
+  umbrella header "Pods-GCSocket_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

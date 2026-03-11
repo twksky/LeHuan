@@ -1,0 +1,16 @@
+PODS:
+  - MWPageState (1.3.1)
+
+DEPENDENCIES:
+  - MWPageState (from `../`)
+
+EXTERNAL SOURCES:
+  MWPageState:
+    :path: "../"
+
+SPEC CHECKSUMS:
+  MWPageState: b19daf6eb2b9e1fee9847786c2a06679b2d87a72
+
+PODFILE CHECKSUM: 9515c85d5cb24e3182f40bff2225070113dfc3cd
+
+COCOAPODS: 1.11.2

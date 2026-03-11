@@ -1,0 +1,34 @@
+{
+  "name": "MWFURenderKit",
+  "version": "8.2.0.1",
+  "summary": "FURenderKit-lite的本地管理库",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/Alfie/MWFURenderKit",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "source": {
+    "git": "git@182.92.161.213:ios/framework/MWFURenderKit.git",
+    "tag": "8.2.0.1"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "vendored_frameworks": "MWFURenderKit/**/*.{framework}",
+  "resources": [
+    "MWFURenderKit/Assets/ai_face_processor_lite.bundle",
+    "MWFURenderKit/Assets/face_beautification.bundle",
+    "MWFURenderKit/Assets/ai_face_processor.bundle"
+  ],
+  "pod_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "user_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "static_framework": true
+}

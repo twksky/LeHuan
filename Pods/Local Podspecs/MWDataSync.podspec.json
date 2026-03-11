@@ -1,0 +1,30 @@
+{
+  "name": "MWDataSync",
+  "version": "1.1.1",
+  "summary": "默往数据同步框架",
+  "description": "默往数据同步框架\n1、修复不同模型复用字段的问题",
+  "homepage": "git@182.92.161.213:ios/private_oc/MWDataSync.git",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "source": {
+    "git": "git@182.92.161.213:ios/private_oc/MWDataSync.git",
+    "tag": "1.1.1"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "MWDataSync/Classes/**/*",
+  "public_header_files": "Pod/Classes/**/MWDataSync.h",
+  "pod_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "user_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "static_framework": true
+}

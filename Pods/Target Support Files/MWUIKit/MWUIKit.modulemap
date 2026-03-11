@@ -1,0 +1,6 @@
+framework module MWUIKit {
+  umbrella header "MWUIKit-umbrella.h"
+
+  export *
+  module * { export * }
+}

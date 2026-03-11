@@ -1,0 +1,22 @@
+{
+  "name": "MWFURenderKit",
+  "version": "0.1.0",
+  "summary": "A short description of MWFURenderKit.",
+  "description": "TODO: Add long description of the pod here.",
+  "homepage": "https://github.com/dabaoji/MWFURenderKit",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "dabaoji": "dabaoji@163.com"
+  },
+  "source": {
+    "git": "https://github.com/dabaoji/MWFURenderKit.git",
+    "tag": "0.1.0"
+  },
+  "platforms": {
+    "ios": "10.0"
+  },
+  "source_files": "MWFURenderKit/Classes/**/*"
+}

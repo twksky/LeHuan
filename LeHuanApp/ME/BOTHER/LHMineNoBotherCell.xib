@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.XIB" version="3.0" toolsVersion="32700.99.1234" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES">
+    <device id="retina6_12" orientation="portrait" appearance="light"/>
+    <dependencies>
+        <deployment identifier="iOS"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22685"/>
+        <capability name="Safe area layout guides" minToolsVersion="9.0"/>
+        <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
+    </dependencies>
+    <objects>
+        <placeholder placeholderIdentifier="IBFilesOwner" id="-1" userLabel="File's Owner"/>
+        <placeholder placeholderIdentifier="IBFirstResponder" id="-2" customClass="UIResponder"/>
+        <tableViewCell contentMode="scaleToFill" selectionStyle="default" indentationWidth="10" reuseIdentifier="LHMineNoBotherCell" rowHeight="56" id="riq-lh-dYR" customClass="LHMineNoBotherCell" customModule="LeHuanApp" customModuleProvider="target">
+            <rect key="frame" x="0.0" y="0.0" width="358" height="56"/>
+            <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+            <tableViewCellContentView key="contentView" opaque="NO" clipsSubviews="YES" multipleTouchEnabled="YES" contentMode="center" tableViewCell="riq-lh-dYR" id="rWx-Mh-anA">
+                <rect key="frame" x="0.0" y="0.0" width="358" height="56"/>
+                <autoresizingMask key="autoresizingMask"/>
+                <subviews>
+                    <stackView opaque="NO" contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="iJE-4s-At6">
+                        <rect key="frame" x="0.0" y="0.0" width="358" height="56"/>
+                        <subviews>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="HrC-Do-h8r">
+                                <rect key="frame" x="0.0" y="0.0" width="12" height="56"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="12" id="C6S-MS-lQH"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="gdH-Qx-UAp">
+                                <rect key="frame" x="12" y="0.0" width="270" height="56"/>
+                                <subviews>
+                                    <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" text="Label" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="nPV-ka-lF9">
+                                        <rect key="frame" x="0.0" y="0.0" width="270" height="56"/>
+                                        <fontDescription key="fontDescription" type="system" pointSize="16"/>
+                                        <nil key="textColor"/>
+                                        <nil key="highlightedColor"/>
+                                    </label>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstItem="nPV-ka-lF9" firstAttribute="leading" secondItem="gdH-Qx-UAp" secondAttribute="leading" id="Chq-Ye-xzS"/>
+                                    <constraint firstItem="nPV-ka-lF9" firstAttribute="top" secondItem="gdH-Qx-UAp" secondAttribute="top" id="J04-zX-9LD"/>
+                                    <constraint firstAttribute="bottom" secondItem="nPV-ka-lF9" secondAttribute="bottom" id="gge-ix-UNW"/>
+                                    <constraint firstAttribute="trailing" secondItem="nPV-ka-lF9" secondAttribute="trailing" id="lEb-J5-w7u"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="RFA-Tn-PaI">
+                                <rect key="frame" x="282" y="0.0" width="64" height="56"/>
+                                <subviews>
+                                    <switch opaque="NO" contentMode="scaleToFill" horizontalHuggingPriority="750" verticalHuggingPriority="750" contentHorizontalAlignment="center" contentVerticalAlignment="center" on="YES" translatesAutoresizingMaskIntoConstraints="NO" id="M5d-IA-KL0">
+                                        <rect key="frame" x="0.0" y="12.666666666666664" width="51" height="31"/>
+                                        <connections>
+                                            <action selector="fswFunc:" destination="riq-lh-dYR" eventType="valueChanged" id="unj-fx-wfk"/>
+                                        </connections>
+                                    </switch>
+                                </subviews>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="64" id="n8E-3f-X1m"/>
+                                    <constraint firstItem="M5d-IA-KL0" firstAttribute="centerY" secondItem="RFA-Tn-PaI" secondAttribute="centerY" id="rzR-X7-0Xl"/>
+                                    <constraint firstItem="M5d-IA-KL0" firstAttribute="leading" secondItem="RFA-Tn-PaI" secondAttribute="leading" id="yJf-3V-ghQ"/>
+                                </constraints>
+                            </view>
+                            <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="Meb-9I-U47">
+                                <rect key="frame" x="346" y="0.0" width="12" height="56"/>
+                                <constraints>
+                                    <constraint firstAttribute="width" constant="12" id="wN0-xz-Mc6"/>
+                                </constraints>
+                            </view>
+                        </subviews>
+                    </stackView>
+                    <view contentMode="scaleToFill" translatesAutoresizingMaskIntoConstraints="NO" id="J3e-vy-FWa">
+                        <rect key="frame" x="0.0" y="55" width="358" height="1"/>
+                        <color key="backgroundColor" red="0.77647058820000003" green="0.7843137255" blue="0.80000000000000004" alpha="1" colorSpace="calibratedRGB"/>
+                        <constraints>
+                            <constraint firstAttribute="height" constant="1" id="JIq-IM-eYO"/>
+                        </constraints>
+                    </view>
+                </subviews>
+                <constraints>
+                    <constraint firstAttribute="bottom" secondItem="iJE-4s-At6" secondAttribute="bottom" id="3lY-WC-xZ2"/>
+                    <constraint firstItem="iJE-4s-At6" firstAttribute="leading" secondItem="rWx-Mh-anA" secondAttribute="leading" id="DTX-Bc-c4l"/>
+                    <constraint firstAttribute="trailing" secondItem="J3e-vy-FWa" secondAttribute="trailing" id="O30-rE-Eri"/>
+                    <constraint firstItem="J3e-vy-FWa" firstAttribute="leading" secondItem="rWx-Mh-anA" secondAttribute="leading" id="Rfu-IU-Rf7"/>
+                    <constraint firstAttribute="trailing" secondItem="iJE-4s-At6" secondAttribute="trailing" id="rpb-TL-Ggp"/>
+                    <constraint firstItem="iJE-4s-At6" firstAttribute="top" secondItem="rWx-Mh-anA" secondAttribute="top" id="tgd-Jc-U19"/>
+                    <constraint firstAttribute="bottom" secondItem="J3e-vy-FWa" secondAttribute="bottom" id="xGy-l1-IuZ"/>
+                </constraints>
+            </tableViewCellContentView>
+            <viewLayoutGuide key="safeArea" id="E9S-xi-yuy"/>
+            <connections>
+                <outlet property="fsw" destination="M5d-IA-KL0" id="eB8-Er-IKI"/>
+                <outlet property="ftext" destination="nPV-ka-lF9" id="CDS-Ep-BKo"/>
+            </connections>
+            <point key="canvasLocation" x="143.5114503816794" y="32.394366197183103"/>
+        </tableViewCell>
+    </objects>
+</document>

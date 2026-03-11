@@ -1,0 +1,6 @@
+framework module MWPlayer {
+  umbrella header "MWPlayer-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,6 @@
+framework module Pods_MWVoiceConverter_Example {
+  umbrella header "Pods-MWVoiceConverter_Example-umbrella.h"
+
+  export *
+  module * { export * }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "MWAlerter",
+  "version": "3.0",
+  "summary": "弹窗组件",
+  "description": "1、弹窗重构，持续迭代中...",
+  "homepage": "https://github.com/yxh418983798/MWAlerter",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "source": {
+    "git": "git@182.92.161.213:ios/private_oc/mwalerter.git",
+    "tag": "3.0"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "source_files": "MWAlerter/Classes/**/*",
+  "dependencies": {
+    "Masonry": [
+
+    ]
+  },
+  "public_header_files": "MWAlerter/Classes/{MWAlerter,MWAlerterMaker,MWAlerterStyle,MWAlerterDefines,MWAlerterDelegate,MWMenuItem,UIViewController+MWAlerter,UIView+MWAlerter}.h",
+  "pod_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "user_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "static_framework": true
+}

@@ -1,0 +1,769 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		46017D5A6BD09065530683AA676DD4F6 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		4DA7FA479B720D7EE55ED292CC4EB33C /* GCLogin-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = B6836E8AB44A8C36309C05D3596E0460 /* GCLogin-dummy.m */; };
+		5555C2FC2F879D2E7B7415C7AE531241 /* Pods-GCLogin_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = BA7C7DBBD966E580997C555198219685 /* Pods-GCLogin_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5C391C4972EA729D8AA24C3146DADE33 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		80B13D425075B3682AE32CEABAC8BCEB /* Pods-GCLogin_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 373067D5F84E861FAEE4786F1A61BB8B /* Pods-GCLogin_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8ADDE48212573745565F8FC79E2F3E77 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */; };
+		8F1134EF3A954173D438C089B25B55DF /* Pods-GCLogin_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 78CA5302787D66E396410487C4D79B9B /* Pods-GCLogin_Tests-dummy.m */; };
+		DAC7DA981EE377BA0790255CBFFBA7F3 /* ReplaceMe.m in Sources */ = {isa = PBXBuildFile; fileRef = 50545B9841B252FA44D3D9C23766EE9A /* ReplaceMe.m */; };
+		E2751202CC6F54280DB39D7D6E3EA25C /* Pods-GCLogin_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 909A647EFC34ADA3713E0B98CC2929D5 /* Pods-GCLogin_Example-dummy.m */; };
+		EAC221D822ACD9CAC6FA09F6439C7A09 /* GCLogin-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = F0EB6AE29B7F887CDF2101D6B952E5BA /* GCLogin-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81A7FD8A54A83DA938DF80798C344DC6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BBB3D636986C98B1864C18308A6EFBE1;
+			remoteInfo = "Pods-GCLogin_Example";
+		};
+		9E19DE2B236290B54F787767B6A68E09 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7F1D11CEAFB5CB45B98F74160298BD4A;
+			remoteInfo = GCLogin;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03035888ADAA6410156241B111BDB716 /* Pods_GCLogin_Example.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GCLogin_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		07A389F98BC195F100609384880C5329 /* GCLogin-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GCLogin-prefix.pch"; sourceTree = "<group>"; };
+		1481489ECF3CD4BA160AC207E845533B /* Pods-GCLogin_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCLogin_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		1BBC5955FD75014ABA2B3CE94F80C18F /* Pods-GCLogin_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCLogin_Tests-Info.plist"; sourceTree = "<group>"; };
+		1E1A9B46FBA6020C4E477C6C07F83961 /* Pods-GCLogin_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCLogin_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		295DA925001000F7CB261D8C65D4E46C /* Pods-GCLogin_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCLogin_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		373067D5F84E861FAEE4786F1A61BB8B /* Pods-GCLogin_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCLogin_Example-umbrella.h"; sourceTree = "<group>"; };
+		3D56F26CCCE6EA3E1DEE8760B08C9D33 /* Pods_GCLogin_Tests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_GCLogin_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		44A43A0615FA341BD23CCD9B14E3D91F /* Pods-GCLogin_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCLogin_Example-Info.plist"; sourceTree = "<group>"; };
+		46769B89832174243C0C49C6FCD1048D /* Pods-GCLogin_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCLogin_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		48824F4098DEB6848F25ACEAB310AF3D /* GCLogin.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; path = GCLogin.podspec; sourceTree = "<group>"; tabWidth = 2; };
+		4B7E238FC28F695269625EF72364615C /* Pods-GCLogin_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCLogin_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		4D5D305A69ABFBF6271972E8D74F14EC /* Pods-GCLogin_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCLogin_Example.release.xcconfig"; sourceTree = "<group>"; };
+		50545B9841B252FA44D3D9C23766EE9A /* ReplaceMe.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = ReplaceMe.m; path = GCLogin/Classes/ReplaceMe.m; sourceTree = "<group>"; };
+		52A048DF6C73F3180EE69A6500C5BBD1 /* Pods-GCLogin_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCLogin_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		6B6523726BECEF78142439BEBB25B4CE /* GCLogin.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCLogin.debug.xcconfig; sourceTree = "<group>"; };
+		73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		78CA5302787D66E396410487C4D79B9B /* Pods-GCLogin_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCLogin_Tests-dummy.m"; sourceTree = "<group>"; };
+		8E91E4D61068520FC340A9456208EF37 /* Pods-GCLogin_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCLogin_Example.modulemap"; sourceTree = "<group>"; };
+		909A647EFC34ADA3713E0B98CC2929D5 /* Pods-GCLogin_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCLogin_Example-dummy.m"; sourceTree = "<group>"; };
+		97C4C0B7596231F097B822AA1EA733CF /* Pods-GCLogin_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCLogin_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		9A9B5BD7774AE9C6263BF135FB589F00 /* GCLogin.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = GCLogin.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		A3464FD2D2EC5845A88C7339CEAA73F0 /* Pods-GCLogin_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCLogin_Tests.modulemap"; sourceTree = "<group>"; };
+		A4CF2AC9935C1850A8760836378C7CD2 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = net.daringfireball.markdown; path = README.md; sourceTree = "<group>"; };
+		A97B4142F83CAF96D6B50767CA5DADC8 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = LICENSE; sourceTree = "<group>"; };
+		B6836E8AB44A8C36309C05D3596E0460 /* GCLogin-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "GCLogin-dummy.m"; sourceTree = "<group>"; };
+		BA7C7DBBD966E580997C555198219685 /* Pods-GCLogin_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCLogin_Tests-umbrella.h"; sourceTree = "<group>"; };
+		DD3CE762EAF407BF43C47DB29D705FDE /* GCLogin.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCLogin.release.xcconfig; sourceTree = "<group>"; };
+		EA54C3778E0FB75EB815C4F28F6967A2 /* GCLogin.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = GCLogin.modulemap; sourceTree = "<group>"; };
+		F0EB6AE29B7F887CDF2101D6B952E5BA /* GCLogin-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "GCLogin-umbrella.h"; sourceTree = "<group>"; };
+		F0F66F15F9CD609BD893B28CF827AFF3 /* GCLogin-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "GCLogin-Info.plist"; sourceTree = "<group>"; };
+		FB2572C0B398255BE7BCE80A81A05B99 /* Pods-GCLogin_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GCLogin_Example-frameworks.sh"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		34C960C797099DD7BE346A18B08EA41C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8ADDE48212573745565F8FC79E2F3E77 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		803A26288645D3132077C0311060F7B7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				46017D5A6BD09065530683AA676DD4F6 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E896299E29667F466330A3B1A4D171C1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5C391C4972EA729D8AA24C3146DADE33 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		4E86DC9CF3125AC5BD8F3D23FAD764C5 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				EA54C3778E0FB75EB815C4F28F6967A2 /* GCLogin.modulemap */,
+				B6836E8AB44A8C36309C05D3596E0460 /* GCLogin-dummy.m */,
+				F0F66F15F9CD609BD893B28CF827AFF3 /* GCLogin-Info.plist */,
+				07A389F98BC195F100609384880C5329 /* GCLogin-prefix.pch */,
+				F0EB6AE29B7F887CDF2101D6B952E5BA /* GCLogin-umbrella.h */,
+				6B6523726BECEF78142439BEBB25B4CE /* GCLogin.debug.xcconfig */,
+				DD3CE762EAF407BF43C47DB29D705FDE /* GCLogin.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GCLogin";
+			sourceTree = "<group>";
+		};
+		578452D2E740E91742655AC8F1636D1F /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				73010CC983E3809BECEE5348DA1BB8C6 /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		612FBB31FE11B4550388ECABD401FC2E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				9A9B5BD7774AE9C6263BF135FB589F00 /* GCLogin.framework */,
+				03035888ADAA6410156241B111BDB716 /* Pods_GCLogin_Example.framework */,
+				3D56F26CCCE6EA3E1DEE8760B08C9D33 /* Pods_GCLogin_Tests.framework */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		641485275F4000C425313F6E30D081EC /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				94C24F0D904227BE75EE638C73F80761 /* GCLogin */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		7563DF98C59708247EEAF53D789F00BD /* Pods-GCLogin_Example */ = {
+			isa = PBXGroup;
+			children = (
+				8E91E4D61068520FC340A9456208EF37 /* Pods-GCLogin_Example.modulemap */,
+				1E1A9B46FBA6020C4E477C6C07F83961 /* Pods-GCLogin_Example-acknowledgements.markdown */,
+				52A048DF6C73F3180EE69A6500C5BBD1 /* Pods-GCLogin_Example-acknowledgements.plist */,
+				909A647EFC34ADA3713E0B98CC2929D5 /* Pods-GCLogin_Example-dummy.m */,
+				FB2572C0B398255BE7BCE80A81A05B99 /* Pods-GCLogin_Example-frameworks.sh */,
+				44A43A0615FA341BD23CCD9B14E3D91F /* Pods-GCLogin_Example-Info.plist */,
+				373067D5F84E861FAEE4786F1A61BB8B /* Pods-GCLogin_Example-umbrella.h */,
+				97C4C0B7596231F097B822AA1EA733CF /* Pods-GCLogin_Example.debug.xcconfig */,
+				4D5D305A69ABFBF6271972E8D74F14EC /* Pods-GCLogin_Example.release.xcconfig */,
+			);
+			name = "Pods-GCLogin_Example";
+			path = "Target Support Files/Pods-GCLogin_Example";
+			sourceTree = "<group>";
+		};
+		88090B541AC3D5DE06A6211EFEE03DD0 /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				48824F4098DEB6848F25ACEAB310AF3D /* GCLogin.podspec */,
+				A97B4142F83CAF96D6B50767CA5DADC8 /* LICENSE */,
+				A4CF2AC9935C1850A8760836378C7CD2 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		94C24F0D904227BE75EE638C73F80761 /* GCLogin */ = {
+			isa = PBXGroup;
+			children = (
+				50545B9841B252FA44D3D9C23766EE9A /* ReplaceMe.m */,
+				88090B541AC3D5DE06A6211EFEE03DD0 /* Pod */,
+				4E86DC9CF3125AC5BD8F3D23FAD764C5 /* Support Files */,
+			);
+			name = GCLogin;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		C985510AFA12A153DA5C3247FB3BD79A /* Pods-GCLogin_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				A3464FD2D2EC5845A88C7339CEAA73F0 /* Pods-GCLogin_Tests.modulemap */,
+				1481489ECF3CD4BA160AC207E845533B /* Pods-GCLogin_Tests-acknowledgements.markdown */,
+				295DA925001000F7CB261D8C65D4E46C /* Pods-GCLogin_Tests-acknowledgements.plist */,
+				78CA5302787D66E396410487C4D79B9B /* Pods-GCLogin_Tests-dummy.m */,
+				1BBC5955FD75014ABA2B3CE94F80C18F /* Pods-GCLogin_Tests-Info.plist */,
+				BA7C7DBBD966E580997C555198219685 /* Pods-GCLogin_Tests-umbrella.h */,
+				46769B89832174243C0C49C6FCD1048D /* Pods-GCLogin_Tests.debug.xcconfig */,
+				4B7E238FC28F695269625EF72364615C /* Pods-GCLogin_Tests.release.xcconfig */,
+			);
+			name = "Pods-GCLogin_Tests";
+			path = "Target Support Files/Pods-GCLogin_Tests";
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				641485275F4000C425313F6E30D081EC /* Development Pods */,
+				D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */,
+				612FBB31FE11B4550388ECABD401FC2E /* Products */,
+				DF8FFBE19BD4CED9EEA1BF61E1AE8661 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		D210D550F4EA176C3123ED886F8F87F5 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				578452D2E740E91742655AC8F1636D1F /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		DF8FFBE19BD4CED9EEA1BF61E1AE8661 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				7563DF98C59708247EEAF53D789F00BD /* Pods-GCLogin_Example */,
+				C985510AFA12A153DA5C3247FB3BD79A /* Pods-GCLogin_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		936778AEE2A46C92F3E031CB0D03398E /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80B13D425075B3682AE32CEABAC8BCEB /* Pods-GCLogin_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4406FE809C088E4DF813407B28AD0F8 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EAC221D822ACD9CAC6FA09F6439C7A09 /* GCLogin-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F2550AD149ECB03B8E2EB98B0F24198D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5555C2FC2F879D2E7B7415C7AE531241 /* Pods-GCLogin_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		7F1D11CEAFB5CB45B98F74160298BD4A /* GCLogin */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F273A065A7FE90754F7C5FA4F24B5630 /* Build configuration list for PBXNativeTarget "GCLogin" */;
+			buildPhases = (
+				C4406FE809C088E4DF813407B28AD0F8 /* Headers */,
+				C140CA0B1FA595E003367694BA028300 /* Sources */,
+				34C960C797099DD7BE346A18B08EA41C /* Frameworks */,
+				A5E70EDCAC5B3AC86C89FDDA76AA552A /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GCLogin;
+			productName = GCLogin;
+			productReference = 9A9B5BD7774AE9C6263BF135FB589F00 /* GCLogin.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		BBB3D636986C98B1864C18308A6EFBE1 /* Pods-GCLogin_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2E921AC71B885D6A1BDF01434F730FCB /* Build configuration list for PBXNativeTarget "Pods-GCLogin_Example" */;
+			buildPhases = (
+				936778AEE2A46C92F3E031CB0D03398E /* Headers */,
+				6F2FE4D88EB6F20F3AA1EE0B2FD2F140 /* Sources */,
+				803A26288645D3132077C0311060F7B7 /* Frameworks */,
+				67F6F577D759953794DD22EF15424A21 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6085C11DD94EBED302D4EB7A701DE0F7 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCLogin_Example";
+			productName = "Pods-GCLogin_Example";
+			productReference = 03035888ADAA6410156241B111BDB716 /* Pods_GCLogin_Example.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		FCDFAEA45CA2BFA734FC7640B9F4C455 /* Pods-GCLogin_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = BF43C2714F64B14B5D1A232485828FB6 /* Build configuration list for PBXNativeTarget "Pods-GCLogin_Tests" */;
+			buildPhases = (
+				F2550AD149ECB03B8E2EB98B0F24198D /* Headers */,
+				B5F1E4D8AB389B75E1D88CC3D8D32DBA /* Sources */,
+				E896299E29667F466330A3B1A4D171C1 /* Frameworks */,
+				75BAC82BD8D22C41A125A0458CE16B40 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				E359CA2937F6041B6EBC99ECD33A53CC /* PBXTargetDependency */,
+			);
+			name = "Pods-GCLogin_Tests";
+			productName = "Pods-GCLogin_Tests";
+			productReference = 3D56F26CCCE6EA3E1DEE8760B08C9D33 /* Pods_GCLogin_Tests.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1100;
+				LastUpgradeCheck = 1100;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 612FBB31FE11B4550388ECABD401FC2E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				7F1D11CEAFB5CB45B98F74160298BD4A /* GCLogin */,
+				BBB3D636986C98B1864C18308A6EFBE1 /* Pods-GCLogin_Example */,
+				FCDFAEA45CA2BFA734FC7640B9F4C455 /* Pods-GCLogin_Tests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		67F6F577D759953794DD22EF15424A21 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		75BAC82BD8D22C41A125A0458CE16B40 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A5E70EDCAC5B3AC86C89FDDA76AA552A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6F2FE4D88EB6F20F3AA1EE0B2FD2F140 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E2751202CC6F54280DB39D7D6E3EA25C /* Pods-GCLogin_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B5F1E4D8AB389B75E1D88CC3D8D32DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8F1134EF3A954173D438C089B25B55DF /* Pods-GCLogin_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C140CA0B1FA595E003367694BA028300 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4DA7FA479B720D7EE55ED292CC4EB33C /* GCLogin-dummy.m in Sources */,
+				DAC7DA981EE377BA0790255CBFFBA7F3 /* ReplaceMe.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6085C11DD94EBED302D4EB7A701DE0F7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GCLogin;
+			target = 7F1D11CEAFB5CB45B98F74160298BD4A /* GCLogin */;
+			targetProxy = 9E19DE2B236290B54F787767B6A68E09 /* PBXContainerItemProxy */;
+		};
+		E359CA2937F6041B6EBC99ECD33A53CC /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-GCLogin_Example";
+			target = BBB3D636986C98B1864C18308A6EFBE1 /* Pods-GCLogin_Example */;
+			targetProxy = 81A7FD8A54A83DA938DF80798C344DC6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		518706791F5545629A6AB1C7FF53F60E /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4D5D305A69ABFBF6271972E8D74F14EC /* Pods-GCLogin_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCLogin_Example/Pods-GCLogin_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCLogin_Example/Pods-GCLogin_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		63EE504DA3A0D4AA3BA8AF4420FCFEA3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 46769B89832174243C0C49C6FCD1048D /* Pods-GCLogin_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCLogin_Tests/Pods-GCLogin_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCLogin_Tests/Pods-GCLogin_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7DF52388B60ECCAB5182449206DB740B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD3CE762EAF407BF43C47DB29D705FDE /* GCLogin.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/GCLogin/GCLogin-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/GCLogin/GCLogin-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GCLogin/GCLogin.modulemap";
+				PRODUCT_MODULE_NAME = GCLogin;
+				PRODUCT_NAME = GCLogin;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		A9B14992FC71BA7217AFC6603E4132FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4B7E238FC28F695269625EF72364615C /* Pods-GCLogin_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCLogin_Tests/Pods-GCLogin_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCLogin_Tests/Pods-GCLogin_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Owholemodule";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		E5940B14337F24D241E3C4FE5543F353 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6B6523726BECEF78142439BEBB25B4CE /* GCLogin.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/GCLogin/GCLogin-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/GCLogin/GCLogin-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/GCLogin/GCLogin.modulemap";
+				PRODUCT_MODULE_NAME = GCLogin;
+				PRODUCT_NAME = GCLogin;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		E7B0430FCFE4EB481A96EE8D7AFA9261 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 97C4C0B7596231F097B822AA1EA733CF /* Pods-GCLogin_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCLogin_Example/Pods-GCLogin_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCLogin_Example/Pods-GCLogin_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2E921AC71B885D6A1BDF01434F730FCB /* Build configuration list for PBXNativeTarget "Pods-GCLogin_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E7B0430FCFE4EB481A96EE8D7AFA9261 /* Debug */,
+				518706791F5545629A6AB1C7FF53F60E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BF43C2714F64B14B5D1A232485828FB6 /* Build configuration list for PBXNativeTarget "Pods-GCLogin_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				63EE504DA3A0D4AA3BA8AF4420FCFEA3 /* Debug */,
+				A9B14992FC71BA7217AFC6603E4132FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		F273A065A7FE90754F7C5FA4F24B5630 /* Build configuration list for PBXNativeTarget "GCLogin" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E5940B14337F24D241E3C4FE5543F353 /* Debug */,
+				7DF52388B60ECCAB5182449206DB740B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

@@ -1,0 +1,1473 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXAggregateTarget section */
+		889953817AFF8DD3E7DFC42D62D7F5AB /* GCSocket */ = {
+			isa = PBXAggregateTarget;
+			buildConfigurationList = BFF2DCB89591EF128DC96CA557C3AD2E /* Build configuration list for PBXAggregateTarget "GCSocket" */;
+			buildPhases = (
+			);
+			dependencies = (
+				DA951847DD0342A6C0FBCBAD9E094F3D /* PBXTargetDependency */,
+				52E19D60C46B9C91C2B7D6F029C61DF0 /* PBXTargetDependency */,
+				702A270C728BBB2D910B8D54BFF0C52E /* PBXTargetDependency */,
+			);
+			name = GCSocket;
+		};
+/* End PBXAggregateTarget section */
+
+/* Begin PBXBuildFile section */
+		065DBA2E07587FDA553488D2C3A5F489 /* YYModel.h in Headers */ = {isa = PBXBuildFile; fileRef = 859D807CA3130B30295EEE0CF34D4B2D /* YYModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		0FC2C7300D3DE350BD73741888D9A1A8 /* AFSecurityPolicy.h in Headers */ = {isa = PBXBuildFile; fileRef = 799BBAD3A2AD1E02E3D40CD301FCF80E /* AFSecurityPolicy.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		12F482FE2022286A223FFC9BFA84F83A /* CocoaAsyncSocket-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3629FE2DB80A54AC2CD329C0F9A36E47 /* CocoaAsyncSocket-dummy.m */; };
+		18AEFCE986FB74A0B6B092B3BA2267C6 /* UIImageView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 85B45E08794FED6B941B23AD1F9B30D9 /* UIImageView+AFNetworking.m */; };
+		22AD28E260EF21FECAAEF40B04E8E020 /* AFURLSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 17C9752F7103DFE67CB753BACD535CD8 /* AFURLSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		23AEAF5E77D59B98AE79C57BAE746C1A /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */; };
+		26F87A3DC73299D66231DFE835E9C13D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */; };
+		27A1AA22D234973BA30D8493C546884C /* UIImageView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 00A93F47E885D33B73142D3F7DC89A74 /* UIImageView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		27AB52C7962046BC8963B2CD626F22BD /* AFNetworkReachabilityManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 12421B87542E7107A1D8ECCC08A8F0B3 /* AFNetworkReachabilityManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		2A2C13013DB04581F22FE0E5280D7F2E /* NSObject+YYModel.m in Sources */ = {isa = PBXBuildFile; fileRef = CB22A67CC126FCA9E88ABB0ED5574931 /* NSObject+YYModel.m */; };
+		33A88215D5655DDBF56DEAA41CC8D8DA /* CFNetwork.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A49AC6C5AF6AED1F393FE6DE41CEECB /* CFNetwork.framework */; };
+		33B9A195FDB315F18465CB1BA24D74A9 /* AFHTTPSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = BE7E491735A35DCCDD90406137E97789 /* AFHTTPSessionManager.m */; };
+		347731E8D4C4F27FC53DDFAC590481D6 /* AFAutoPurgingImageCache.h in Headers */ = {isa = PBXBuildFile; fileRef = 02850A72A821AAEA7CCB3D954A703D5F /* AFAutoPurgingImageCache.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		37B0BF2484BE142772F5429AEE5CF0B1 /* GCDAsyncUdpSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = 0658F023A42B3CF1081DFE8C432F4421 /* GCDAsyncUdpSocket.m */; };
+		37CD1C571B0A06E59347500DB98ADF15 /* YYClassInfo.h in Headers */ = {isa = PBXBuildFile; fileRef = BA6BA6495169FEC4253163AA0BB3201E /* YYClassInfo.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		3E7A25BCE5BAC256FBBA56106C3192CD /* UIKit+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 10419863793355786FFF4A773E1C203C /* UIKit+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		4DCB59DE84A69063E9485E4D8BF8C637 /* AFNetworking-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 73CED7858F441B5E254E4ECBBFC9DB49 /* AFNetworking-dummy.m */; };
+		4FC2272F4C11472C903CFCC6A101313E /* GCDAsyncSocket.m in Sources */ = {isa = PBXBuildFile; fileRef = F3C074A30514C23D19EEE8F821DD8890 /* GCDAsyncSocket.m */; };
+		52E68E9AFF4A9C20F05A07F3E55EAF59 /* AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 9E8C89949524F5A6A22D818BFC82E80B /* AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		54D04713A4D20CA83F3505ED3FD78229 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */; };
+		57744CA757400E7183DFC0D37EFB5214 /* WKWebView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 53EE37F24EACD4A42BCBC1CAF2AA9EFD /* WKWebView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		584233A4CEC7C9AA382A1A43C26B87EE /* AFHTTPSessionManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 53AEBB361E4436BE428E9D6B23805F8F /* AFHTTPSessionManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		5BE27AF46E2DE81F61752081EDB7E52B /* AFSecurityPolicy.m in Sources */ = {isa = PBXBuildFile; fileRef = 1131A7FBF12EFE60A7769701FA89E6F0 /* AFSecurityPolicy.m */; };
+		63419018E7222B414E161CD480398E20 /* AFNetworkReachabilityManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 64B4F109DB27A4F986CEEE58CBF0657F /* AFNetworkReachabilityManager.m */; };
+		637243EE5807271030AE4D9741392852 /* AFURLSessionManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 6D968CB5F37CDE44AB47D80799AE1EDF /* AFURLSessionManager.m */; };
+		65163D7E6539C8A1D65F5FCBA0E6EFD2 /* UIRefreshControl+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = C50655842373B1A954F0D3C068DCE750 /* UIRefreshControl+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		657D596F7ED1260403D4E064E6BF8CD1 /* WKWebView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = B51C7F2FE54D5C34754BAC1795CF02DE /* WKWebView+AFNetworking.m */; };
+		67A4DC4B4DB5321811BC3D3627AE855E /* GCDAsyncSocket.h in Headers */ = {isa = PBXBuildFile; fileRef = F666E3A28ECA3CF90213D5CC714DE93B /* GCDAsyncSocket.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		6C239323DE74D9551EB571A31A24EC1E /* UIProgressView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = D77C2013C95FDE475144E34803BBA990 /* UIProgressView+AFNetworking.m */; };
+		6DB244706298D81730C5537279B7B635 /* AFNetworking-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = E64F3901D011AFC05D5D238356BEB0E6 /* AFNetworking-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		7C1DD31A3A7A0FBBA1A9C88A92CAA28C /* CocoaAsyncSocket-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B818269BB732E14E5651E081396F0136 /* CocoaAsyncSocket-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		801724F329AA434F8BB6A11E96E5805A /* AFAutoPurgingImageCache.m in Sources */ = {isa = PBXBuildFile; fileRef = B0A588FA34E306502DEB1C1B100025A8 /* AFAutoPurgingImageCache.m */; };
+		81C76941D750B3F226E07AE600A67FC6 /* AFURLResponseSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 5CAF3074BAB6C8FDB1A87A78D081376D /* AFURLResponseSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		82DA412D8E3721CB21A67F7C3FEE2AB0 /* Pods-GCSocket_Tests-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 77E0B1983D4E7FD6B8B0AA116441EA4B /* Pods-GCSocket_Tests-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8861DA09219E12C0A1DBA07EB1CEB94A /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = AEF81B7786CD421E7F201EC4F3B6DD00 /* Security.framework */; };
+		8AC42F0EB01D0D8D3A324D63226C05D5 /* NSObject+YYModel.h in Headers */ = {isa = PBXBuildFile; fileRef = DA042E3D336715BEDA2B957BC07BC699 /* NSObject+YYModel.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		8FB56BC17AFA270D71E5D0BFEBC9D2AA /* YYModel-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = 1571D51E37A4EE234E1816B5C9820F6F /* YYModel-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		918AD88A49B79CD1B13BAD5415FE5621 /* AFURLRequestSerialization.h in Headers */ = {isa = PBXBuildFile; fileRef = 1286666B12A6520DE3991295C94426F8 /* AFURLRequestSerialization.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		97EB8976E78AA2C17544A6453BC1EF04 /* AFURLResponseSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = DFE3D963098094558C4F8D07B0F04143 /* AFURLResponseSerialization.m */; };
+		9B51D7608E344794D5BF58AC7DE3EF9D /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */; };
+		9F5D472E0B58C95613C76C43148FC8B5 /* UIButton+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = ADE4CF61B1863887186A99B3534F8F34 /* UIButton+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		A3DFA5C05687C9C1E26F7BF2FE333361 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */; };
+		AA4AC615361E78213AF651BB1D5FAF05 /* CoreFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 18CF64DDA8AE66E794D5F5FCD8A246E1 /* CoreFoundation.framework */; };
+		AC29EE5318026D0BAF479C904536378F /* UIRefreshControl+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = D60C5C3BADE1DF3236230C5C268CB508 /* UIRefreshControl+AFNetworking.m */; };
+		AD6158AF5746E99C7136F3ECA9423C63 /* UIActivityIndicatorView+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = 0114EFFDBD37443FEDAA8FD13659B84E /* UIActivityIndicatorView+AFNetworking.m */; };
+		B0F0157993831196008511F7AD684059 /* Pods-GCSocket_Example-umbrella.h in Headers */ = {isa = PBXBuildFile; fileRef = B6EEC29B71A96F97866F2C90B00816FD /* Pods-GCSocket_Example-umbrella.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B19D3C79B36157522E7662E737D558EF /* GCDAsyncUdpSocket.h in Headers */ = {isa = PBXBuildFile; fileRef = BDB41442AB6F82468D420A4F92F2B81F /* GCDAsyncUdpSocket.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B7DA5AE2EE8808176A31F845A204C190 /* UIButton+AFNetworking.m in Sources */ = {isa = PBXBuildFile; fileRef = FE2F7F37469C869A8357922FDAC5E854 /* UIButton+AFNetworking.m */; };
+		B8AD58C4501F99461CB07AC05DCB8705 /* UIActivityIndicatorView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = CA504CF2887A5BBBB3BB25D5EA7FAB5C /* UIActivityIndicatorView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		B8B4A245FEFA2CE20339CA8CA8BE68EC /* UIProgressView+AFNetworking.h in Headers */ = {isa = PBXBuildFile; fileRef = 8A92DF32BD26FF1B7416629D2D21CA2B /* UIProgressView+AFNetworking.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		BAB08D6748C698A6AA6DC7D6A2BFFE49 /* AFNetworkActivityIndicatorManager.m in Sources */ = {isa = PBXBuildFile; fileRef = 03D64D11BC43DA8110215ED688A6B27E /* AFNetworkActivityIndicatorManager.m */; };
+		CDEF12A353FEBC8FE4E2EA0D3FFAC615 /* AFURLRequestSerialization.m in Sources */ = {isa = PBXBuildFile; fileRef = 45ED624B88926FB8CDEE37A45749286E /* AFURLRequestSerialization.m */; };
+		DFC8A85C7F533A6921A28BB842CB0700 /* YYClassInfo.m in Sources */ = {isa = PBXBuildFile; fileRef = 0B62EF75E5115A2C827CD282A1EBD50E /* YYClassInfo.m */; };
+		E1F2021DA0366C4661393864CF58A960 /* Pods-GCSocket_Example-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 3D9DC547F472D046A98C2D524B36199E /* Pods-GCSocket_Example-dummy.m */; };
+		E8372DA8FDA0830EF5FF160493C0B37A /* AFImageDownloader.h in Headers */ = {isa = PBXBuildFile; fileRef = 87AC4C5EAB75D3860D310988DEBB2D14 /* AFImageDownloader.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		ED0B81FF1DEC0B138947EA93D22E5A4E /* AFNetworkActivityIndicatorManager.h in Headers */ = {isa = PBXBuildFile; fileRef = 8DD7E49C27C03DDEBD45E6372D4F94E7 /* AFNetworkActivityIndicatorManager.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EE3B8613CDD20D58260C22D21BC61F38 /* AFCompatibilityMacros.h in Headers */ = {isa = PBXBuildFile; fileRef = D043B6FA352616E94D90C533CBD9BAE4 /* AFCompatibilityMacros.h */; settings = {ATTRIBUTES = (Public, ); }; };
+		EE70BA9F7815E275520DDA9A8751E2A8 /* YYModel-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 03DA1901D341672185229EA149B84BF3 /* YYModel-dummy.m */; };
+		F61884D74495A586EA5CE9218971869A /* Pods-GCSocket_Tests-dummy.m in Sources */ = {isa = PBXBuildFile; fileRef = 2E651C9FA639A7EBCF172D9E67429445 /* Pods-GCSocket_Tests-dummy.m */; };
+		FA57C7B9116769DBBCAEE173060683A3 /* AFImageDownloader.m in Sources */ = {isa = PBXBuildFile; fileRef = AF9F168712E0D9CB09B16E6E834266FE /* AFImageDownloader.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		43C342EC070F5A4513ED2CE74E09ED2D /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84B44807A12996D487A4A591A481D6A0;
+			remoteInfo = YYModel;
+		};
+		4FFFE774ABC889C15E4F44163573C0AC /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6083682834ABE0AE7BD1CBF06CADD036;
+			remoteInfo = CocoaAsyncSocket;
+		};
+		74631D3D3A8D0C280F7D2A8774F72428 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0130B3724283586C0E9D2A112D4F2AA1;
+			remoteInfo = AFNetworking;
+		};
+		792ECFCEEF8AAA143DBDF62838BDB030 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 0130B3724283586C0E9D2A112D4F2AA1;
+			remoteInfo = AFNetworking;
+		};
+		CB9470C3F56DA328B2160514458A8C60 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 84B44807A12996D487A4A591A481D6A0;
+			remoteInfo = YYModel;
+		};
+		D1EA2307458DE1CD607503FDC99B14AB /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 889953817AFF8DD3E7DFC42D62D7F5AB;
+			remoteInfo = GCSocket;
+		};
+		F94951A23FD55D70AB760C5F6111C9E4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6083682834ABE0AE7BD1CBF06CADD036;
+			remoteInfo = CocoaAsyncSocket;
+		};
+		FBA90FA737E183E3968BB804C8E51ED6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = FC369212312366F1458BDA67FE458667;
+			remoteInfo = "Pods-GCSocket_Example";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		00A93F47E885D33B73142D3F7DC89A74 /* UIImageView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIImageView+AFNetworking.h"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.h"; sourceTree = "<group>"; };
+		0114EFFDBD37443FEDAA8FD13659B84E /* UIActivityIndicatorView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIActivityIndicatorView+AFNetworking.m"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.m"; sourceTree = "<group>"; };
+		02850A72A821AAEA7CCB3D954A703D5F /* AFAutoPurgingImageCache.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFAutoPurgingImageCache.h; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.h"; sourceTree = "<group>"; };
+		03D64D11BC43DA8110215ED688A6B27E /* AFNetworkActivityIndicatorManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkActivityIndicatorManager.m; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.m"; sourceTree = "<group>"; };
+		03DA1901D341672185229EA149B84BF3 /* YYModel-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "YYModel-dummy.m"; sourceTree = "<group>"; };
+		0658F023A42B3CF1081DFE8C432F4421 /* GCDAsyncUdpSocket.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GCDAsyncUdpSocket.m; path = Source/GCD/GCDAsyncUdpSocket.m; sourceTree = "<group>"; };
+		075C82658212CFF4BF54999DDE57E869 /* CocoaAsyncSocket.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CocoaAsyncSocket.release.xcconfig; sourceTree = "<group>"; };
+		0A387FCADF815EBAA9BBA7DF02A9D606 /* LICENSE */ = {isa = PBXFileReference; includeInIndex = 1; path = LICENSE; sourceTree = "<group>"; };
+		0B62EF75E5115A2C827CD282A1EBD50E /* YYClassInfo.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = YYClassInfo.m; path = YYModel/YYClassInfo.m; sourceTree = "<group>"; };
+		0CA8156B690B7AE869CF8D705A8DE07C /* CocoaAsyncSocket.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = CocoaAsyncSocket.modulemap; sourceTree = "<group>"; };
+		0FE84D3F10441FE012BF230B7FDC2E66 /* YYModel-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "YYModel-Info.plist"; sourceTree = "<group>"; };
+		10419863793355786FFF4A773E1C203C /* UIKit+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIKit+AFNetworking.h"; path = "UIKit+AFNetworking/UIKit+AFNetworking.h"; sourceTree = "<group>"; };
+		1066C79276C10AE9515F1FB0622B31EA /* Pods-GCSocket_Example-frameworks.sh */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.script.sh; path = "Pods-GCSocket_Example-frameworks.sh"; sourceTree = "<group>"; };
+		1131A7FBF12EFE60A7769701FA89E6F0 /* AFSecurityPolicy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFSecurityPolicy.m; path = AFNetworking/AFSecurityPolicy.m; sourceTree = "<group>"; };
+		12421B87542E7107A1D8ECCC08A8F0B3 /* AFNetworkReachabilityManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkReachabilityManager.h; path = AFNetworking/AFNetworkReachabilityManager.h; sourceTree = "<group>"; };
+		1286666B12A6520DE3991295C94426F8 /* AFURLRequestSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLRequestSerialization.h; path = AFNetworking/AFURLRequestSerialization.h; sourceTree = "<group>"; };
+		143C4FC407A906722FF1B866CCCF93EA /* Pods-GCSocket_Example-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCSocket_Example-acknowledgements.plist"; sourceTree = "<group>"; };
+		1571D51E37A4EE234E1816B5C9820F6F /* YYModel-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYModel-umbrella.h"; sourceTree = "<group>"; };
+		17C9752F7103DFE67CB753BACD535CD8 /* AFURLSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLSessionManager.h; path = AFNetworking/AFURLSessionManager.h; sourceTree = "<group>"; };
+		18CF64DDA8AE66E794D5F5FCD8A246E1 /* CoreFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreFoundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/CoreFoundation.framework; sourceTree = DEVELOPER_DIR; };
+		22F9E37D006791B8B5DE79F12838BF79 /* CocoaAsyncSocket.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = CocoaAsyncSocket.debug.xcconfig; sourceTree = "<group>"; };
+		26236653F1499500039E61A25895C6B8 /* YYModel.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYModel.debug.xcconfig; sourceTree = "<group>"; };
+		2AC2B286EDB124A24A610468FD300F8D /* AFNetworking.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworking.debug.xcconfig; sourceTree = "<group>"; };
+		2B2FC10987C084A4F4F83094CB549267 /* CocoaAsyncSocket-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "CocoaAsyncSocket-Info.plist"; sourceTree = "<group>"; };
+		2E651C9FA639A7EBCF172D9E67429445 /* Pods-GCSocket_Tests-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCSocket_Tests-dummy.m"; sourceTree = "<group>"; };
+		3629FE2DB80A54AC2CD329C0F9A36E47 /* CocoaAsyncSocket-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "CocoaAsyncSocket-dummy.m"; sourceTree = "<group>"; };
+		37D4AB6AD6A9028BFA82854C261C1164 /* GCSocket.podspec */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; path = GCSocket.podspec; sourceTree = "<group>"; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		3C7871C85E2B8581D12A0393DFBA0BD7 /* GCSocket.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCSocket.debug.xcconfig; sourceTree = "<group>"; };
+		3CDB3B899B36548F469FE710505ED262 /* AFNetworking-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworking-prefix.pch"; sourceTree = "<group>"; };
+		3D9DC547F472D046A98C2D524B36199E /* Pods-GCSocket_Example-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "Pods-GCSocket_Example-dummy.m"; sourceTree = "<group>"; };
+		45ED624B88926FB8CDEE37A45749286E /* AFURLRequestSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLRequestSerialization.m; path = AFNetworking/AFURLRequestSerialization.m; sourceTree = "<group>"; };
+		4AD1143946A7B9CB785181AC676D9A50 /* Pods-GCSocket_Tests-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCSocket_Tests-acknowledgements.markdown"; sourceTree = "<group>"; };
+		503473EFCCBF6867A5084ED324023D6A /* Pods-GCSocket_Tests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCSocket_Tests.debug.xcconfig"; sourceTree = "<group>"; };
+		53AEBB361E4436BE428E9D6B23805F8F /* AFHTTPSessionManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFHTTPSessionManager.h; path = AFNetworking/AFHTTPSessionManager.h; sourceTree = "<group>"; };
+		53EE37F24EACD4A42BCBC1CAF2AA9EFD /* WKWebView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "WKWebView+AFNetworking.h"; path = "UIKit+AFNetworking/WKWebView+AFNetworking.h"; sourceTree = "<group>"; };
+		596E2EB6B950CC992AB3E086DD438E23 /* CocoaAsyncSocket-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CocoaAsyncSocket-prefix.pch"; sourceTree = "<group>"; };
+		5A30B7E0CDD0E414F127AA4DEFD1C4C3 /* AFNetworking.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = AFNetworking.modulemap; sourceTree = "<group>"; };
+		5CAF3074BAB6C8FDB1A87A78D081376D /* AFURLResponseSerialization.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFURLResponseSerialization.h; path = AFNetworking/AFURLResponseSerialization.h; sourceTree = "<group>"; };
+		5DEA4F6686F7EFDFD6AFD65239300415 /* Pods-GCSocket_Tests-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCSocket_Tests-Info.plist"; sourceTree = "<group>"; };
+		613DEBAC84336989B19F76997DE0DCC6 /* Pods-GCSocket_Tests-acknowledgements.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCSocket_Tests-acknowledgements.plist"; sourceTree = "<group>"; };
+		63DD87E0A7347F2C1376AFBF04D49947 /* Pods-GCSocket_Example-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "Pods-GCSocket_Example-Info.plist"; sourceTree = "<group>"; };
+		64B4F109DB27A4F986CEEE58CBF0657F /* AFNetworkReachabilityManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFNetworkReachabilityManager.m; path = AFNetworking/AFNetworkReachabilityManager.m; sourceTree = "<group>"; };
+		6A49AC6C5AF6AED1F393FE6DE41CEECB /* CFNetwork.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CFNetwork.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/CFNetwork.framework; sourceTree = DEVELOPER_DIR; };
+		6C2292518F71AE9E627CFBC831B52FED /* Pods-GCSocket_Example.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCSocket_Example.debug.xcconfig"; sourceTree = "<group>"; };
+		6CBEFE4F9E22AFDC6347A739BB35FF8C /* CocoaAsyncSocket */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = CocoaAsyncSocket; path = CocoaAsyncSocket.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6D968CB5F37CDE44AB47D80799AE1EDF /* AFURLSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLSessionManager.m; path = AFNetworking/AFURLSessionManager.m; sourceTree = "<group>"; };
+		6DC7661D99EA4101C90CB4ED9BE3B8D4 /* Pods-GCSocket_Example */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GCSocket_Example"; path = Pods_GCSocket_Example.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		6EB2F7480EB5A706C33B9494067BC245 /* YYModel.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = YYModel.modulemap; sourceTree = "<group>"; };
+		73CED7858F441B5E254E4ECBBFC9DB49 /* AFNetworking-dummy.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; path = "AFNetworking-dummy.m"; sourceTree = "<group>"; };
+		75E6208FD3FBB94855E8822B5030E097 /* AFNetworking.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = AFNetworking.release.xcconfig; sourceTree = "<group>"; };
+		77E0B1983D4E7FD6B8B0AA116441EA4B /* Pods-GCSocket_Tests-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCSocket_Tests-umbrella.h"; sourceTree = "<group>"; };
+		799BBAD3A2AD1E02E3D40CD301FCF80E /* AFSecurityPolicy.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFSecurityPolicy.h; path = AFNetworking/AFSecurityPolicy.h; sourceTree = "<group>"; };
+		859D807CA3130B30295EEE0CF34D4B2D /* YYModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYModel.h; path = YYModel/YYModel.h; sourceTree = "<group>"; };
+		85B45E08794FED6B941B23AD1F9B30D9 /* UIImageView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIImageView+AFNetworking.m"; path = "UIKit+AFNetworking/UIImageView+AFNetworking.m"; sourceTree = "<group>"; };
+		87AC4C5EAB75D3860D310988DEBB2D14 /* AFImageDownloader.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFImageDownloader.h; path = "UIKit+AFNetworking/AFImageDownloader.h"; sourceTree = "<group>"; };
+		8A92DF32BD26FF1B7416629D2D21CA2B /* UIProgressView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIProgressView+AFNetworking.h"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.h"; sourceTree = "<group>"; };
+		8DD7E49C27C03DDEBD45E6372D4F94E7 /* AFNetworkActivityIndicatorManager.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworkActivityIndicatorManager.h; path = "UIKit+AFNetworking/AFNetworkActivityIndicatorManager.h"; sourceTree = "<group>"; };
+		9BB7968A9F7674A1B6F2A2E2DF661167 /* YYModel.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = YYModel.release.xcconfig; sourceTree = "<group>"; };
+		9D940727FF8FB9C785EB98E56350EF41 /* Podfile */ = {isa = PBXFileReference; explicitFileType = text.script.ruby; includeInIndex = 1; indentWidth = 2; lastKnownFileType = text; name = Podfile; path = ../Podfile; sourceTree = SOURCE_ROOT; tabWidth = 2; xcLanguageSpecificationIdentifier = xcode.lang.ruby; };
+		9E8C89949524F5A6A22D818BFC82E80B /* AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFNetworking.h; path = AFNetworking/AFNetworking.h; sourceTree = "<group>"; };
+		A408FD62F6054623BDF5B4BA88562FEE /* GCSocket.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = GCSocket.framework; path = GCSocket/GCSocket.framework; sourceTree = "<group>"; };
+		A4DFEB2390C6A353A05D39F23CC68C4A /* Pods-GCSocket_Tests */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = "Pods-GCSocket_Tests"; path = Pods_GCSocket_Tests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A4FA15D44DF6BAC7550EDEED10862AA3 /* AFNetworking */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = AFNetworking; path = AFNetworking.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A812CF48AEEDB5C66BA9AF36AD125734 /* AFNetworking-Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = "AFNetworking-Info.plist"; sourceTree = "<group>"; };
+		ADE4CF61B1863887186A99B3534F8F34 /* UIButton+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIButton+AFNetworking.h"; path = "UIKit+AFNetworking/UIButton+AFNetworking.h"; sourceTree = "<group>"; };
+		AEF81B7786CD421E7F201EC4F3B6DD00 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Security.framework; sourceTree = DEVELOPER_DIR; };
+		AF9F168712E0D9CB09B16E6E834266FE /* AFImageDownloader.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFImageDownloader.m; path = "UIKit+AFNetworking/AFImageDownloader.m"; sourceTree = "<group>"; };
+		B0A588FA34E306502DEB1C1B100025A8 /* AFAutoPurgingImageCache.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFAutoPurgingImageCache.m; path = "UIKit+AFNetworking/AFAutoPurgingImageCache.m"; sourceTree = "<group>"; };
+		B51C7F2FE54D5C34754BAC1795CF02DE /* WKWebView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "WKWebView+AFNetworking.m"; path = "UIKit+AFNetworking/WKWebView+AFNetworking.m"; sourceTree = "<group>"; };
+		B6EEC29B71A96F97866F2C90B00816FD /* Pods-GCSocket_Example-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "Pods-GCSocket_Example-umbrella.h"; sourceTree = "<group>"; };
+		B818269BB732E14E5651E081396F0136 /* CocoaAsyncSocket-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "CocoaAsyncSocket-umbrella.h"; sourceTree = "<group>"; };
+		BA6BA6495169FEC4253163AA0BB3201E /* YYClassInfo.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = YYClassInfo.h; path = YYModel/YYClassInfo.h; sourceTree = "<group>"; };
+		BCDF69DBCD60F1AC727C59A9F67FF44D /* Pods-GCSocket_Tests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCSocket_Tests.release.xcconfig"; sourceTree = "<group>"; };
+		BDB41442AB6F82468D420A4F92F2B81F /* GCDAsyncUdpSocket.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GCDAsyncUdpSocket.h; path = Source/GCD/GCDAsyncUdpSocket.h; sourceTree = "<group>"; };
+		BE7E491735A35DCCDD90406137E97789 /* AFHTTPSessionManager.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFHTTPSessionManager.m; path = AFNetworking/AFHTTPSessionManager.m; sourceTree = "<group>"; };
+		C2095E68DAA502E3CFC3C9C1A4B0F754 /* README.md */ = {isa = PBXFileReference; includeInIndex = 1; path = README.md; sourceTree = "<group>"; };
+		C2C1421F46432F5B020395E4D289800A /* YYModel-prefix.pch */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "YYModel-prefix.pch"; sourceTree = "<group>"; };
+		C50655842373B1A954F0D3C068DCE750 /* UIRefreshControl+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIRefreshControl+AFNetworking.h"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.h"; sourceTree = "<group>"; };
+		C79E866827EDCAE8CADB2E2637FCD30F /* GCSocket.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = GCSocket.release.xcconfig; sourceTree = "<group>"; };
+		CA504CF2887A5BBBB3BB25D5EA7FAB5C /* UIActivityIndicatorView+AFNetworking.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "UIActivityIndicatorView+AFNetworking.h"; path = "UIKit+AFNetworking/UIActivityIndicatorView+AFNetworking.h"; sourceTree = "<group>"; };
+		CB22A67CC126FCA9E88ABB0ED5574931 /* NSObject+YYModel.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "NSObject+YYModel.m"; path = "YYModel/NSObject+YYModel.m"; sourceTree = "<group>"; };
+		D043B6FA352616E94D90C533CBD9BAE4 /* AFCompatibilityMacros.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = AFCompatibilityMacros.h; path = AFNetworking/AFCompatibilityMacros.h; sourceTree = "<group>"; };
+		D60C5C3BADE1DF3236230C5C268CB508 /* UIRefreshControl+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIRefreshControl+AFNetworking.m"; path = "UIKit+AFNetworking/UIRefreshControl+AFNetworking.m"; sourceTree = "<group>"; };
+		D729620B0917DD8BD608CBF4BC3450FE /* Pods-GCSocket_Example.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCSocket_Example.modulemap"; sourceTree = "<group>"; };
+		D77C2013C95FDE475144E34803BBA990 /* UIProgressView+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIProgressView+AFNetworking.m"; path = "UIKit+AFNetworking/UIProgressView+AFNetworking.m"; sourceTree = "<group>"; };
+		DA042E3D336715BEDA2B957BC07BC699 /* NSObject+YYModel.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = "NSObject+YYModel.h"; path = "YYModel/NSObject+YYModel.h"; sourceTree = "<group>"; };
+		DFE3D963098094558C4F8D07B0F04143 /* AFURLResponseSerialization.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = AFURLResponseSerialization.m; path = AFNetworking/AFURLResponseSerialization.m; sourceTree = "<group>"; };
+		E460D5B0416D36F66EE8EC89E5D2FA0A /* YYModel */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; name = YYModel; path = YYModel.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		E64F3901D011AFC05D5D238356BEB0E6 /* AFNetworking-umbrella.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; path = "AFNetworking-umbrella.h"; sourceTree = "<group>"; };
+		EEB9A4F33F9B66B8153DAF0954DF4481 /* Pods-GCSocket_Example.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; path = "Pods-GCSocket_Example.release.xcconfig"; sourceTree = "<group>"; };
+		F3C074A30514C23D19EEE8F821DD8890 /* GCDAsyncSocket.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = GCDAsyncSocket.m; path = Source/GCD/GCDAsyncSocket.m; sourceTree = "<group>"; };
+		F666E3A28ECA3CF90213D5CC714DE93B /* GCDAsyncSocket.h */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.h; name = GCDAsyncSocket.h; path = Source/GCD/GCDAsyncSocket.h; sourceTree = "<group>"; };
+		FBA9867CF5671DC88EBF555978B23031 /* Pods-GCSocket_Example-acknowledgements.markdown */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text; path = "Pods-GCSocket_Example-acknowledgements.markdown"; sourceTree = "<group>"; };
+		FC0B38EE8B1850B90F744459B6B357A2 /* Pods-GCSocket_Tests.modulemap */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.module; path = "Pods-GCSocket_Tests.modulemap"; sourceTree = "<group>"; };
+		FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS14.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		FE2F7F37469C869A8357922FDAC5E854 /* UIButton+AFNetworking.m */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.c.objc; name = "UIButton+AFNetworking.m"; path = "UIKit+AFNetworking/UIButton+AFNetworking.m"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		42873741542AC3A28673D26BE7E5B618 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9B51D7608E344794D5BF58AC7DE3EF9D /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5EA0F4E23E5C9B42B6F660841895F6C9 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A3DFA5C05687C9C1E26F7BF2FE333361 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6CCE9023163ED46234CDCA6B406CAD4A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA4AC615361E78213AF651BB1D5FAF05 /* CoreFoundation.framework in Frameworks */,
+				54D04713A4D20CA83F3505ED3FD78229 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CBA59567B13F3EDBCCA091DDD3E51DD3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				23AEAF5E77D59B98AE79C57BAE746C1A /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D37DD023A3721BF2E9A52660FA8A3C6D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				33A88215D5655DDBF56DEAA41CC8D8DA /* CFNetwork.framework in Frameworks */,
+				26F87A3DC73299D66231DFE835E9C13D /* Foundation.framework in Frameworks */,
+				8861DA09219E12C0A1DBA07EB1CEB94A /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0C8C8D88DF3978BAC9E3581E968DC9B3 /* Pods-GCSocket_Tests */ = {
+			isa = PBXGroup;
+			children = (
+				FC0B38EE8B1850B90F744459B6B357A2 /* Pods-GCSocket_Tests.modulemap */,
+				4AD1143946A7B9CB785181AC676D9A50 /* Pods-GCSocket_Tests-acknowledgements.markdown */,
+				613DEBAC84336989B19F76997DE0DCC6 /* Pods-GCSocket_Tests-acknowledgements.plist */,
+				2E651C9FA639A7EBCF172D9E67429445 /* Pods-GCSocket_Tests-dummy.m */,
+				5DEA4F6686F7EFDFD6AFD65239300415 /* Pods-GCSocket_Tests-Info.plist */,
+				77E0B1983D4E7FD6B8B0AA116441EA4B /* Pods-GCSocket_Tests-umbrella.h */,
+				503473EFCCBF6867A5084ED324023D6A /* Pods-GCSocket_Tests.debug.xcconfig */,
+				BCDF69DBCD60F1AC727C59A9F67FF44D /* Pods-GCSocket_Tests.release.xcconfig */,
+			);
+			name = "Pods-GCSocket_Tests";
+			path = "Target Support Files/Pods-GCSocket_Tests";
+			sourceTree = "<group>";
+		};
+		168BF31082909D8F655C84FE5481732A /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A4FA15D44DF6BAC7550EDEED10862AA3 /* AFNetworking */,
+				6CBEFE4F9E22AFDC6347A739BB35FF8C /* CocoaAsyncSocket */,
+				6DC7661D99EA4101C90CB4ED9BE3B8D4 /* Pods-GCSocket_Example */,
+				A4DFEB2390C6A353A05D39F23CC68C4A /* Pods-GCSocket_Tests */,
+				E460D5B0416D36F66EE8EC89E5D2FA0A /* YYModel */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		17CA8A983C8F30697235B97CE5B57FA5 /* GCSocket */ = {
+			isa = PBXGroup;
+			children = (
+				40D776C72BC8F74F0EDFA2AF0C9064BD /* Frameworks */,
+				1E6A745B3E4ADA63B66F1BA4A17B959A /* Pod */,
+				186B3E664FE9F5ED245157FBBB4B7CD2 /* Support Files */,
+			);
+			name = GCSocket;
+			path = ../..;
+			sourceTree = "<group>";
+		};
+		186B3E664FE9F5ED245157FBBB4B7CD2 /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				3C7871C85E2B8581D12A0393DFBA0BD7 /* GCSocket.debug.xcconfig */,
+				C79E866827EDCAE8CADB2E2637FCD30F /* GCSocket.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "Example/Pods/Target Support Files/GCSocket";
+			sourceTree = "<group>";
+		};
+		1E6A745B3E4ADA63B66F1BA4A17B959A /* Pod */ = {
+			isa = PBXGroup;
+			children = (
+				37D4AB6AD6A9028BFA82854C261C1164 /* GCSocket.podspec */,
+				0A387FCADF815EBAA9BBA7DF02A9D606 /* LICENSE */,
+				C2095E68DAA502E3CFC3C9C1A4B0F754 /* README.md */,
+			);
+			name = Pod;
+			sourceTree = "<group>";
+		};
+		23E608E3CE8648BFD55F0A250F73E876 /* NSURLSession */ = {
+			isa = PBXGroup;
+			children = (
+				D043B6FA352616E94D90C533CBD9BAE4 /* AFCompatibilityMacros.h */,
+				53AEBB361E4436BE428E9D6B23805F8F /* AFHTTPSessionManager.h */,
+				BE7E491735A35DCCDD90406137E97789 /* AFHTTPSessionManager.m */,
+				17C9752F7103DFE67CB753BACD535CD8 /* AFURLSessionManager.h */,
+				6D968CB5F37CDE44AB47D80799AE1EDF /* AFURLSessionManager.m */,
+			);
+			name = NSURLSession;
+			sourceTree = "<group>";
+		};
+		28EC7EC1A93241F7412BA11E3CA6CC3D /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FF7A9DA6A618F6601D8790F9BE6E100B /* AFNetworking */,
+				5B6D5DC6FF67FD371671EABB01597B22 /* CocoaAsyncSocket */,
+				929D920FAEBEF61D7E22BF2AE45086EE /* YYModel */,
+			);
+			name = Pods;
+			sourceTree = "<group>";
+		};
+		2CC320DB3EE9E8344A8AB07486388A6D /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				0CA8156B690B7AE869CF8D705A8DE07C /* CocoaAsyncSocket.modulemap */,
+				3629FE2DB80A54AC2CD329C0F9A36E47 /* CocoaAsyncSocket-dummy.m */,
+				2B2FC10987C084A4F4F83094CB549267 /* CocoaAsyncSocket-Info.plist */,
+				596E2EB6B950CC992AB3E086DD438E23 /* CocoaAsyncSocket-prefix.pch */,
+				B818269BB732E14E5651E081396F0136 /* CocoaAsyncSocket-umbrella.h */,
+				22F9E37D006791B8B5DE79F12838BF79 /* CocoaAsyncSocket.debug.xcconfig */,
+				075C82658212CFF4BF54999DDE57E869 /* CocoaAsyncSocket.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/CocoaAsyncSocket";
+			sourceTree = "<group>";
+		};
+		2F287D57949AD97A8D36016C6C1393C7 /* Targets Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				B6163D47B4FEC450984D76E0FA6E0693 /* Pods-GCSocket_Example */,
+				0C8C8D88DF3978BAC9E3581E968DC9B3 /* Pods-GCSocket_Tests */,
+			);
+			name = "Targets Support Files";
+			sourceTree = "<group>";
+		};
+		2FB83F0A52F753FAEF6CE4A7B29CF635 /* UIKit */ = {
+			isa = PBXGroup;
+			children = (
+				02850A72A821AAEA7CCB3D954A703D5F /* AFAutoPurgingImageCache.h */,
+				B0A588FA34E306502DEB1C1B100025A8 /* AFAutoPurgingImageCache.m */,
+				87AC4C5EAB75D3860D310988DEBB2D14 /* AFImageDownloader.h */,
+				AF9F168712E0D9CB09B16E6E834266FE /* AFImageDownloader.m */,
+				8DD7E49C27C03DDEBD45E6372D4F94E7 /* AFNetworkActivityIndicatorManager.h */,
+				03D64D11BC43DA8110215ED688A6B27E /* AFNetworkActivityIndicatorManager.m */,
+				CA504CF2887A5BBBB3BB25D5EA7FAB5C /* UIActivityIndicatorView+AFNetworking.h */,
+				0114EFFDBD37443FEDAA8FD13659B84E /* UIActivityIndicatorView+AFNetworking.m */,
+				ADE4CF61B1863887186A99B3534F8F34 /* UIButton+AFNetworking.h */,
+				FE2F7F37469C869A8357922FDAC5E854 /* UIButton+AFNetworking.m */,
+				00A93F47E885D33B73142D3F7DC89A74 /* UIImageView+AFNetworking.h */,
+				85B45E08794FED6B941B23AD1F9B30D9 /* UIImageView+AFNetworking.m */,
+				10419863793355786FFF4A773E1C203C /* UIKit+AFNetworking.h */,
+				8A92DF32BD26FF1B7416629D2D21CA2B /* UIProgressView+AFNetworking.h */,
+				D77C2013C95FDE475144E34803BBA990 /* UIProgressView+AFNetworking.m */,
+				C50655842373B1A954F0D3C068DCE750 /* UIRefreshControl+AFNetworking.h */,
+				D60C5C3BADE1DF3236230C5C268CB508 /* UIRefreshControl+AFNetworking.m */,
+				53EE37F24EACD4A42BCBC1CAF2AA9EFD /* WKWebView+AFNetworking.h */,
+				B51C7F2FE54D5C34754BAC1795CF02DE /* WKWebView+AFNetworking.m */,
+			);
+			name = UIKit;
+			sourceTree = "<group>";
+		};
+		384EC94FCA9B35EE7F82079E913B109E /* Development Pods */ = {
+			isa = PBXGroup;
+			children = (
+				17CA8A983C8F30697235B97CE5B57FA5 /* GCSocket */,
+			);
+			name = "Development Pods";
+			sourceTree = "<group>";
+		};
+		40D776C72BC8F74F0EDFA2AF0C9064BD /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				A408FD62F6054623BDF5B4BA88562FEE /* GCSocket.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		4A9E98F63E21D3789398E84CAE83D1C5 /* Reachability */ = {
+			isa = PBXGroup;
+			children = (
+				12421B87542E7107A1D8ECCC08A8F0B3 /* AFNetworkReachabilityManager.h */,
+				64B4F109DB27A4F986CEEE58CBF0657F /* AFNetworkReachabilityManager.m */,
+			);
+			name = Reachability;
+			sourceTree = "<group>";
+		};
+		4F76C5B1D99F181199AEAC53EFDD42C3 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				6A49AC6C5AF6AED1F393FE6DE41CEECB /* CFNetwork.framework */,
+				18CF64DDA8AE66E794D5F5FCD8A246E1 /* CoreFoundation.framework */,
+				FC1A5B58C875BD9AFBDC523C55E24726 /* Foundation.framework */,
+				AEF81B7786CD421E7F201EC4F3B6DD00 /* Security.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		5B6D5DC6FF67FD371671EABB01597B22 /* CocoaAsyncSocket */ = {
+			isa = PBXGroup;
+			children = (
+				F666E3A28ECA3CF90213D5CC714DE93B /* GCDAsyncSocket.h */,
+				F3C074A30514C23D19EEE8F821DD8890 /* GCDAsyncSocket.m */,
+				BDB41442AB6F82468D420A4F92F2B81F /* GCDAsyncUdpSocket.h */,
+				0658F023A42B3CF1081DFE8C432F4421 /* GCDAsyncUdpSocket.m */,
+				2CC320DB3EE9E8344A8AB07486388A6D /* Support Files */,
+			);
+			name = CocoaAsyncSocket;
+			path = CocoaAsyncSocket;
+			sourceTree = "<group>";
+		};
+		929D920FAEBEF61D7E22BF2AE45086EE /* YYModel */ = {
+			isa = PBXGroup;
+			children = (
+				DA042E3D336715BEDA2B957BC07BC699 /* NSObject+YYModel.h */,
+				CB22A67CC126FCA9E88ABB0ED5574931 /* NSObject+YYModel.m */,
+				BA6BA6495169FEC4253163AA0BB3201E /* YYClassInfo.h */,
+				0B62EF75E5115A2C827CD282A1EBD50E /* YYClassInfo.m */,
+				859D807CA3130B30295EEE0CF34D4B2D /* YYModel.h */,
+				9E25A4BF381890A6036186FBDF741BDC /* Support Files */,
+			);
+			name = YYModel;
+			path = YYModel;
+			sourceTree = "<group>";
+		};
+		9E25A4BF381890A6036186FBDF741BDC /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				6EB2F7480EB5A706C33B9494067BC245 /* YYModel.modulemap */,
+				03DA1901D341672185229EA149B84BF3 /* YYModel-dummy.m */,
+				0FE84D3F10441FE012BF230B7FDC2E66 /* YYModel-Info.plist */,
+				C2C1421F46432F5B020395E4D289800A /* YYModel-prefix.pch */,
+				1571D51E37A4EE234E1816B5C9820F6F /* YYModel-umbrella.h */,
+				26236653F1499500039E61A25895C6B8 /* YYModel.debug.xcconfig */,
+				9BB7968A9F7674A1B6F2A2E2DF661167 /* YYModel.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/YYModel";
+			sourceTree = "<group>";
+		};
+		A1D04121DEFE204450F36EB9859CF005 /* Serialization */ = {
+			isa = PBXGroup;
+			children = (
+				1286666B12A6520DE3991295C94426F8 /* AFURLRequestSerialization.h */,
+				45ED624B88926FB8CDEE37A45749286E /* AFURLRequestSerialization.m */,
+				5CAF3074BAB6C8FDB1A87A78D081376D /* AFURLResponseSerialization.h */,
+				DFE3D963098094558C4F8D07B0F04143 /* AFURLResponseSerialization.m */,
+			);
+			name = Serialization;
+			sourceTree = "<group>";
+		};
+		B4E0E006668E2FED70D0E74C3B3F8DAB /* Support Files */ = {
+			isa = PBXGroup;
+			children = (
+				5A30B7E0CDD0E414F127AA4DEFD1C4C3 /* AFNetworking.modulemap */,
+				73CED7858F441B5E254E4ECBBFC9DB49 /* AFNetworking-dummy.m */,
+				A812CF48AEEDB5C66BA9AF36AD125734 /* AFNetworking-Info.plist */,
+				3CDB3B899B36548F469FE710505ED262 /* AFNetworking-prefix.pch */,
+				E64F3901D011AFC05D5D238356BEB0E6 /* AFNetworking-umbrella.h */,
+				2AC2B286EDB124A24A610468FD300F8D /* AFNetworking.debug.xcconfig */,
+				75E6208FD3FBB94855E8822B5030E097 /* AFNetworking.release.xcconfig */,
+			);
+			name = "Support Files";
+			path = "../Target Support Files/AFNetworking";
+			sourceTree = "<group>";
+		};
+		B6163D47B4FEC450984D76E0FA6E0693 /* Pods-GCSocket_Example */ = {
+			isa = PBXGroup;
+			children = (
+				D729620B0917DD8BD608CBF4BC3450FE /* Pods-GCSocket_Example.modulemap */,
+				FBA9867CF5671DC88EBF555978B23031 /* Pods-GCSocket_Example-acknowledgements.markdown */,
+				143C4FC407A906722FF1B866CCCF93EA /* Pods-GCSocket_Example-acknowledgements.plist */,
+				3D9DC547F472D046A98C2D524B36199E /* Pods-GCSocket_Example-dummy.m */,
+				1066C79276C10AE9515F1FB0622B31EA /* Pods-GCSocket_Example-frameworks.sh */,
+				63DD87E0A7347F2C1376AFBF04D49947 /* Pods-GCSocket_Example-Info.plist */,
+				B6EEC29B71A96F97866F2C90B00816FD /* Pods-GCSocket_Example-umbrella.h */,
+				6C2292518F71AE9E627CFBC831B52FED /* Pods-GCSocket_Example.debug.xcconfig */,
+				EEB9A4F33F9B66B8153DAF0954DF4481 /* Pods-GCSocket_Example.release.xcconfig */,
+			);
+			name = "Pods-GCSocket_Example";
+			path = "Target Support Files/Pods-GCSocket_Example";
+			sourceTree = "<group>";
+		};
+		BA4F31F07263C99FC76E66D632A59F09 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4F76C5B1D99F181199AEAC53EFDD42C3 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		CF1408CF629C7361332E53B88F7BD30C = {
+			isa = PBXGroup;
+			children = (
+				9D940727FF8FB9C785EB98E56350EF41 /* Podfile */,
+				384EC94FCA9B35EE7F82079E913B109E /* Development Pods */,
+				BA4F31F07263C99FC76E66D632A59F09 /* Frameworks */,
+				28EC7EC1A93241F7412BA11E3CA6CC3D /* Pods */,
+				168BF31082909D8F655C84FE5481732A /* Products */,
+				2F287D57949AD97A8D36016C6C1393C7 /* Targets Support Files */,
+			);
+			sourceTree = "<group>";
+		};
+		DABE583B1D56E9DF0AB5042766E4C21D /* Security */ = {
+			isa = PBXGroup;
+			children = (
+				799BBAD3A2AD1E02E3D40CD301FCF80E /* AFSecurityPolicy.h */,
+				1131A7FBF12EFE60A7769701FA89E6F0 /* AFSecurityPolicy.m */,
+			);
+			name = Security;
+			sourceTree = "<group>";
+		};
+		FF7A9DA6A618F6601D8790F9BE6E100B /* AFNetworking */ = {
+			isa = PBXGroup;
+			children = (
+				9E8C89949524F5A6A22D818BFC82E80B /* AFNetworking.h */,
+				23E608E3CE8648BFD55F0A250F73E876 /* NSURLSession */,
+				4A9E98F63E21D3789398E84CAE83D1C5 /* Reachability */,
+				DABE583B1D56E9DF0AB5042766E4C21D /* Security */,
+				A1D04121DEFE204450F36EB9859CF005 /* Serialization */,
+				B4E0E006668E2FED70D0E74C3B3F8DAB /* Support Files */,
+				2FB83F0A52F753FAEF6CE4A7B29CF635 /* UIKit */,
+			);
+			name = AFNetworking;
+			path = AFNetworking;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXHeadersBuildPhase section */
+		17317FE99BCBCAE1DCC6BF783E1EFAF0 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7C1DD31A3A7A0FBBA1A9C88A92CAA28C /* CocoaAsyncSocket-umbrella.h in Headers */,
+				67A4DC4B4DB5321811BC3D3627AE855E /* GCDAsyncSocket.h in Headers */,
+				B19D3C79B36157522E7662E737D558EF /* GCDAsyncUdpSocket.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5484E679E9099ABB206D58C6C77B9679 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B0F0157993831196008511F7AD684059 /* Pods-GCSocket_Example-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		611427CBC37B16A455BA30DDD0F9104D /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				347731E8D4C4F27FC53DDFAC590481D6 /* AFAutoPurgingImageCache.h in Headers */,
+				EE3B8613CDD20D58260C22D21BC61F38 /* AFCompatibilityMacros.h in Headers */,
+				584233A4CEC7C9AA382A1A43C26B87EE /* AFHTTPSessionManager.h in Headers */,
+				E8372DA8FDA0830EF5FF160493C0B37A /* AFImageDownloader.h in Headers */,
+				ED0B81FF1DEC0B138947EA93D22E5A4E /* AFNetworkActivityIndicatorManager.h in Headers */,
+				52E68E9AFF4A9C20F05A07F3E55EAF59 /* AFNetworking.h in Headers */,
+				6DB244706298D81730C5537279B7B635 /* AFNetworking-umbrella.h in Headers */,
+				27AB52C7962046BC8963B2CD626F22BD /* AFNetworkReachabilityManager.h in Headers */,
+				0FC2C7300D3DE350BD73741888D9A1A8 /* AFSecurityPolicy.h in Headers */,
+				918AD88A49B79CD1B13BAD5415FE5621 /* AFURLRequestSerialization.h in Headers */,
+				81C76941D750B3F226E07AE600A67FC6 /* AFURLResponseSerialization.h in Headers */,
+				22AD28E260EF21FECAAEF40B04E8E020 /* AFURLSessionManager.h in Headers */,
+				B8AD58C4501F99461CB07AC05DCB8705 /* UIActivityIndicatorView+AFNetworking.h in Headers */,
+				9F5D472E0B58C95613C76C43148FC8B5 /* UIButton+AFNetworking.h in Headers */,
+				27A1AA22D234973BA30D8493C546884C /* UIImageView+AFNetworking.h in Headers */,
+				3E7A25BCE5BAC256FBBA56106C3192CD /* UIKit+AFNetworking.h in Headers */,
+				B8B4A245FEFA2CE20339CA8CA8BE68EC /* UIProgressView+AFNetworking.h in Headers */,
+				65163D7E6539C8A1D65F5FCBA0E6EFD2 /* UIRefreshControl+AFNetworking.h in Headers */,
+				57744CA757400E7183DFC0D37EFB5214 /* WKWebView+AFNetworking.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		61E06D2E536AA4711C19D513E046CF42 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				8AC42F0EB01D0D8D3A324D63226C05D5 /* NSObject+YYModel.h in Headers */,
+				37CD1C571B0A06E59347500DB98ADF15 /* YYClassInfo.h in Headers */,
+				065DBA2E07587FDA553488D2C3A5F489 /* YYModel.h in Headers */,
+				8FB56BC17AFA270D71E5D0BFEBC9D2AA /* YYModel-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		FEE0DC82A855F140BCFCD0BEDA593B15 /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				82DA412D8E3721CB21A67F7C3FEE2AB0 /* Pods-GCSocket_Tests-umbrella.h in Headers */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXHeadersBuildPhase section */
+
+/* Begin PBXNativeTarget section */
+		0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D5480C5D42AA8B0CF0C71E4D89BF03BF /* Build configuration list for PBXNativeTarget "AFNetworking" */;
+			buildPhases = (
+				611427CBC37B16A455BA30DDD0F9104D /* Headers */,
+				CAE03210FAC4855FA1090E525AB10480 /* Sources */,
+				CBA59567B13F3EDBCCA091DDD3E51DD3 /* Frameworks */,
+				8A190A17F289F99ECE07124E97ED74B2 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AFNetworking;
+			productName = AFNetworking;
+			productReference = A4FA15D44DF6BAC7550EDEED10862AA3 /* AFNetworking */;
+			productType = "com.apple.product-type.framework";
+		};
+		14C2D60F622E0D2102B9AAB56920C17C /* Pods-GCSocket_Tests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8703957FC7D235B52613F1DA034BDC25 /* Build configuration list for PBXNativeTarget "Pods-GCSocket_Tests" */;
+			buildPhases = (
+				FEE0DC82A855F140BCFCD0BEDA593B15 /* Headers */,
+				30C7EC0E16165CE109A8DE3C90F00328 /* Sources */,
+				42873741542AC3A28673D26BE7E5B618 /* Frameworks */,
+				4F0DBDE1789FE27831BC4570DD798A7D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BED5EA4A5C0BB71E53235D4EC1E8EFD6 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCSocket_Tests";
+			productName = Pods_GCSocket_Tests;
+			productReference = A4DFEB2390C6A353A05D39F23CC68C4A /* Pods-GCSocket_Tests */;
+			productType = "com.apple.product-type.framework";
+		};
+		6083682834ABE0AE7BD1CBF06CADD036 /* CocoaAsyncSocket */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B0A95C19FCB7B5FAAC46BE001C359756 /* Build configuration list for PBXNativeTarget "CocoaAsyncSocket" */;
+			buildPhases = (
+				17317FE99BCBCAE1DCC6BF783E1EFAF0 /* Headers */,
+				B9BA2F3E20981E6576E8626EADB9300B /* Sources */,
+				D37DD023A3721BF2E9A52660FA8A3C6D /* Frameworks */,
+				3D473FD104BFCD98C99B267430355524 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CocoaAsyncSocket;
+			productName = CocoaAsyncSocket;
+			productReference = 6CBEFE4F9E22AFDC6347A739BB35FF8C /* CocoaAsyncSocket */;
+			productType = "com.apple.product-type.framework";
+		};
+		84B44807A12996D487A4A591A481D6A0 /* YYModel */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 39BA272C14C97B83892A38485A8100C6 /* Build configuration list for PBXNativeTarget "YYModel" */;
+			buildPhases = (
+				61E06D2E536AA4711C19D513E046CF42 /* Headers */,
+				74A686581F7A53CE423DFC759583E502 /* Sources */,
+				6CCE9023163ED46234CDCA6B406CAD4A /* Frameworks */,
+				21DC786C7A5590D2000DA29EBBEE97BF /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = YYModel;
+			productName = YYModel;
+			productReference = E460D5B0416D36F66EE8EC89E5D2FA0A /* YYModel */;
+			productType = "com.apple.product-type.framework";
+		};
+		FC369212312366F1458BDA67FE458667 /* Pods-GCSocket_Example */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 98B4F02012A772DA15C70731BE929AAD /* Build configuration list for PBXNativeTarget "Pods-GCSocket_Example" */;
+			buildPhases = (
+				5484E679E9099ABB206D58C6C77B9679 /* Headers */,
+				98A3900DCB65D61095A4AF88BED7FA78 /* Sources */,
+				5EA0F4E23E5C9B42B6F660841895F6C9 /* Frameworks */,
+				AB54C7D4C6DC03CFC98E4CA433151486 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				891C8E4C7AB3435933131E49E3352239 /* PBXTargetDependency */,
+				6308BF8E5C3DED22F332551DB9C9A170 /* PBXTargetDependency */,
+				1ED4E1B4BF1D11845F337BC0C371C5CE /* PBXTargetDependency */,
+				898F756A6E887C6ECAAAEA54EB6AE990 /* PBXTargetDependency */,
+			);
+			name = "Pods-GCSocket_Example";
+			productName = Pods_GCSocket_Example;
+			productReference = 6DC7661D99EA4101C90CB4ED9BE3B8D4 /* Pods-GCSocket_Example */;
+			productType = "com.apple.product-type.framework";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		BFDFE7DC352907FC980B868725387E98 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1240;
+				LastUpgradeCheck = 1240;
+			};
+			buildConfigurationList = 4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = CF1408CF629C7361332E53B88F7BD30C;
+			productRefGroup = 168BF31082909D8F655C84FE5481732A /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */,
+				6083682834ABE0AE7BD1CBF06CADD036 /* CocoaAsyncSocket */,
+				889953817AFF8DD3E7DFC42D62D7F5AB /* GCSocket */,
+				FC369212312366F1458BDA67FE458667 /* Pods-GCSocket_Example */,
+				14C2D60F622E0D2102B9AAB56920C17C /* Pods-GCSocket_Tests */,
+				84B44807A12996D487A4A591A481D6A0 /* YYModel */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		21DC786C7A5590D2000DA29EBBEE97BF /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3D473FD104BFCD98C99B267430355524 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		4F0DBDE1789FE27831BC4570DD798A7D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8A190A17F289F99ECE07124E97ED74B2 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AB54C7D4C6DC03CFC98E4CA433151486 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30C7EC0E16165CE109A8DE3C90F00328 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F61884D74495A586EA5CE9218971869A /* Pods-GCSocket_Tests-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		74A686581F7A53CE423DFC759583E502 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2A2C13013DB04581F22FE0E5280D7F2E /* NSObject+YYModel.m in Sources */,
+				DFC8A85C7F533A6921A28BB842CB0700 /* YYClassInfo.m in Sources */,
+				EE70BA9F7815E275520DDA9A8751E2A8 /* YYModel-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		98A3900DCB65D61095A4AF88BED7FA78 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E1F2021DA0366C4661393864CF58A960 /* Pods-GCSocket_Example-dummy.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B9BA2F3E20981E6576E8626EADB9300B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				12F482FE2022286A223FFC9BFA84F83A /* CocoaAsyncSocket-dummy.m in Sources */,
+				4FC2272F4C11472C903CFCC6A101313E /* GCDAsyncSocket.m in Sources */,
+				37B0BF2484BE142772F5429AEE5CF0B1 /* GCDAsyncUdpSocket.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CAE03210FAC4855FA1090E525AB10480 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				801724F329AA434F8BB6A11E96E5805A /* AFAutoPurgingImageCache.m in Sources */,
+				33B9A195FDB315F18465CB1BA24D74A9 /* AFHTTPSessionManager.m in Sources */,
+				FA57C7B9116769DBBCAEE173060683A3 /* AFImageDownloader.m in Sources */,
+				BAB08D6748C698A6AA6DC7D6A2BFFE49 /* AFNetworkActivityIndicatorManager.m in Sources */,
+				4DCB59DE84A69063E9485E4D8BF8C637 /* AFNetworking-dummy.m in Sources */,
+				63419018E7222B414E161CD480398E20 /* AFNetworkReachabilityManager.m in Sources */,
+				5BE27AF46E2DE81F61752081EDB7E52B /* AFSecurityPolicy.m in Sources */,
+				CDEF12A353FEBC8FE4E2EA0D3FFAC615 /* AFURLRequestSerialization.m in Sources */,
+				97EB8976E78AA2C17544A6453BC1EF04 /* AFURLResponseSerialization.m in Sources */,
+				637243EE5807271030AE4D9741392852 /* AFURLSessionManager.m in Sources */,
+				AD6158AF5746E99C7136F3ECA9423C63 /* UIActivityIndicatorView+AFNetworking.m in Sources */,
+				B7DA5AE2EE8808176A31F845A204C190 /* UIButton+AFNetworking.m in Sources */,
+				18AEFCE986FB74A0B6B092B3BA2267C6 /* UIImageView+AFNetworking.m in Sources */,
+				6C239323DE74D9551EB571A31A24EC1E /* UIProgressView+AFNetworking.m in Sources */,
+				AC29EE5318026D0BAF479C904536378F /* UIRefreshControl+AFNetworking.m in Sources */,
+				657D596F7ED1260403D4E064E6BF8CD1 /* WKWebView+AFNetworking.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		1ED4E1B4BF1D11845F337BC0C371C5CE /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = GCSocket;
+			target = 889953817AFF8DD3E7DFC42D62D7F5AB /* GCSocket */;
+			targetProxy = D1EA2307458DE1CD607503FDC99B14AB /* PBXContainerItemProxy */;
+		};
+		52E19D60C46B9C91C2B7D6F029C61DF0 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CocoaAsyncSocket;
+			target = 6083682834ABE0AE7BD1CBF06CADD036 /* CocoaAsyncSocket */;
+			targetProxy = F94951A23FD55D70AB760C5F6111C9E4 /* PBXContainerItemProxy */;
+		};
+		6308BF8E5C3DED22F332551DB9C9A170 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = CocoaAsyncSocket;
+			target = 6083682834ABE0AE7BD1CBF06CADD036 /* CocoaAsyncSocket */;
+			targetProxy = 4FFFE774ABC889C15E4F44163573C0AC /* PBXContainerItemProxy */;
+		};
+		702A270C728BBB2D910B8D54BFF0C52E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YYModel;
+			target = 84B44807A12996D487A4A591A481D6A0 /* YYModel */;
+			targetProxy = 43C342EC070F5A4513ED2CE74E09ED2D /* PBXContainerItemProxy */;
+		};
+		891C8E4C7AB3435933131E49E3352239 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */;
+			targetProxy = 74631D3D3A8D0C280F7D2A8774F72428 /* PBXContainerItemProxy */;
+		};
+		898F756A6E887C6ECAAAEA54EB6AE990 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = YYModel;
+			target = 84B44807A12996D487A4A591A481D6A0 /* YYModel */;
+			targetProxy = CB9470C3F56DA328B2160514458A8C60 /* PBXContainerItemProxy */;
+		};
+		BED5EA4A5C0BB71E53235D4EC1E8EFD6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = "Pods-GCSocket_Example";
+			target = FC369212312366F1458BDA67FE458667 /* Pods-GCSocket_Example */;
+			targetProxy = FBA90FA737E183E3968BB804C8E51ED6 /* PBXContainerItemProxy */;
+		};
+		DA951847DD0342A6C0FBCBAD9E094F3D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = AFNetworking;
+			target = 0130B3724283586C0E9D2A112D4F2AA1 /* AFNetworking */;
+			targetProxy = 792ECFCEEF8AAA143DBDF62838BDB030 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0247D858711773713777F25A7771B350 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 075C82658212CFF4BF54999DDE57E869 /* CocoaAsyncSocket.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/CocoaAsyncSocket/CocoaAsyncSocket-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/CocoaAsyncSocket/CocoaAsyncSocket-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CocoaAsyncSocket/CocoaAsyncSocket.modulemap";
+				PRODUCT_MODULE_NAME = CocoaAsyncSocket;
+				PRODUCT_NAME = CocoaAsyncSocket;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		116A8182CD9683AEF60703B2ACB6F4B0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 6C2292518F71AE9E627CFBC831B52FED /* Pods-GCSocket_Example.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCSocket_Example/Pods-GCSocket_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCSocket_Example/Pods-GCSocket_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_DEBUG=1",
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Debug;
+		};
+		68A2E5BA6CDC3FB069ED38A34E860F1C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 75E6208FD3FBB94855E8822B5030E097 /* AFNetworking.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/AFNetworking/AFNetworking-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/AFNetworking/AFNetworking.modulemap";
+				PRODUCT_MODULE_NAME = AFNetworking;
+				PRODUCT_NAME = AFNetworking;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		79603F39B8F553113B5E04EEF9283235 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 2AC2B286EDB124A24A610468FD300F8D /* AFNetworking.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/AFNetworking/AFNetworking-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/AFNetworking/AFNetworking-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/AFNetworking/AFNetworking.modulemap";
+				PRODUCT_MODULE_NAME = AFNetworking;
+				PRODUCT_NAME = AFNetworking;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		7EB696D49BFDA62EBF045C0A10971288 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 22F9E37D006791B8B5DE79F12838BF79 /* CocoaAsyncSocket.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/CocoaAsyncSocket/CocoaAsyncSocket-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/CocoaAsyncSocket/CocoaAsyncSocket-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/CocoaAsyncSocket/CocoaAsyncSocket.modulemap";
+				PRODUCT_MODULE_NAME = CocoaAsyncSocket;
+				PRODUCT_NAME = CocoaAsyncSocket;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9AC73D71C3AC2E785718686CDA653DF6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 9BB7968A9F7674A1B6F2A2E2DF661167 /* YYModel.release.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/YYModel/YYModel-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/YYModel/YYModel-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/YYModel/YYModel.modulemap";
+				PRODUCT_MODULE_NAME = YYModel;
+				PRODUCT_NAME = YYModel;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		9E44D4CAF202437BF66DCB0E9094D894 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = BCDF69DBCD60F1AC727C59A9F67FF44D /* Pods-GCSocket_Tests.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCSocket_Tests/Pods-GCSocket_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCSocket_Tests/Pods-GCSocket_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		B65BC74216F895AF7AB0C0D9F9735318 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 503473EFCCBF6867A5084ED324023D6A /* Pods-GCSocket_Tests.debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCSocket_Tests/Pods-GCSocket_Tests-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCSocket_Tests/Pods-GCSocket_Tests.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"POD_CONFIGURATION_RELEASE=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRIP_INSTALLED_PRODUCT = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				SYMROOT = "${SRCROOT}/../build";
+			};
+			name = Release;
+		};
+		D79532785AD838DAACB11654C367E17B /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = C79E866827EDCAE8CADB2E2637FCD30F /* GCSocket.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DA2352521D23F91400BCE6408D666BF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3C7871C85E2B8581D12A0393DFBA0BD7 /* GCSocket.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DE86A7A310D554F42C2D73B708AC2D2B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 26236653F1499500039E61A25895C6B8 /* YYModel.debug.xcconfig */;
+			buildSettings = {
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GCC_PREFIX_HEADER = "Target Support Files/YYModel/YYModel-prefix.pch";
+				INFOPLIST_FILE = "Target Support Files/YYModel/YYModel-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 8.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MODULEMAP_FILE = "Target Support Files/YYModel/YYModel.modulemap";
+				PRODUCT_MODULE_NAME = YYModel;
+				PRODUCT_NAME = YYModel;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) ";
+				SWIFT_VERSION = 4.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		F3E26EB21D9B103AD007D043B2453CB6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EEB9A4F33F9B66B8153DAF0954DF4481 /* Pods-GCSocket_Example.release.xcconfig */;
+			buildSettings = {
+				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = NO;
+				"CODE_SIGN_IDENTITY[sdk=appletvos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "";
+				"CODE_SIGN_IDENTITY[sdk=watchos*]" = "";
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				INFOPLIST_FILE = "Target Support Files/Pods-GCSocket_Example/Pods-GCSocket_Example-Info.plist";
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				IPHONEOS_DEPLOYMENT_TARGET = 9.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks @loader_path/Frameworks";
+				MACH_O_TYPE = staticlib;
+				MODULEMAP_FILE = "Target Support Files/Pods-GCSocket_Example/Pods-GCSocket_Example.modulemap";
+				OTHER_LDFLAGS = "";
+				OTHER_LIBTOOLFLAGS = "";
+				PODS_ROOT = "$(SRCROOT)";
+				PRODUCT_BUNDLE_IDENTIFIER = "org.cocoapods.${PRODUCT_NAME:rfc1034identifier}";
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		39BA272C14C97B83892A38485A8100C6 /* Build configuration list for PBXNativeTarget "YYModel" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DE86A7A310D554F42C2D73B708AC2D2B /* Debug */,
+				9AC73D71C3AC2E785718686CDA653DF6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		4821239608C13582E20E6DA73FD5F1F9 /* Build configuration list for PBXProject "Pods" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				25AD9454612BF454A1E3DC4CD4FA8C6D /* Debug */,
+				CA547D2C7E9A8A153DC2B27FBE00B112 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8703957FC7D235B52613F1DA034BDC25 /* Build configuration list for PBXNativeTarget "Pods-GCSocket_Tests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B65BC74216F895AF7AB0C0D9F9735318 /* Debug */,
+				9E44D4CAF202437BF66DCB0E9094D894 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		98B4F02012A772DA15C70731BE929AAD /* Build configuration list for PBXNativeTarget "Pods-GCSocket_Example" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				116A8182CD9683AEF60703B2ACB6F4B0 /* Debug */,
+				F3E26EB21D9B103AD007D043B2453CB6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B0A95C19FCB7B5FAAC46BE001C359756 /* Build configuration list for PBXNativeTarget "CocoaAsyncSocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7EB696D49BFDA62EBF045C0A10971288 /* Debug */,
+				0247D858711773713777F25A7771B350 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		BFF2DCB89591EF128DC96CA557C3AD2E /* Build configuration list for PBXAggregateTarget "GCSocket" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DA2352521D23F91400BCE6408D666BF0 /* Debug */,
+				D79532785AD838DAACB11654C367E17B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D5480C5D42AA8B0CF0C71E4D89BF03BF /* Build configuration list for PBXNativeTarget "AFNetworking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				79603F39B8F553113B5E04EEF9283235 /* Debug */,
+				68A2E5BA6CDC3FB069ED38A34E860F1C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = BFDFE7DC352907FC980B868725387E98 /* Project object */;
+}

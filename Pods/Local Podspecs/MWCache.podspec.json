@@ -1,0 +1,25 @@
+{
+  "name": "MWCache",
+  "version": "2.2.2",
+  "summary": "默往轻量级数据存储框架",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "homepage": "http://192.168.199.108/ios/module_oc/MWCache.git",
+  "description": "1、修复Group设置时的bug",
+  "source": {
+    "path": "."
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "vendored_frameworks": "MWCache/MWCache.embeddedframework/*.{framework}",
+  "dependencies": {
+    "YYModel": [],
+    "YYCache": []
+  }
+}

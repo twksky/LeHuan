@@ -1,0 +1,44 @@
+//
+//  FUManager.h
+//  FULiveDemo
+//
+//  Created by 刘洋 on 2017/8/18.
+//  Copyright © 2017年 刘洋. All rights reserved.
+//
+
+#import <Foundation/Foundation.h>
+#import <UIKit/UIKit.h>
+#import <AVFoundation/AVFoundation.h>
+#import <FURenderKit/FURenderKit.h>
+#import "VideoFilterDelegate.h"
+
+@protocol FUManagerProtocol <NSObject>
+
+//用于检测是否有ai人脸和人形
+- (void)faceUnityManagerCheckAI;
+
+@end
+
+@interface FUManager : NSObject <VideoFilterDelegate>
+
+@property (nonatomic, weak) id<FUManagerProtocol>delegate;
+
+@property(nonatomic,assign)BOOL isSucess;
+
++ (FUManager *)shareManager;
+
+
+- (void)setConfigData:(NSString *)authStr;
+
+/// 销毁全部道具
+- (void)destoryItems;
+
+/// 切换前后摄像头
+- (void)onCameraChange;
+
+/// 更新美颜磨皮效果（根据人脸检测置信度设置不同磨皮效果）
+- (void)updateBeautyBlurEffect;
+
+- (void)updateBeauty:(FUBeauty *)beauty makeup:(FUMakeup *)makeup;
+
+@end

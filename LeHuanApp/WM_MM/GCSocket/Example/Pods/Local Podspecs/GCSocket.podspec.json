@@ -1,0 +1,40 @@
+{
+  "name": "GCSocket",
+  "version": "1.0.21",
+  "summary": "GCSocket",
+  "description": "1、header 新增source字段",
+  "homepage": "https://github.com/Alfie/GCSocket",
+  "license": {
+    "type": "MIT",
+    "file": "LICENSE"
+  },
+  "authors": {
+    "Alfie": "418983798@qq.com"
+  },
+  "source": {
+    "git": "http://182.92.161.213/ios/project/GoChat/GCSocket.git",
+    "tag": "1.0.21"
+  },
+  "platforms": {
+    "ios": "9.0"
+  },
+  "dependencies": {
+    "CocoaAsyncSocket": [
+
+    ],
+    "YYModel": [
+
+    ],
+    "AFNetworking": [
+      ">=4.0.1"
+    ]
+  },
+  "pod_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "user_target_xcconfig": {
+    "EXCLUDED_ARCHS[sdk=iphonesimulator*]": "arm64"
+  },
+  "static_framework": true,
+  "vendored_frameworks": "GCSocket/**/*.{framework}"
+}
